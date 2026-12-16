@@ -29,9 +29,13 @@ EVENT_COLS = ["collected_at_utc", "operator_updated", "id_pdc", "status_raw", "s
 def fetch(retries=3):
     for i in range(retries):
         try:
-            req = urllib.request.Request(URL, headers={"User-Agent": "belib-collecte (research)"})
+            req = urllib.request.Request(URL, headers={"User-Agent": "belib-collecte (research)",
+                                                       "Accept-Encoding": "gzip"})
             with urllib.request.urlopen(req, timeout=90) as r:
-                return json.loads(r.read().decode("utf-8"))
+                body = r.read()
+            if body[:2] == b"\x1f\x8b":  # the server sometimes sends the file gzip-compressed
+                body = gzip.decompress(body)
+            return json.loads(body.decode("utf-8"))
         except Exception as e:  # network hiccup: wait and retry
             print(f"fetch failed ({e}), retry {i + 1}/{retries}", file=sys.stderr)
             time.sleep(15)
