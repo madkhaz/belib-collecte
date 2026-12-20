@@ -390,3 +390,28 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-20T02:58:17+00:00,2026-12-20T02:29:22+00:00,FR*V75*EPX08*06*5,Disponible,available,46 Rue de Rome 75008 Paris,08e Arrondissement,48.87839,2.3225684
 2026-12-20T02:58:17+00:00,2026-12-20T02:55:17+00:00,FR*V75*EPX16*31*4,Disponible,available,59 Avenue Marceau 75016 Paris,16e Arrondissement,48.869892,2.2976446
 2026-12-20T02:58:17+00:00,2026-12-20T02:53:07+00:00,FR*V75*EPX13*17*3,Disponible,available,41 Rue de Tolbiac 75013 Paris,13e Arrondissement,48.827972,2.372195
+2026-12-20T03:38:19+00:00,2026-12-20T03:30:10+00:00,FR*V75*EPX16*16*5,Disponible,available,1 Avenue Georges Mandel 75016 Paris,16e Arrondissement,48.863,2.2858
+2026-12-20T03:38:19+00:00,2026-12-20T03:30:10+00:00,FR*V75*EPX16*29*5,Occupé (en charge),occupied,8 Rue Rémusat 75016 Paris,16e Arrondissement,48.847847,2.272306
+2026-12-20T03:38:19+00:00,2026-12-20T03:30:10+00:00,FR*V75*EPX08*13*5,Disponible,available,38 Rue François 1er 75008 Paris,08e Arrondissement,48.86821,2.3046348
+2026-12-20T03:38:19+00:00,2026-12-20T03:30:10+00:00,FR*V75*EPX20*14*4,Occupé (en charge),occupied,15 Boulevard Mortier 75020 Paris,20e Arrondissement,48.8657,2.4087
+2026-12-20T03:38:19+00:00,2026-12-20T03:30:10+00:00,FR*V75*EPX16*26*1,Occupé (en charge),occupied,33 Rue du Ranelagh 75016 Paris,16e Arrondissement,48.853813,2.2768772
+2026-12-20T03:38:19+00:00,2026-12-20T03:30:10+00:00,FR*V75*EPX14*05*2,Disponible,available,1 Rue Boulard 75014 Paris,14e Arrondissement,48.834854,2.3297832
+2026-12-20T03:38:19+00:00,2026-12-20T03:30:10+00:00,FR*V75*E9016*04*2,Inconnu,unknown,4 Avenue Marcel Doret 75016 Paris,16e Arrondissement,48.837055,2.259932
+2026-12-20T03:38:19+00:00,2026-12-20T03:32:00+00:00,FR*V75*E9002*01*1,Disponible,available,7 Boulevard des Capucines 75002 Paris,Paris centre,48.87063,2.33321
+2026-12-20T03:38:19+00:00,2026-12-20T03:30:10+00:00,FR*V75*EPX17*02*5,Disponible,available,12 Place du Général Koënig 75017 Paris,17e Arrondissement,48.88112,2.284095
+2026-12-20T03:38:19+00:00,2026-12-20T03:30:10+00:00,FR*V75*E9016*04*1,Inconnu,unknown,4 Avenue Marcel Doret 75016 Paris,16e Arrondissement,48.837055,2.259932
+2026-12-20T03:38:19+00:00,2026-12-20T03:37:00+00:00,FR*V75*EPX06*02*6,En maintenance,out_of_service,8 Rue Danton 75006 Paris,06e Arrondissement,48.85262,2.342107
+2026-12-20T03:38:19+00:00,2026-12-20T03:35:34+00:00,FR*V75*EPX15*03*7,Disponible,available,21 Rue Miollis 75015 Paris,15e Arrondissement,48.845806,2.3038075
+2026-12-20T03:38:19+00:00,2026-12-20T03:30:10+00:00,FR*V75*EPX08*17*3,Disponible,available,2 Avenue Matignon 75008 Paris,08e Arrondissement,48.87006,2.312597
+2026-12-20T03:38:19+00:00,2026-12-20T03:30:10+00:00,FR*V75*EPX06*05*1,Disponible,available,5 Rue Jacques Callot 75006 Paris,06e Arrondissement,48.855206,2.337108
+2026-12-20T03:38:19+00:00,2026-12-20T03:30:10+00:00,FR*V75*EPX11*12*4,Disponible,available,125 Bis Avenue Parmentier 75011 Paris,11e Arrondissement,48.86908,2.371679
+2026-12-20T03:38:19+00:00,2026-12-20T03:30:10+00:00,FR*V75*EPX01*01*2,Disponible,available,3 Saint Roch 75001 Paris,Paris centre,48.864292,2.3314855
+2026-12-20T03:38:19+00:00,2026-12-20T03:30:10+00:00,FR*V75*EPX13*19*1,Occupé (en charge),occupied,157 Rue Jeanne D'Arc 75013 Paris,13e Arrondissement,48.83656,2.3592348
+2026-12-20T03:38:19+00:00,2026-12-20T03:30:10+00:00,FR*V75*EPX08*17*1,Disponible,available,2 Avenue Matignon 75008 Paris,08e Arrondissement,48.87006,2.312597
+2026-12-20T03:38:19+00:00,2026-12-20T03:35:50+00:00,FR*V75*EPX09*02*3,Occupé (en charge),occupied,21 Rue de Chateaudun 75009 Paris,09e Arrondissement,48.87592,2.3382897
+2026-12-20T03:38:19+00:00,2026-12-20T03:30:10+00:00,FR*V75*EPX17*20*4,Disponible,available,28 Avenue Carnot 75017 Paris,17e Arrondissement,48.87683,2.2928
+2026-12-20T03:38:19+00:00,2026-12-20T03:36:09+00:00,FR*V75*EPX07*52*3*1,Disponible,available,81 Avenue Bosquet 75007 Paris,07e Arrondissement,48.85526,2.3055363
+2026-12-20T03:38:19+00:00,2026-12-20T03:30:10+00:00,FR*V75*EPX08*12*4,Disponible,available,10 Rue de Berri 75008 Paris,08e Arrondissement,48.872448,2.3041663
+2026-12-20T03:38:19+00:00,2026-12-20T03:30:10+00:00,FR*V75*EPX03*01*3,Occupé (en charge),occupied,204 Rue Saint-Martin 75003 Paris,Paris centre,48.86334,2.3526978
+2026-12-20T03:38:19+00:00,2026-12-20T03:30:10+00:00,FR*V75*EPX08*09*5,Occupé (en charge),occupied,7 Rue Francois 1er 75008 Paris,08e Arrondissement,48.865772,2.308419
+2026-12-20T03:38:19+00:00,2026-12-20T03:30:10+00:00,FR*V75*E9016*04*3,Inconnu,unknown,4 Avenue Marcel Doret 75016 Paris,16e Arrondissement,48.837055,2.259932
