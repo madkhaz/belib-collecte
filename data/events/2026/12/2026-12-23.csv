@@ -6555,3 +6555,25 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-23T23:00:27+00:00,2026-12-23T22:56:20+00:00,FR*V75*EPX15*07*1,Disponible,available,65 Avenue Emile Zola 75015 Paris,15e Arrondissement,48.846703,2.2844167
 2026-12-23T23:00:27+00:00,2026-12-23T22:55:02+00:00,FR*V75*EPX19*11*3,Occupé (en charge),occupied,82 Rue de Crimée 75019 Paris,19e Arrondissement,48.8824,2.3866
 2026-12-23T23:00:27+00:00,2026-12-23T22:57:18+00:00,FR*V75*EPX08*13*4,Disponible,available,38 Rue François 1er 75008 Paris,08e Arrondissement,48.86821,2.3046348
+2026-12-23T23:05:20+00:00,2026-12-23T23:03:36+00:00,FR*V75*EPX15*26*4,Occupé (en charge),occupied,143 Avenue Émile Zola 75015 Paris,15e Arrondissement,48.8472,2.2953
+2026-12-23T23:05:20+00:00,2026-12-23T23:04:09+00:00,FR*V75*EPX15*27*6,Disponible,available,4 Rue Beaugrenelle 75015 Paris,15e Arrondissement,48.8479,2.2847
+2026-12-23T23:05:20+00:00,2026-12-23T22:59:35+00:00,FR*V75*EPX17*06*1,Disponible,available,1 Rue Navier 75017 Paris,18e Arrondissement,48.8955,2.3283
+2026-12-23T23:05:20+00:00,2026-12-23T22:58:58+00:00,FR*V75*EPX06*05*3,Disponible,available,5 Rue Jacques Callot 75006 Paris,06e Arrondissement,48.855206,2.337108
+2026-12-23T23:05:20+00:00,2026-12-23T22:58:12+00:00,FR*V75*EPX05*08*3,Disponible,available,66 Rue Gay-Lussac 75005 Paris,05e Arrondissement,48.842007,2.3430684
+2026-12-23T23:05:20+00:00,2026-12-23T23:00:36+00:00,FR*V75*EPX10*09*3,Disponible,available,55 boulevard de la Villette 75010 Paris,10e Arrondissement,48.87565,2.372715
+2026-12-23T23:05:20+00:00,2026-12-23T23:01:44+00:00,FR*V75*E9002*01*1,Disponible,available,7 Boulevard des Capucines 75002 Paris,Paris centre,48.87063,2.33321
+2026-12-23T23:05:20+00:00,2026-12-23T23:00:18+00:00,FR*V75*EPX15*34*4,Disponible,available,67 Rue Mademoiselle 75015 Paris,15e Arrondissement,48.84348,2.2994812
+2026-12-23T23:05:20+00:00,2026-12-23T23:03:59+00:00,FR*V75*EPX04*09*2,Disponible,available,2 Rue Neuve Saint-Pierre 75004 Paris,Paris centre,48.853573,2.363958
+2026-12-23T23:05:20+00:00,2026-12-23T23:03:49+00:00,FR*V75*EPX20*11*4,Occupé (en charge),occupied,117 Rue de Lagny 75020 Paris,20e Arrondissement,48.8492,2.4133
+2026-12-23T23:05:20+00:00,2026-12-23T23:03:42+00:00,FR*V75*EPX20*08*4,Occupé (en charge),occupied,24 Rue Monte Cristo 75020 Paris,20e Arrondissement,48.855225,2.3984911
+2026-12-23T23:05:20+00:00,2026-12-23T23:03:46+00:00,FR*V75*EPX16*34*4,Disponible,available,39 Avenue Paul Doumer 75016 Paris,16e Arrondissement,48.860744,2.2825365
+2026-12-23T23:05:20+00:00,2026-12-23T23:02:55+00:00,FR*V75*EPX12*05*1,Disponible,available,73 Boulevard Diderot 75012 Paris,12e Arrondissement,48.84733,2.3856323
+2026-12-23T23:05:20+00:00,2026-12-23T22:44:01+00:00,FR*V75*EPX15*06*4,Inconnu,unknown,11 Rue Gerbert 75015 Paris,15e Arrondissement,48.839577,2.2986453
+2026-12-23T23:05:20+00:00,2026-12-23T23:01:38+00:00,FR*V75*EPX15*07*1,Occupé (en charge),occupied,65 Avenue Emile Zola 75015 Paris,15e Arrondissement,48.846703,2.2844167
+2026-12-23T23:05:20+00:00,2026-12-23T23:00:01+00:00,FR*V75*EPX10*02*1,Occupé (en charge),occupied,2 Rue Sibour 75010 Paris,10e Arrondissement,48.875076,2.3587236
+2026-12-23T23:05:20+00:00,2026-12-23T23:03:56+00:00,FR*V75*EPX15*27*2,En maintenance,out_of_service,4 Rue Beaugrenelle 75015 Paris,15e Arrondissement,48.8479,2.2847
+2026-12-23T23:05:20+00:00,2026-12-23T23:02:01+00:00,FR*V75*EPX09*09*4,Disponible,available,56 Rue la Fayette 75009 Paris,09e Arrondissement,48.875465,2.342083
+2026-12-23T23:05:20+00:00,2026-12-23T22:58:57+00:00,FR*V75*EPX15*34*5,Occupé (en charge),occupied,67 Rue Mademoiselle 75015 Paris,15e Arrondissement,48.84348,2.2994812
+2026-12-23T23:05:20+00:00,2026-12-23T23:03:25+00:00,FR*V75*EPX11*10*2,Disponible,available,36 Rue Saint-Maur 75011 Paris,11e Arrondissement,48.861534,2.3809278
+2026-12-23T23:05:20+00:00,2026-12-23T22:43:47+00:00,FR*V75*EPX15*06*2,Inconnu,unknown,11 Rue Gerbert 75015 Paris,15e Arrondissement,48.839577,2.2986453
+2026-12-23T23:05:20+00:00,2026-12-23T23:04:12+00:00,FR*V75*EPX17*64*3*1,Occupé (en charge),occupied,92 Bd des Batignolles 75017 Paris,17e Arrondissement,48.881844,2.317593
