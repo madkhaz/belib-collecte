@@ -34,6 +34,7 @@ def station_of(df):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--start"); ap.add_argument("--end"); ap.add_argument("--out", default="belib_hourly.csv")
+    ap.add_argument("--max-gap", type=float, default=20, help="minutes between runs still counted as covered")
     a = ap.parse_args()
 
     files = sorted(glob.glob(os.path.join(ROOT, "data", "events", "*", "*", "*.csv")))
@@ -50,7 +51,7 @@ def main():
 
     # coverage: time between consecutive runs counts only if the gap is small
     seg = pd.DataFrame({"a": runs[:-1].reset_index(drop=True), "b": runs[1:].reset_index(drop=True)})
-    seg = seg[(seg.b - seg.a) <= MAX_GAP]
+    seg = seg[(seg.b - seg.a) <= pd.Timedelta(minutes=a.max_gap)]
     cov = pd.Series(0.0, index=hours)
     for h in hours:
         he = h + pd.Timedelta(hours=1)
