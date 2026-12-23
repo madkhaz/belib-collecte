@@ -6642,3 +6642,6 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-23T23:24:49+00:00,2026-12-23T23:23:14+00:00,FR*V75*EPX08*09*7,Disponible,available,7 Rue Francois 1er 75008 Paris,08e Arrondissement,48.865772,2.308419
 2026-12-23T23:24:49+00:00,2026-12-23T23:22:28+00:00,FR*V75*EPX13*02*1,Occupé (en charge),occupied,131 Rue de Chevaleret 75013 Paris,13e Arrondissement,48.83186,2.372548
 2026-12-23T23:24:49+00:00,2026-12-23T23:23:26+00:00,FR*V75*EPX18*06*1,Occupé (en charge),occupied,150 Rue Marcadet 75018 Paris,18e Arrondissement,48.8913,2.3385
+2026-12-23T23:25:03+00:00,2026-12-23T23:24:43+00:00,FR*V75*EPX05*14*1,Disponible,available,36 rue Claude bernard 75005 PARIS,05e Arrondissement,48.839592,2.3480084
+2026-12-23T23:25:03+00:00,2026-12-23T23:24:50+00:00,FR*V75*EPX11*18*1,Disponible,available,105 avenue de la République 75011 Paris,11e Arrondissement,48.86322,2.3862243
+2026-12-23T23:25:03+00:00,2026-12-23T23:24:57+00:00,FR*V75*EPX11*07*2,Occupé (en charge),occupied,2 Rue du Commandant Lamy 75011 Paris,11e Arrondissement,48.85579,2.374203
