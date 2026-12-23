@@ -6328,3 +6328,37 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-23T22:16:17+00:00,2026-12-23T22:13:09+00:00,FR*V75*EPX08*16*5,En maintenance,out_of_service,12 Avenue de Messine 75008 Paris,08e Arrondissement,48.87593,2.314194
 2026-12-23T22:16:17+00:00,2026-12-23T22:10:40+00:00,FR*V75*EPX17*10*4,Occupé (en charge),occupied,67 Rue Dulong 75017 Paris,17e Arrondissement,48.8863,2.3151
 2026-12-23T22:16:17+00:00,2026-12-23T22:12:06+00:00,FR*V75*EPX15*27*1,Disponible,available,4 Rue Beaugrenelle 75015 Paris,15e Arrondissement,48.8479,2.2847
+2026-12-23T22:21:10+00:00,2026-12-23T22:15:53+00:00,FR*V75*EPX08*02*2,Occupé (en charge),occupied,19 Rue du Chateaubriand 75008 Paris,08e Arrondissement,48.873478,2.3008885
+2026-12-23T22:21:10+00:00,2026-12-23T22:19:05+00:00,FR*V75*E9011*03*3,Occupé (en charge),occupied,26 Rue Léon Frot 75011 Paris,11e Arrondissement,48.854664,2.387548
+2026-12-23T22:21:10+00:00,2026-12-23T22:15:56+00:00,FR*V75*EPX17*20*5,Disponible,available,28 Avenue Carnot 75017 Paris,17e Arrondissement,48.87683,2.2928
+2026-12-23T22:21:10+00:00,2026-12-23T22:16:24+00:00,FR*V75*EPX16*20*1,Occupé (en charge),occupied,70 Avenue Henri Martin 75016 Paris,16e Arrondissement,48.8646,2.2754
+2026-12-23T22:21:10+00:00,2026-12-23T22:16:36+00:00,FR*V75*EPX08*05*3,Disponible,available,42 Avenue de Friedland 75008 Paris,08e Arrondissement,48.874165,2.2976358
+2026-12-23T22:21:10+00:00,2026-12-23T22:18:13+00:00,FR*V75*EPX17*02*2,Disponible,available,12 Place du Général Koënig 75017 Paris,17e Arrondissement,48.88112,2.284095
+2026-12-23T22:21:10+00:00,2026-12-23T22:18:51+00:00,FR*V75*EPX08*21*2,Disponible,available,19 Rue Tronchet 75008 Paris,08e Arrondissement,48.87236,2.326167
+2026-12-23T22:21:10+00:00,2026-12-23T22:19:50+00:00,FR*V75*EPX10*08*4,Disponible,available,6 Rue de Metz 75010 Paris,10e Arrondissement,48.87081,2.354076
+2026-12-23T22:21:10+00:00,2026-12-23T22:16:42+00:00,FR*V75*EPX05*09*3,Disponible,available,58 Rue Monge 75005 Paris,05e Arrondissement,48.84443,2.3522773
+2026-12-23T22:21:10+00:00,2026-12-23T22:19:43+00:00,FR*V75*EPX12*20*1,Disponible,available,88 Rue de Bercy 75012 Paris,12e Arrondissement,48.838615,2.3818836
+2026-12-23T22:21:10+00:00,2026-12-23T22:19:46+00:00,FR*V75*EPX15*33*3,Occupé (en charge),occupied,47 Rue de Vouillé 75015 Paris,15e Arrondissement,48.83389,2.3081343
+2026-12-23T22:21:10+00:00,2026-12-23T22:16:14+00:00,FR*V75*EPX16*29*3,Occupé (en charge),occupied,8 Rue Rémusat 75016 Paris,16e Arrondissement,48.847847,2.272306
+2026-12-23T22:21:10+00:00,2026-12-23T22:19:08+00:00,FR*V75*EPX13*15*5,Disponible,available,245 Rue de Tolbiac 75013 Paris,13e Arrondissement,48.826233,2.34245
+2026-12-23T22:21:10+00:00,2026-12-23T22:19:50+00:00,FR*V75*EPX16*08*2,Disponible,available,14 Avenue Théophile Gauthier 75016 Paris,16e Arrondissement,48.850754,2.2739246
+2026-12-23T22:21:10+00:00,2026-12-23T22:17:31+00:00,FR*V75*EPX10*10*3,Disponible,available,28 Rue de Paradis 75010 Paris,10e Arrondissement,48.875076,2.352321
+2026-12-23T22:21:10+00:00,2026-12-23T22:16:38+00:00,FR*V75*EPX18*06*4,Disponible,available,150 Rue Marcadet 75018 Paris,18e Arrondissement,48.8913,2.3385
+2026-12-23T22:21:10+00:00,2026-12-23T22:16:48+00:00,FR*V75*EPX08*09*6,Disponible,available,7 Rue Francois 1er 75008 Paris,08e Arrondissement,48.865772,2.308419
+2026-12-23T22:21:10+00:00,2026-12-23T22:18:46+00:00,FR*V75*EPX12*08*2,Occupé (en charge),occupied,2 Rue Fabre d'Églantine 75012 Paris,12e Arrondissement,48.845577,2.3953738
+2026-12-23T22:21:10+00:00,2026-12-23T22:15:33+00:00,FR*V75*EPX07*03*3,Disponible,available,25 Rue Constantine 75007 Paris,07e Arrondissement,48.858727,2.314834
+2026-12-23T22:21:10+00:00,2026-12-23T22:15:46+00:00,FR*V75*EPX10*08*3,Disponible,available,6 Rue de Metz 75010 Paris,10e Arrondissement,48.87081,2.354076
+2026-12-23T22:21:10+00:00,2026-12-23T22:15:14+00:00,FR*V75*EPX13*14*1,Disponible,available,2 Rue Marie-Andrée Lagroua Weil-Halle 75013 Paris,13e Arrondissement,48.82764,2.3810866
+2026-12-23T22:21:10+00:00,2026-12-23T22:15:21+00:00,FR*V75*E9002*02*2,Disponible,available,44 Rue Étienne Marcel 75002 Paris,Paris centre,48.86531,2.343436
+2026-12-23T22:21:10+00:00,2026-12-23T22:18:40+00:00,FR*V75*EPX06*01*2,Disponible,available,9 Rue Lobineau 75006 Paris,06e Arrondissement,48.8516,2.3361368
+2026-12-23T22:21:10+00:00,2026-12-23T22:15:15+00:00,FR*V75*EPX07*13*5,Disponible,available,152 Rue de Grenelle 75007 Paris,07e Arrondissement,48.85806,2.310588
+2026-12-23T22:21:10+00:00,2026-12-23T22:17:56+00:00,FR*V75*EPX14*05*1,Occupé (en charge),occupied,1 Rue Boulard 75014 Paris,14e Arrondissement,48.834854,2.3297832
+2026-12-23T22:21:10+00:00,2026-12-23T22:16:09+00:00,FR*V75*EPX16*30*3,Occupé (en charge),occupied,137 Rue de la Pompe 75016 Paris,16e Arrondissement,48.867313,2.280347
+2026-12-23T22:21:10+00:00,2026-12-23T22:17:19+00:00,FR*V75*EPX07*02*1,Disponible,available,41 Avenue Bosquet 75007 Paris,07e Arrondissement,48.858295,2.3041859
+2026-12-23T22:21:10+00:00,2026-12-23T22:18:32+00:00,FR*V75*EPX07*10*6,Disponible,available,26 Avenue Duquesne 75007 Paris,07e Arrondissement,48.851128,2.3106372
+2026-12-23T22:21:10+00:00,2026-12-23T22:19:28+00:00,FR*V75*EPX11*15*2,Disponible,available,104 Avenue Ledru Rollin 75011 Paris,11e Arrondissement,48.85189,2.376434
+2026-12-23T22:21:10+00:00,2026-12-23T22:18:27+00:00,FR*V75*EPX08*16*5,Occupé (en charge),occupied,12 Avenue de Messine 75008 Paris,08e Arrondissement,48.87593,2.314194
+2026-12-23T22:21:10+00:00,2026-12-23T22:18:32+00:00,FR*V75*EPX12*18*4,Disponible,available,5 boulevard de Bercy 75012 Paris,12e Arrondissement,48.84036,2.378739
+2026-12-23T22:21:10+00:00,2026-12-23T22:16:31+00:00,FR*V75*EPX17*07*2,Occupé (en charge),occupied,11 Rue Marguerite Long 75017 Paris,17e Arrondissement,48.8914,2.304
+2026-12-23T22:21:10+00:00,2026-12-23T22:16:53+00:00,FR*V75*EPX07*12*6,Occupé (en charge),occupied,6 place du Président Mithouard 75007 Paris,07e Arrondissement,48.851284,2.312916
+2026-12-23T22:21:10+00:00,2026-12-23T22:17:52+00:00,FR*V75*EPX02*01*1,Disponible,available,21 Rue Notre-Dame des Victoires 75002 Paris,Paris centre,48.869698,2.3423247
