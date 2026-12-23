@@ -1915,3 +1915,6 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-23T14:46:25+00:00,2026-12-23T14:42:38+00:00,FR*V75*E9014*04*2,Disponible,available,47 Rue Didot 75014 Paris,14e Arrondissement,48.831448,2.320052
 2026-12-23T14:46:25+00:00,2026-12-23T14:44:37+00:00,FR*V75*EPX15*08*3,Occupé (en charge),occupied,109 Avenue Félix Faure 75015 Paris,15e Arrondissement,48.83892,2.282485
 2026-12-23T14:46:25+00:00,2026-12-23T14:42:03+00:00,FR*V75*EPX14*04*7,Disponible,available,10 Rue Castagnou 75014 Paris,14e Arrondissement,48.83273,2.32608
+2026-12-23T14:46:47+00:00,2026-12-23T14:45:51+00:00,FR*V75*EPX07*05*6,Disponible,available,2 Rue Duroc 75007 Paris,07e Arrondissement,48.84828,2.315725
+2026-12-23T14:46:47+00:00,2026-12-23T14:45:57+00:00,FR*V75*EPX06*03*4,Disponible,available,2 Rue Mayet 75006 Paris,06e Arrondissement,48.84737,2.3182092
+2026-12-23T14:46:47+00:00,2026-12-23T14:45:56+00:00,FR*V75*EPX18*04*3,Disponible,available,17 Rue Caulaincourt 75018 Paris,18e Arrondissement,48.887253,2.3330069
