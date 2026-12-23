@@ -6239,3 +6239,10 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-23T22:05:19+00:00,2026-12-23T22:01:01+00:00,FR*V75*EPX15*35*3,Occupé (en charge),occupied,4 Avenue du Maine 75015 Paris,15e Arrondissement,48.844707,2.3198109
 2026-12-23T22:05:19+00:00,2026-12-23T22:01:13+00:00,FR*V75*EPX08*15*6,Disponible,available,24 Rue de Liège 75008 Paris,08e Arrondissement,48.879597,2.3263307
 2026-12-23T22:05:19+00:00,2026-12-23T22:03:43+00:00,FR*V75*EPX19*11*3,Disponible,available,82 Rue de Crimée 75019 Paris,19e Arrondissement,48.8824,2.3866
+2026-12-23T22:06:31+00:00,2026-12-23T22:04:40+00:00,FR*V75*EPX18*15*6,Disponible,available,220 Rue Marcadet 75018 Paris,18e Arrondissement,48.892082,2.3331354
+2026-12-23T22:06:31+00:00,2026-12-23T22:04:15+00:00,FR*V75*EPX16*13*4,Disponible,available,115 Avenue de Malakoff 75016 Paris,16e Arrondissement,48.8735,2.2843
+2026-12-23T22:06:31+00:00,2026-12-23T22:04:16+00:00,FR*V75*EPX19*02*6,Disponible,available,61 Avenue de Flandre 75019 Paris,19e Arrondissement,48.888195,2.37308
+2026-12-23T22:06:31+00:00,2026-12-23T22:04:58+00:00,FR*V75*EPX16*16*1,Occupé (en charge),occupied,1 Avenue Georges Mandel 75016 Paris,16e Arrondissement,48.863,2.2858
+2026-12-23T22:06:31+00:00,2026-12-23T22:04:52+00:00,FR*V75*EPX09*12*5,Occupé (en charge),occupied,2 Rue Paul Escudier 75009 Paris,09e Arrondissement,48.880642,2.3317475
+2026-12-23T22:06:31+00:00,2026-12-23T22:04:15+00:00,FR*V75*EPX15*34*2,Occupé (en charge),occupied,67 Rue Mademoiselle 75015 Paris,15e Arrondissement,48.84348,2.2994812
+2026-12-23T22:06:31+00:00,2026-12-23T22:04:15+00:00,FR*V75*EPX13*25*4,Occupé (en charge),occupied,9 Rue Rungis 75013 Paris,13e Arrondissement,48.8218,2.3456943
