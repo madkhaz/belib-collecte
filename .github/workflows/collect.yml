@@ -36,5 +36,6 @@ jobs:
               git commit -q -m "belib $(date -u +%Y-%m-%dT%H:%MZ)"
               for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done
             fi
-            [ "$pass" -lt 9 ] && sleep 290
+            if [ "$pass" -lt 9 ]; then sleep 290; fi
           done
+          exit 0
