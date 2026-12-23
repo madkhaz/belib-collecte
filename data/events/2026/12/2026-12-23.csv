@@ -6710,3 +6710,14 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-23T23:44:33+00:00,2026-12-23T23:40:11+00:00,FR*V75*EPX07*13*3,Disponible,available,152 Rue de Grenelle 75007 Paris,07e Arrondissement,48.85806,2.310588
 2026-12-23T23:44:33+00:00,2026-12-23T23:41:17+00:00,FR*V75*EPX08*10*4,Disponible,available,69 Rue de Courcelles 75008 Paris,08e Arrondissement,48.87835,2.3044934
 2026-12-23T23:44:33+00:00,2026-12-23T23:40:28+00:00,FR*V75*EPX16*05*3,Disponible,available,112 Avenue de Versailles 75016 Paris,16e Arrondissement,48.843792,2.2698932
+2026-12-23T23:49:25+00:00,2026-12-23T23:48:56+00:00,FR*V75*EPX17*25*5,Disponible,available,170 boulevard Pereire 75017 Paris,17e Arrondissement,48.882423,2.2922037
+2026-12-23T23:49:25+00:00,2026-12-23T23:47:42+00:00,FR*V75*EPX16*11*5,Disponible,available,16 Place des États-Unis 75016 Paris,16e Arrondissement,48.8685,2.2927
+2026-12-23T23:49:25+00:00,2026-12-23T23:48:17+00:00,FR*V75*EPX18*15*7,Occupé (en charge),occupied,220 Rue Marcadet 75018 Paris,18e Arrondissement,48.892082,2.3331354
+2026-12-23T23:49:25+00:00,2026-12-23T23:46:09+00:00,FR*V75*EPX11*12*5,En maintenance,out_of_service,125 Bis Avenue Parmentier 75011 Paris,11e Arrondissement,48.86908,2.371679
+2026-12-23T23:49:25+00:00,2026-12-23T23:48:20+00:00,FR*V75*EPX17*18*5,En maintenance,out_of_service,77 Avenue de Wagram 75017 Paris,17e Arrondissement,48.88003,2.2995074
+2026-12-23T23:49:25+00:00,2026-12-23T23:46:42+00:00,FR*V75*EPX15*24*3,Disponible,available,139 Boulevard de Grenelle 75015 Paris,15e Arrondissement,48.8483,2.301
+2026-12-23T23:49:25+00:00,2026-12-23T23:49:03+00:00,FR*V75*EPX08*14*2,Occupé (en charge),occupied,44 Avenue George V 75008 Paris,08e Arrondissement,48.87057,2.301121
+2026-12-23T23:49:25+00:00,2026-12-23T23:47:17+00:00,FR*V75*EPX19*11*1,Occupé (en charge),occupied,82 Rue de Crimée 75019 Paris,19e Arrondissement,48.8824,2.3866
+2026-12-23T23:49:25+00:00,2026-12-23T23:47:23+00:00,FR*V75*EPX14*01*1,Occupé (en charge),occupied,32 Rue Broussais 75014 Paris,14e Arrondissement,48.82844,2.336613
+2026-12-23T23:49:25+00:00,2026-12-23T23:44:11+00:00,FR*V75*EPX01*02*2,Disponible,available,62 Jean-Jacques Rousseau 75001 Paris,Paris centre,48.86409,2.3437343
+2026-12-23T23:49:25+00:00,2026-12-23T23:47:47+00:00,FR*V75*EPX10*07*1,Disponible,available,24 Rue du Château Landon 75010 Paris,10e Arrondissement,48.881493,2.362957
