@@ -6614,3 +6614,14 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-23T23:15:04+00:00,2026-12-23T23:10:53+00:00,FR*V75*EPX04*09*1,Disponible,available,2 Rue Neuve Saint-Pierre 75004 Paris,Paris centre,48.853573,2.363958
 2026-12-23T23:15:04+00:00,2026-12-23T23:11:45+00:00,FR*V75*EPX06*07*3,Disponible,available,38 Rue du Four 75006 Paris,06e Arrondissement,48.85245,2.3314662
 2026-12-23T23:15:04+00:00,2026-12-23T23:13:56+00:00,FR*V75*EPX16*31*5,Disponible,available,59 Avenue Marceau 75016 Paris,16e Arrondissement,48.869892,2.2976446
+2026-12-23T23:19:56+00:00,2026-12-23T23:18:10+00:00,FR*V75*EPX08*05*4,Occupé (en charge),occupied,42 Avenue de Friedland 75008 Paris,08e Arrondissement,48.874165,2.2976358
+2026-12-23T23:19:56+00:00,2026-12-23T23:19:01+00:00,FR*V75*EPX15*27*5,Occupé (en charge),occupied,4 Rue Beaugrenelle 75015 Paris,15e Arrondissement,48.8479,2.2847
+2026-12-23T23:19:56+00:00,2026-12-23T23:15:03+00:00,FR*V75*EPX12*16*1,Disponible,available,7 Rue de Pommard 75012 Paris,12e Arrondissement,48.835518,2.3850355
+2026-12-23T23:19:56+00:00,2026-12-23T23:16:59+00:00,FR*V75*EPX16*08*2,Occupé (en charge),occupied,14 Avenue Théophile Gauthier 75016 Paris,16e Arrondissement,48.850754,2.2739246
+2026-12-23T23:19:56+00:00,2026-12-23T23:16:18+00:00,FR*V75*EPX11*12*5,En maintenance,out_of_service,125 Bis Avenue Parmentier 75011 Paris,11e Arrondissement,48.86908,2.371679
+2026-12-23T23:19:56+00:00,2026-12-23T23:17:32+00:00,FR*V75*EPX17*18*5,Occupé (en charge),occupied,77 Avenue de Wagram 75017 Paris,17e Arrondissement,48.88003,2.2995074
+2026-12-23T23:19:56+00:00,2026-12-23T23:18:59+00:00,FR*V75*EPX17*25*6,Occupé (en charge),occupied,170 boulevard Pereire 75017 Paris,17e Arrondissement,48.882423,2.2922037
+2026-12-23T23:19:56+00:00,2026-12-23T23:15:28+00:00,FR*V75*EPX20*03*6,Disponible,available,14 Rue Sorbier 75020 Paris,20e Arrondissement,48.86732,2.3906963
+2026-12-23T23:19:56+00:00,2026-12-23T23:16:49+00:00,FR*V75*EPX14*04*1,Disponible,available,10 Rue Castagnou 75014 Paris,14e Arrondissement,48.83273,2.32608
+2026-12-23T23:19:56+00:00,2026-12-23T23:17:29+00:00,FR*V75*EPX14*14*2,Occupé (en charge),occupied,8 Avenue de la Porte de Montrouge 75014 Paris,14e Arrondissement,48.82306,2.322823
+2026-12-23T23:19:56+00:00,2026-12-23T23:18:30+00:00,FR*V75*EPX15*08*2,Disponible,available,109 Avenue Félix Faure 75015 Paris,15e Arrondissement,48.83892,2.282485
