@@ -8779,3 +8779,13 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-24T21:05:11+00:00,2026-12-24T21:00:15+00:00,FR*V75*EPX13*21*3,Occupé (en charge),occupied,58 Avenue D'Ivry 75013 Paris,13e Arrondissement,48.824066,2.364308
 2026-12-24T21:05:11+00:00,2026-12-24T21:01:41+00:00,FR*V75*EPX05*01*3,Disponible,available,21 Quai de la Tournelle 75005 Paris,05e Arrondissement,48.850033,2.354431
 2026-12-24T21:05:11+00:00,2026-12-24T21:04:28+00:00,FR*V75*EPX08*53*4*1,Disponible,available,422 Rue Saint-Honoré 75008 Paris,08e Arrondissement,48.86832,2.323689
+2026-12-24T21:10:04+00:00,2026-12-24T21:07:27+00:00,FR*V75*EPX16*10*5,Disponible,available,53 Avenue de Versailles 75016 Paris,16e Arrondissement,48.847862,2.2745266
+2026-12-24T21:10:04+00:00,2026-12-24T21:07:38+00:00,FR*V75*EPX07*11*5,Disponible,available,13 Rue Ernest Psichari 75007 Paris,07e Arrondissement,48.85617,2.308076
+2026-12-24T21:10:04+00:00,2026-12-24T21:06:39+00:00,FR*V75*E9006*02*1,Disponible,available,11 Rue de Medicis 75006 Paris,06e Arrondissement,48.84824,2.339865
+2026-12-24T21:10:04+00:00,2026-12-24T21:08:33+00:00,FR*V75*EPX16*10*2,Occupé (en charge),occupied,53 Avenue de Versailles 75016 Paris,16e Arrondissement,48.847862,2.2745266
+2026-12-24T21:10:04+00:00,2026-12-24T21:07:10+00:00,FR*V75*EPX08*17*3,Occupé (en charge),occupied,2 Avenue Matignon 75008 Paris,08e Arrondissement,48.87006,2.312597
+2026-12-24T21:10:04+00:00,2026-12-24T21:08:37+00:00,FR*V75*EPX20*03*6,Disponible,available,14 Rue Sorbier 75020 Paris,20e Arrondissement,48.86732,2.3906963
+2026-12-24T21:10:04+00:00,2026-12-24T21:07:01+00:00,FR*V75*EPX11*18*1,Occupé (en charge),occupied,105 avenue de la République 75011 Paris,11e Arrondissement,48.86322,2.3862243
+2026-12-24T21:10:04+00:00,2026-12-24T21:06:02+00:00,FR*V75*EPX06*01*4,Disponible,available,9 Rue Lobineau 75006 Paris,06e Arrondissement,48.8516,2.3361368
+2026-12-24T21:10:04+00:00,2026-12-24T21:08:33+00:00,FR*V75*EPX13*14*4,Occupé (en charge),occupied,2 Rue Marie-Andrée Lagroua Weil-Halle 75013 Paris,13e Arrondissement,48.82764,2.3810866
+2026-12-24T21:10:04+00:00,2026-12-24T21:06:14+00:00,FR*V75*EPX17*19*4,Disponible,available,19 Rue Brémontier 75017 Paris,17e Arrondissement,48.884953,2.3035011
