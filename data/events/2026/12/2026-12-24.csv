@@ -238,3 +238,10 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-24T02:57:32+00:00,2026-12-24T02:55:10+00:00,FR*V75*EPX02*08*5,Disponible,available,19 Rue Dalayrac 75002 Paris,Paris centre,48.86818,2.335097
 2026-12-24T02:57:32+00:00,2026-12-24T02:55:21+00:00,FR*V75*EPX09*06*5,Disponible,available,13 Rue du conservatoire 75009 Paris,09e Arrondissement,48.87359,2.3466527
 2026-12-24T02:57:32+00:00,2026-12-24T02:55:18+00:00,FR*V75*EPX08*16*5,Occupé (en charge),occupied,12 Avenue de Messine 75008 Paris,08e Arrondissement,48.87593,2.314194
+2026-12-24T03:02:25+00:00,2026-12-24T02:59:29+00:00,FR*V75*EPX19*02*4,Disponible,available,61 Avenue de Flandre 75019 Paris,19e Arrondissement,48.888195,2.37308
+2026-12-24T03:02:25+00:00,2026-12-24T02:58:00+00:00,FR*V75*EPX15*18*6,Disponible,available,10 Rue de la Fédération 75015 Paris,15e Arrondissement,48.85482,2.2904053
+2026-12-24T03:02:25+00:00,2026-12-24T03:00:00+00:00,FR*V75*EPX09*13*2,En maintenance,out_of_service,76 Rue de la Victoire 75009 PARIS,09e Arrondissement,48.875435,2.332551
+2026-12-24T03:02:25+00:00,2026-12-24T03:00:20+00:00,FR*V75*EPX15*06*4,Disponible,available,11 Rue Gerbert 75015 Paris,15e Arrondissement,48.839577,2.2986453
+2026-12-24T03:02:25+00:00,2026-12-24T03:01:01+00:00,FR*V75*EPX10*05*3,Disponible,available,31 Rue Beaurepaire 75010 Paris,10e Arrondissement,48.87119,2.364206
+2026-12-24T03:02:25+00:00,2026-12-24T03:00:54+00:00,FR*V75*EPX16*14*1,Disponible,available,42 bis Avenue Georges Mandel 75016 Paris,16e Arrondissement,48.864,2.2806
+2026-12-24T03:02:25+00:00,2026-12-24T02:44:03+00:00,FR*V75*EPX15*06*2,Inconnu,unknown,11 Rue Gerbert 75015 Paris,15e Arrondissement,48.839577,2.2986453
