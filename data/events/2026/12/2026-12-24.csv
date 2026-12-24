@@ -9047,3 +9047,10 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-24T22:04:03+00:00,2026-12-24T22:00:03+00:00,FR*V75*EPX08*13*4,Occupé (en charge),occupied,38 Rue François 1er 75008 Paris,08e Arrondissement,48.86821,2.3046348
 2026-12-24T22:04:03+00:00,2026-12-24T22:01:21+00:00,FR*V75*EPX08*15*6,Disponible,available,24 Rue de Liège 75008 Paris,08e Arrondissement,48.879597,2.3263307
 2026-12-24T22:04:03+00:00,2026-12-24T22:02:18+00:00,FR*V75*EPX20*17*3,Disponible,available,105 Rue Pelleport 75020 Paris,20e Arrondissement,48.870655,2.3991733
+2026-12-24T22:04:20+00:00,2026-12-24T22:03:09+00:00,FR*V75*EPX16*04*3,Disponible,available,42 Rue Jean de la Fontaine 75016 Paris,16e Arrondissement,48.850998,2.2719011
+2026-12-24T22:04:20+00:00,2026-12-24T22:03:32+00:00,FR*V75*EPX11*16*4,Occupé (en charge),occupied,1 Rue Roubo 75011 Paris,11e Arrondissement,48.849968,2.387246
+2026-12-24T22:04:20+00:00,2026-12-24T22:03:12+00:00,FR*V75*EPX17*21*5,Occupé (en charge),occupied,42 Rue Brunel 75017 Paris,17e Arrondissement,48.878845,2.2878556
+2026-12-24T22:04:20+00:00,2026-12-24T22:03:26+00:00,FR*V75*EPX19*06*5,Disponible,available,8 Rue Adolphe Mille 75019 Paris,19e Arrondissement,48.8886,2.3888
+2026-12-24T22:04:20+00:00,2026-12-24T22:03:33+00:00,FR*V75*EPX13*12*5,Occupé (en charge),occupied,12 Rue Gouthière 75013 Paris,13e Arrondissement,48.820423,2.3512075
+2026-12-24T22:04:20+00:00,2026-12-24T22:03:16+00:00,FR*V75*EPX13*21*4,Occupé (en charge),occupied,58 Avenue D'Ivry 75013 Paris,13e Arrondissement,48.824066,2.364308
+2026-12-24T22:04:20+00:00,2026-12-24T22:03:40+00:00,FR*V75*EPX17*22*5,Disponible,available,28 Avenue de Niel 75017 Paris,17e Arrondissement,48.88103,2.2956283
