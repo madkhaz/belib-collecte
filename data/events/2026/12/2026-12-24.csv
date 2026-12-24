@@ -293,3 +293,7 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-24T03:49:13+00:00,2026-12-24T03:47:57+00:00,FR*V75*EPX13*17*4,Disponible,available,41 Rue de Tolbiac 75013 Paris,13e Arrondissement,48.827972,2.372195
 2026-12-24T03:49:13+00:00,2026-12-24T03:46:07+00:00,FR*V75*EPX06*10*5,Disponible,available,15 Rue Joseph Bara 75006 Paris,06e Arrondissement,48.84189,2.333149
 2026-12-24T03:49:13+00:00,2026-12-24T03:46:42+00:00,FR*V75*EPX09*03*2,Disponible,available,28 Rue d'Aumale 75009 Paris,09e Arrondissement,48.878643,2.3347774
+2026-12-24T03:54:05+00:00,2026-12-24T03:50:31+00:00,FR*V75*EPX13*20*1,Disponible,available,10 Rue du Docteur Leray 75013 Paris,13e Arrondissement,48.82325,2.354296
+2026-12-24T03:54:05+00:00,2026-12-24T03:51:24+00:00,FR*V75*EPX16*14*1,Disponible,available,42 bis Avenue Georges Mandel 75016 Paris,16e Arrondissement,48.864,2.2806
+2026-12-24T03:54:05+00:00,2026-12-24T03:50:33+00:00,FR*V75*EPX08*16*5,En maintenance,out_of_service,12 Avenue de Messine 75008 Paris,08e Arrondissement,48.87593,2.314194
+2026-12-24T03:54:05+00:00,2026-12-24T03:49:45+00:00,FR*V75*EPX20*04*2,Occupé (en charge),occupied,5 bis Rue du Capitaine Ferber 75020 Paris,20e Arrondissement,48.86536,2.405207
