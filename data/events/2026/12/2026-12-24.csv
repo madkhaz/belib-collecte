@@ -8653,3 +8653,12 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-24T20:30:32+00:00,2026-12-24T20:25:38+00:00,FR*V75*EPX11*15*1,Disponible,available,104 Avenue Ledru Rollin 75011 Paris,11e Arrondissement,48.85189,2.376434
 2026-12-24T20:30:32+00:00,2026-12-24T20:27:03+00:00,FR*V75*EPX20*07*6,Occupé (en charge),occupied,142 Rue de Bagnolet 75020 Paris,20e Arrondissement,48.86143,2.4056437
 2026-12-24T20:30:32+00:00,2026-12-24T20:29:27+00:00,FR*V75*EPX13*22*3,Occupé (en charge),occupied,67 Avenue Edisson 75013 PARIS,13e Arrondissement,48.829895,2.3587494
+2026-12-24T20:35:25+00:00,2026-12-24T20:32:53+00:00,FR*V75*EPX09*13*3,Occupé (en charge),occupied,76 Rue de la Victoire 75009 PARIS,09e Arrondissement,48.875435,2.332551
+2026-12-24T20:35:25+00:00,2026-12-24T20:33:05+00:00,FR*V75*EPX04*02*1,Occupé (en charge),occupied,80 Rue François Miron 75004 Paris,Paris centre,48.855366,2.3591938
+2026-12-24T20:35:25+00:00,2026-12-24T20:33:15+00:00,FR*V75*EPX17*16*7,Disponible,available,47 Rue Navier 75017 Paris,17e Arrondissement,48.895756,2.3242009
+2026-12-24T20:35:25+00:00,2026-12-24T20:31:32+00:00,FR*V75*EPX04*09*4,Disponible,available,2 Rue Neuve Saint-Pierre 75004 Paris,Paris centre,48.853573,2.363958
+2026-12-24T20:35:25+00:00,2026-12-24T20:30:56+00:00,FR*V75*EPX11*09*4,Occupé (en charge),occupied,2 Avenue de Taillebourg 75011 Paris,11e Arrondissement,48.84948,2.397761
+2026-12-24T20:35:25+00:00,2026-12-24T20:31:15+00:00,FR*V75*EPX14*12*3,Occupé (en charge),occupied,145 Rue Raymond Losserand 75014 Paris,14e Arrondissement,48.83126,2.313088
+2026-12-24T20:35:25+00:00,2026-12-24T20:31:09+00:00,FR*V75*EPX17*04*2,Disponible,available,6 Avenue de la Porte Pouchet 75017 Paris,17e Arrondissement,48.897976,2.323452
+2026-12-24T20:35:25+00:00,2026-12-24T20:31:33+00:00,FR*V75*EPX12*11*3,Occupé (en charge),occupied,3 Rue Henard 75012 Paris,12e Arrondissement,48.84154,2.389211
+2026-12-24T20:35:25+00:00,2026-12-24T20:33:26+00:00,FR*V75*EPX13*25*4,Occupé (en charge),occupied,9 Rue Rungis 75013 Paris,13e Arrondissement,48.8218,2.3456943
