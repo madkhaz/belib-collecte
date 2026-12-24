@@ -8419,3 +8419,27 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-24T19:40:22+00:00,2026-12-24T19:38:17+00:00,FR*V75*EPX14*12*7,Disponible,available,145 Rue Raymond Losserand 75014 Paris,14e Arrondissement,48.83126,2.313088
 2026-12-24T19:40:22+00:00,2026-12-24T19:39:10+00:00,FR*V75*EPX17*18*4,Disponible,available,77 Avenue de Wagram 75017 Paris,17e Arrondissement,48.88003,2.2995074
 2026-12-24T19:40:22+00:00,2026-12-24T19:39:21+00:00,FR*V75*EPX06*48*2*1,Disponible,available,4 Rue de Montfaucon 75006 Paris,06e Arrondissement,48.852833,2.335829
+2026-12-24T19:45:14+00:00,2026-12-24T19:43:23+00:00,FR*V75*EPX04*03*2,Occupé (en charge),occupied,13 Rue Malher 75004 Paris,Paris centre,48.85648,2.361378
+2026-12-24T19:45:14+00:00,2026-12-24T19:42:09+00:00,FR*V75*EPX16*40*3*1,Disponible,available,93 Avenue Victor Hugo 75016 Paris,16e Arrondissement,48.86919,2.284743
+2026-12-24T19:45:14+00:00,2026-12-24T19:43:15+00:00,FR*V75*EPX15*10*2,Occupé (en charge),occupied,26 Place Etienne Pernet 75015 Paris,15e Arrondissement,48.842594,2.2920513
+2026-12-24T19:45:14+00:00,2026-12-24T19:40:58+00:00,FR*V75*EPX19*02*4,Occupé (en charge),occupied,61 Avenue de Flandre 75019 Paris,19e Arrondissement,48.888195,2.37308
+2026-12-24T19:45:14+00:00,2026-12-24T19:40:11+00:00,FR*V75*EPX16*40*2*1,Disponible,available,93 Avenue Victor Hugo 75016 Paris,16e Arrondissement,48.86919,2.284743
+2026-12-24T19:45:14+00:00,2026-12-24T19:40:43+00:00,FR*V75*EPX17*07*4,Occupé (en charge),occupied,11 Rue Marguerite Long 75017 Paris,17e Arrondissement,48.8914,2.304
+2026-12-24T19:45:14+00:00,2026-12-24T19:41:50+00:00,FR*V75*EPX15*23*2,Occupé (en charge),occupied,16 Rue de l'Arrivée 75015 Paris,15e Arrondissement,48.8432,2.3217
+2026-12-24T19:45:14+00:00,2026-12-24T19:42:10+00:00,FR*V75*EPX16*17*4,En maintenance,out_of_service,77 Boulevard Exelmans 75016 Paris,16e Arrondissement,48.8433,2.2595
+2026-12-24T19:45:14+00:00,2026-12-24T19:40:47+00:00,FR*V75*EPX20*02*6,Disponible,available,265 Rue de Belleville 75020 Paris,20e Arrondissement,48.87559,2.399738
+2026-12-24T19:45:14+00:00,2026-12-24T19:41:04+00:00,FR*V75*EPX07*05*4,Disponible,available,2 Rue Duroc 75007 Paris,07e Arrondissement,48.84828,2.315725
+2026-12-24T19:45:14+00:00,2026-12-24T19:41:08+00:00,FR*V75*EPX13*10*4,Disponible,available,21 Rue Fernand Braudel 75013 Paris,13e Arrondissement,48.83623,2.3724644
+2026-12-24T19:45:14+00:00,2026-12-24T19:44:19+00:00,FR*V75*EPX16*12*4,Disponible,available,68 Avenue Mozart 75016 Paris,16e Arrondissement,48.8534,2.2685
+2026-12-24T19:45:14+00:00,2026-12-24T19:39:57+00:00,FR*V75*EPX10*10*3,Occupé (en charge),occupied,28 Rue de Paradis 75010 Paris,10e Arrondissement,48.875076,2.352321
+2026-12-24T19:45:14+00:00,2026-12-24T19:44:19+00:00,FR*V75*EPX14*08*2,Occupé (en charge),occupied,2 Boulevard Edgar Quinet 75014 Paris,14e Arrondissement,48.83951,2.3301675
+2026-12-24T19:45:14+00:00,2026-12-24T19:41:48+00:00,FR*V75*EPX19*10*3,Disponible,available,8 Rue de Crimée 75019 Paris,19e Arrondissement,48.8777,2.3916
+2026-12-24T19:45:14+00:00,2026-12-24T19:43:09+00:00,FR*V75*EPX17*21*5,Occupé (en charge),occupied,42 Rue Brunel 75017 Paris,17e Arrondissement,48.878845,2.2878556
+2026-12-24T19:45:14+00:00,2026-12-24T19:40:54+00:00,FR*V75*EPX04*03*3,Disponible,available,13 Rue Malher 75004 Paris,Paris centre,48.85648,2.361378
+2026-12-24T19:45:14+00:00,2026-12-24T19:43:53+00:00,FR*V75*E9006*03*1,Disponible,available,66 Rue de Rennes 75006 Paris,06e Arrondissement,48.852127,2.331346
+2026-12-24T19:45:14+00:00,2026-12-24T19:43:02+00:00,FR*V75*EPX15*20*7,Disponible,available,43 Rue du Docteur Finlay 75015 Paris,15e Arrondissement,48.8512,2.2913
+2026-12-24T19:45:14+00:00,2026-12-24T19:40:07+00:00,FR*V75*E9018*02*3,Occupé (en charge),occupied,103 Rue Caulaincourt 75018 Paris,18e Arrondissement,48.889732,2.33891
+2026-12-24T19:45:14+00:00,2026-12-24T19:43:47+00:00,FR*V75*EPX15*29*2,Occupé (en charge),occupied,78 Avenue de Suffren 75015 Paris,15e Arrondissement,48.851833,2.2997985
+2026-12-24T19:45:14+00:00,2026-12-24T19:44:39+00:00,FR*V75*E9018*02*1,En maintenance,out_of_service,103 Rue Caulaincourt 75018 Paris,18e Arrondissement,48.889732,2.33891
+2026-12-24T19:45:14+00:00,2026-12-24T19:41:23+00:00,FR*V75*EPX08*09*4,Disponible,available,7 Rue Francois 1er 75008 Paris,08e Arrondissement,48.865772,2.308419
+2026-12-24T19:45:14+00:00,2026-12-24T19:42:19+00:00,FR*V75*EPX12*20*4,Occupé (en charge),occupied,88 Rue de Bercy 75012 Paris,12e Arrondissement,48.838615,2.3818836
