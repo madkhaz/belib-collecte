@@ -624,3 +624,10 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-24T06:19:59+00:00,2026-12-24T06:07:28+00:00,FR*V75*EPX20*05*2,Disponible,available,158 Boulevard de Charonne 75020 Paris,20e Arrondissement,48.856915,2.3941433
 2026-12-24T06:19:59+00:00,2026-12-24T06:08:26+00:00,FR*V75*EPX08*16*4,Occupé (en charge),occupied,12 Avenue de Messine 75008 Paris,08e Arrondissement,48.87593,2.314194
 2026-12-24T06:19:59+00:00,2026-12-24T06:11:42+00:00,FR*V75*EPX08*02*6,Occupé (en charge),occupied,19 Rue du Chateaubriand 75008 Paris,08e Arrondissement,48.873478,2.3008885
+2026-12-24T06:24:51+00:00,2026-12-24T06:20:07+00:00,FR*V75*EPX10*01*3,Disponible,available,1 Rue Pierre Chausson 75010 Paris,10e Arrondissement,48.87026,2.3600461
+2026-12-24T06:24:51+00:00,2026-12-24T06:21:38+00:00,FR*V75*EPX13*15*1,Disponible,available,245 Rue de Tolbiac 75013 Paris,13e Arrondissement,48.826233,2.34245
+2026-12-24T06:24:51+00:00,2026-12-24T06:20:05+00:00,FR*V75*EPX02*08*5,En maintenance,out_of_service,19 Rue Dalayrac 75002 Paris,Paris centre,48.86818,2.335097
+2026-12-24T06:24:51+00:00,2026-12-24T06:21:14+00:00,FR*V75*EPX10*11*3,Occupé (en charge),occupied,15 Rue Rocroy 75010 Paris,10e Arrondissement,48.880123,2.3509617
+2026-12-24T06:24:51+00:00,2026-12-24T06:20:32+00:00,FR*V75*EPX16*14*1,Disponible,available,42 bis Avenue Georges Mandel 75016 Paris,16e Arrondissement,48.864,2.2806
+2026-12-24T06:24:51+00:00,2026-12-24T06:21:21+00:00,FR*V75*EPX11*06*6,Disponible,available,63 Boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.86023,2.3719914
+2026-12-24T06:24:51+00:00,2026-12-24T06:20:40+00:00,FR*V75*EPX08*14*6,Occupé (en charge),occupied,44 Avenue George V 75008 Paris,08e Arrondissement,48.87057,2.301121
