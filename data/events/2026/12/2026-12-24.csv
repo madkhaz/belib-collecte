@@ -694,3 +694,27 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-24T06:34:35+00:00,2026-12-24T06:30:39+00:00,FR*V75*EPX12*17*3,Disponible,available,122 ter Rue de Picpus 75012 Paris,12e Arrondissement,48.837315,2.4022446
 2026-12-24T06:34:35+00:00,2026-12-24T06:12:35+00:00,FR*V75*E9018*02*1,Inconnu,unknown,103 Rue Caulaincourt 75018 Paris,18e Arrondissement,48.889732,2.33891
 2026-12-24T06:34:35+00:00,2026-12-24T06:31:07+00:00,FR*V75*EPX16*19*3,Disponible,available,1 Avenue Marceau 75016 Paris,16e Arrondissement,48.8655,2.2996
+2026-12-24T06:39:27+00:00,2026-12-24T06:34:39+00:00,FR*V75*EPX02*05*1,Occupé (en charge),occupied,36 Rue Etienne Marcel 75002 Paris,Paris centre,48.86502,2.344388
+2026-12-24T06:39:27+00:00,2026-12-24T06:36:58+00:00,FR*V75*EPX14*13*7,Occupé (en charge),occupied,26 Boulevard Jourdan 75014 Paris,14e Arrondissement,48.82076,2.3370783
+2026-12-24T06:39:27+00:00,2026-12-24T06:36:49+00:00,FR*V75*EPX15*05*2,Disponible,available,192 Rue de la Croix Nivert 75015 Paris,15e Arrondissement,48.838886,2.2892983
+2026-12-24T06:39:27+00:00,2026-12-24T06:35:19+00:00,FR*V75*EPX16*39*5*1,Occupé (en charge),occupied,89 Av.Kléber 75016 Paris,16e Arrondissement,48.86408,2.2883
+2026-12-24T06:39:27+00:00,2026-12-24T06:37:19+00:00,FR*V75*EPX18*15*7,Disponible,available,220 Rue Marcadet 75018 Paris,18e Arrondissement,48.892082,2.3331354
+2026-12-24T06:39:27+00:00,2026-12-24T06:36:06+00:00,FR*V75*EPX16*21*2,Disponible,available,55 Rue d'Auteuil 75016 Paris,16e Arrondissement,48.8478,2.2636
+2026-12-24T06:39:27+00:00,2026-12-24T06:36:01+00:00,FR*V75*EPX02*06*1,Disponible,available,24 Rue de la Paix 75002 Paris,Paris centre,48.869926,2.3320835
+2026-12-24T06:39:27+00:00,2026-12-24T06:34:47+00:00,FR*V75*EPX12*11*6,Occupé (en charge),occupied,3 Rue Henard 75012 Paris,12e Arrondissement,48.84154,2.389211
+2026-12-24T06:39:27+00:00,2026-12-24T06:35:20+00:00,FR*V75*EPX16*18*4,Disponible,available,157 Boulevard Murat 75016 Paris,16e Arrondissement,48.8379,2.2628
+2026-12-24T06:39:27+00:00,2026-12-24T06:34:57+00:00,FR*V75*EPX16*13*3,Disponible,available,115 Avenue de Malakoff 75016 Paris,16e Arrondissement,48.8735,2.2843
+2026-12-24T06:39:27+00:00,2026-12-24T06:36:56+00:00,FR*V75*EPX03*03*4,Disponible,available,87 Boulevard Beaumarchais 75003 Paris,Paris centre,48.858967,2.36738
+2026-12-24T06:39:27+00:00,2026-12-24T06:37:58+00:00,FR*V75*EPX13*10*4,Occupé (en charge),occupied,21 Rue Fernand Braudel 75013 Paris,13e Arrondissement,48.83623,2.3724644
+2026-12-24T06:39:27+00:00,2026-12-24T06:37:46+00:00,FR*V75*EPX13*15*2,Disponible,available,245 Rue de Tolbiac 75013 Paris,13e Arrondissement,48.826233,2.34245
+2026-12-24T06:39:27+00:00,2026-12-24T06:17:58+00:00,FR*V75*EPX15*06*5,Inconnu,unknown,11 Rue Gerbert 75015 Paris,15e Arrondissement,48.839577,2.2986453
+2026-12-24T06:39:27+00:00,2026-12-24T06:34:04+00:00,FR*V75*EPX20*10*3,Occupé (en charge),occupied,2 Rue des Couronnes 75020 Paris,20e Arrondissement,48.8692,2.3809
+2026-12-24T06:39:27+00:00,2026-12-24T06:34:20+00:00,FR*V75*EPX11*16*2,Disponible,available,1 Rue Roubo 75011 Paris,11e Arrondissement,48.849968,2.387246
+2026-12-24T06:39:27+00:00,2026-12-24T06:37:44+00:00,FR*V75*EPX01*04*1,Disponible,available,12 Rue des Pyramides 75001 Paris,Paris centre,48.86486,2.3329713
+2026-12-24T06:39:27+00:00,2026-12-24T06:34:23+00:00,FR*V75*EPX12*14*6,Disponible,available,7 boulevard de Picpus 75012 Paris,12e Arrondissement,48.840687,2.400428
+2026-12-24T06:39:27+00:00,2026-12-24T06:35:49+00:00,FR*V75*E9014*03*3,Occupé (en charge),occupied,9 Boulevard Edgar Quinet 75014 Paris,14e Arrondissement,48.841198,2.323891
+2026-12-24T06:39:27+00:00,2026-12-24T06:36:04+00:00,FR*V75*EPX17*11*6,Disponible,available,210 Rue de Courcelles 75017 Paris,17e Arrondissement,48.8867,2.2955
+2026-12-24T06:39:27+00:00,2026-12-24T06:34:05+00:00,FR*V75*EPX02*03*2,Occupé (en charge),occupied,43 Rue Vivienne 75002 Paris,Paris centre,48.870564,2.3408933
+2026-12-24T06:39:27+00:00,2026-12-24T06:35:53+00:00,FR*V75*EPX15*13*1,Disponible,available,29 Rue Cotentin 75015 Paris,15e Arrondissement,48.838547,2.312675
+2026-12-24T06:39:27+00:00,2026-12-24T06:37:32+00:00,FR*V75*EPX04*04*3,Disponible,available,9 Boulevard Bourdon 75004 Paris,Paris centre,48.848423,2.366004
+2026-12-24T06:39:27+00:00,2026-12-24T06:36:47+00:00,FR*V75*EPX20*04*2,Occupé (en charge),occupied,5 bis Rue du Capitaine Ferber 75020 Paris,20e Arrondissement,48.86536,2.405207
