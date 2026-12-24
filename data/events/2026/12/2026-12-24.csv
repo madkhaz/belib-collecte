@@ -20,3 +20,8 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-24T00:09:11+00:00,2026-12-24T00:07:27+00:00,FR*V75*EPX08*16*5,En maintenance,out_of_service,12 Avenue de Messine 75008 Paris,08e Arrondissement,48.87593,2.314194
 2026-12-24T00:09:11+00:00,2026-12-24T00:05:45+00:00,FR*V75*EPX14*05*6,Disponible,available,1 Rue Boulard 75014 Paris,14e Arrondissement,48.834854,2.3297832
 2026-12-24T00:09:11+00:00,2026-12-24T00:07:46+00:00,FR*V75*EPX11*19*3,Occupé (en charge),occupied,86-88 Avenue Philippe Auguste 75011 Paris,11e Arrondissement,48.85526,2.3919823
+2026-12-24T00:14:04+00:00,2026-12-24T00:08:23+00:00,FR*V75*EPX13*16*5,Disponible,available,147 Rue de Tolbiac 75013 Paris,13e Arrondissement,48.826084,2.358049
+2026-12-24T00:14:04+00:00,2026-12-24T00:10:27+00:00,FR*V75*EPX09*03*3,En maintenance,out_of_service,28 Rue d'Aumale 75009 Paris,09e Arrondissement,48.878643,2.3347774
+2026-12-24T00:14:04+00:00,2026-12-24T00:11:27+00:00,FR*V75*EPX15*25*2,Disponible,available,2 Rue de Cronstadt 75015 Paris,15e Arrondissement,48.8349,2.3026
+2026-12-24T00:14:04+00:00,2026-12-24T00:08:52+00:00,FR*V75*EPX15*37*5,Disponible,available,5 Place du Commerce 75015 Paris,15e Arrondissement,48.84545,2.292136
+2026-12-24T00:14:04+00:00,2026-12-24T00:09:49+00:00,FR*V75*EPX08*16*5,Occupé (en charge),occupied,12 Avenue de Messine 75008 Paris,08e Arrondissement,48.87593,2.314194
