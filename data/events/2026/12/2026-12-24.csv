@@ -8695,3 +8695,10 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-24T20:45:09+00:00,2026-12-24T20:41:42+00:00,FR*V75*E9016*01*1,Occupé (en charge),occupied,77 Avenue de la Grande Armée 75016 Paris,16e Arrondissement,48.876163,2.286403
 2026-12-24T20:45:09+00:00,2026-12-24T20:41:54+00:00,FR*V75*EPX15*20*5,Occupé (en charge),occupied,43 Rue du Docteur Finlay 75015 Paris,15e Arrondissement,48.8512,2.2913
 2026-12-24T20:45:09+00:00,2026-12-24T20:42:21+00:00,FR*V75*EPX16*01*4,Disponible,available,16 Rue Molitor 75016 Paris,16e Arrondissement,48.845284,2.2640333
+2026-12-24T20:45:38+00:00,2026-12-24T20:44:34+00:00,FR*V75*EPX16*18*1,Occupé (en charge),occupied,157 Boulevard Murat 75016 Paris,16e Arrondissement,48.8379,2.2628
+2026-12-24T20:45:38+00:00,2026-12-24T20:44:36+00:00,FR*V75*EPX16*29*1,Disponible,available,8 Rue Rémusat 75016 Paris,16e Arrondissement,48.847847,2.272306
+2026-12-24T20:45:38+00:00,2026-12-24T20:43:13+00:00,FR*V75*EPX06*06*5,Occupé (en charge),occupied,2 Rue de Fleurus 75006 Paris,06e Arrondissement,48.847107,2.332121
+2026-12-24T20:45:38+00:00,2026-12-24T20:43:21+00:00,FR*V75*EPX07*08*2,Disponible,available,45 Avenue de la Bourdonnais 75007 Paris,07e Arrondissement,48.85807,2.299582
+2026-12-24T20:45:38+00:00,2026-12-24T20:43:19+00:00,FR*V75*EPX12*18*7,Occupé (en charge),occupied,5 boulevard de Bercy 75012 Paris,12e Arrondissement,48.84036,2.378739
+2026-12-24T20:45:38+00:00,2026-12-24T20:45:00+00:00,FR*V75*EPX08*02*5,Occupé (en charge),occupied,19 Rue du Chateaubriand 75008 Paris,08e Arrondissement,48.873478,2.3008885
+2026-12-24T20:45:38+00:00,2026-12-24T20:44:40+00:00,FR*V75*EPX15*15*3,Disponible,available,79 Rue de Lourmel 75015 Paris,15e Arrondissement,48.845108,2.287503
