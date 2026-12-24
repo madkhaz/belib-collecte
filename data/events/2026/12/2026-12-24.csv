@@ -116,3 +116,9 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-24T01:05:33+00:00,2026-12-24T01:04:48+00:00,FR*V75*EPX13*12*2,Occupé (en charge),occupied,12 Rue Gouthière 75013 Paris,13e Arrondissement,48.820423,2.3512075
 2026-12-24T01:05:33+00:00,2026-12-24T01:01:09+00:00,FR*V75*EPX08*16*5,Occupé (en charge),occupied,12 Avenue de Messine 75008 Paris,08e Arrondissement,48.87593,2.314194
 2026-12-24T01:05:33+00:00,2026-12-24T01:03:31+00:00,FR*V75*EPX03*03*2,Occupé (en charge),occupied,87 Boulevard Beaumarchais 75003 Paris,Paris centre,48.858967,2.36738
+2026-12-24T01:10:25+00:00,2026-12-24T01:06:11+00:00,FR*V75*EPX01*01*4,Occupé (en charge),occupied,3 Saint Roch 75001 Paris,Paris centre,48.864292,2.3314855
+2026-12-24T01:10:25+00:00,2026-12-24T01:08:31+00:00,FR*V75*EPX20*10*1,En maintenance,out_of_service,2 Rue des Couronnes 75020 Paris,20e Arrondissement,48.8692,2.3809
+2026-12-24T01:10:25+00:00,2026-12-24T00:48:18+00:00,FR*V75*EPX15*06*5,Inconnu,unknown,11 Rue Gerbert 75015 Paris,15e Arrondissement,48.839577,2.2986453
+2026-12-24T01:10:25+00:00,2026-12-24T01:06:13+00:00,FR*V75*EPX17*02*1,Occupé (en charge),occupied,12 Place du Général Koënig 75017 Paris,17e Arrondissement,48.88112,2.284095
+2026-12-24T01:10:25+00:00,2026-12-24T00:48:17+00:00,FR*V75*EPX15*06*4,Inconnu,unknown,11 Rue Gerbert 75015 Paris,15e Arrondissement,48.839577,2.2986453
+2026-12-24T01:10:25+00:00,2026-12-24T01:07:54+00:00,FR*V75*EPX08*16*5,En maintenance,out_of_service,12 Avenue de Messine 75008 Paris,08e Arrondissement,48.87593,2.314194
