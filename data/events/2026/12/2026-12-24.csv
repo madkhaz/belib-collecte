@@ -287,3 +287,9 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-24T03:44:20+00:00,2026-12-24T03:43:41+00:00,FR*V75*EPX16*30*3,Disponible,available,137 Rue de la Pompe 75016 Paris,16e Arrondissement,48.867313,2.280347
 2026-12-24T03:44:20+00:00,2026-12-24T03:42:07+00:00,FR*V75*EPX02*01*1,Disponible,available,21 Rue Notre-Dame des Victoires 75002 Paris,Paris centre,48.869698,2.3423247
 2026-12-24T03:44:20+00:00,2026-12-24T03:43:03+00:00,FR*V75*EPX09*03*2,En maintenance,out_of_service,28 Rue d'Aumale 75009 Paris,09e Arrondissement,48.878643,2.3347774
+2026-12-24T03:49:13+00:00,2026-12-24T03:47:58+00:00,FR*V75*EPX20*02*2,Occupé (en charge),occupied,265 Rue de Belleville 75020 Paris,20e Arrondissement,48.87559,2.399738
+2026-12-24T03:49:13+00:00,2026-12-24T03:45:08+00:00,FR*V75*EPX16*18*4,En maintenance,out_of_service,157 Boulevard Murat 75016 Paris,16e Arrondissement,48.8379,2.2628
+2026-12-24T03:49:13+00:00,2026-12-24T03:47:25+00:00,FR*V75*EPX15*06*3,Disponible,available,11 Rue Gerbert 75015 Paris,15e Arrondissement,48.839577,2.2986453
+2026-12-24T03:49:13+00:00,2026-12-24T03:47:57+00:00,FR*V75*EPX13*17*4,Disponible,available,41 Rue de Tolbiac 75013 Paris,13e Arrondissement,48.827972,2.372195
+2026-12-24T03:49:13+00:00,2026-12-24T03:46:07+00:00,FR*V75*EPX06*10*5,Disponible,available,15 Rue Joseph Bara 75006 Paris,06e Arrondissement,48.84189,2.333149
+2026-12-24T03:49:13+00:00,2026-12-24T03:46:42+00:00,FR*V75*EPX09*03*2,Disponible,available,28 Rue d'Aumale 75009 Paris,09e Arrondissement,48.878643,2.3347774
