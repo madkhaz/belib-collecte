@@ -200,3 +200,15 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-24T02:28:14+00:00,2026-12-24T02:23:59+00:00,FR*V75*EPX03*02*1,Occupé (en charge),occupied,17 Place de la République 75003 Paris,Paris centre,48.86745,2.3630073
 2026-12-24T02:28:14+00:00,2026-12-24T02:24:38+00:00,FR*V75*E9009*01*3,Disponible,available,31 Boulevard de Clichy 75009 Paris,09e Arrondissement,48.88264,2.335728
 2026-12-24T02:28:14+00:00,2026-12-24T02:24:13+00:00,FR*V75*EPX16*14*1,En maintenance,out_of_service,42 bis Avenue Georges Mandel 75016 Paris,16e Arrondissement,48.864,2.2806
+2026-12-24T02:33:06+00:00,2026-12-24T02:30:59+00:00,FR*V75*EPX09*13*3,Disponible,available,76 Rue de la Victoire 75009 PARIS,09e Arrondissement,48.875435,2.332551
+2026-12-24T02:33:06+00:00,2026-12-24T02:30:20+00:00,FR*V75*EPX15*10*2,Disponible,available,26 Place Etienne Pernet 75015 Paris,15e Arrondissement,48.842594,2.2920513
+2026-12-24T02:33:06+00:00,2026-12-24T02:30:39+00:00,FR*V75*EPX03*02*1,En maintenance,out_of_service,17 Place de la République 75003 Paris,Paris centre,48.86745,2.3630073
+2026-12-24T02:33:06+00:00,2026-12-24T02:30:41+00:00,FR*V75*E9008*02*2,Disponible,available,72 Rue de Rome 75008 Paris,08e Arrondissement,48.8807,2.321369
+2026-12-24T02:33:06+00:00,2026-12-24T02:28:24+00:00,FR*V75*EPX16*29*4,En maintenance,out_of_service,8 Rue Rémusat 75016 Paris,16e Arrondissement,48.847847,2.272306
+2026-12-24T02:33:06+00:00,2026-12-24T02:26:49+00:00,FR*V75*EPX11*01*7,Disponible,available,155 Avenue Ledru Rollin 75011 Paris,11e Arrondissement,48.855328,2.378338
+2026-12-24T02:33:06+00:00,2026-12-24T02:28:38+00:00,FR*V75*EPX11*12*5,En maintenance,out_of_service,125 Bis Avenue Parmentier 75011 Paris,11e Arrondissement,48.86908,2.371679
+2026-12-24T02:33:06+00:00,2026-12-24T02:28:18+00:00,FR*V75*EPX08*13*1,Occupé (en charge),occupied,38 Rue François 1er 75008 Paris,08e Arrondissement,48.86821,2.3046348
+2026-12-24T02:33:06+00:00,2026-12-24T02:30:40+00:00,FR*V75*E9008*02*3,Disponible,available,72 Rue de Rome 75008 Paris,08e Arrondissement,48.8807,2.321369
+2026-12-24T02:33:06+00:00,2026-12-24T02:28:53+00:00,FR*V75*EPX16*03*1,Occupé (en charge),occupied,2 Rue des Eaux 75016 Paris,16e Arrondissement,48.85666,2.2856026
+2026-12-24T02:33:06+00:00,2026-12-24T02:30:40+00:00,FR*V75*E9008*02*1,Disponible,available,72 Rue de Rome 75008 Paris,08e Arrondissement,48.8807,2.321369
+2026-12-24T02:33:06+00:00,2026-12-24T02:31:20+00:00,FR*V75*EPX14*01*1,Disponible,available,32 Rue Broussais 75014 Paris,14e Arrondissement,48.82844,2.336613
