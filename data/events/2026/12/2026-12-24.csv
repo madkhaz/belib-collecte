@@ -9353,3 +9353,19 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-24T23:11:22+00:00,2026-12-24T23:08:47+00:00,FR*V75*EPX15*08*3,Disponible,available,109 Avenue Félix Faure 75015 Paris,15e Arrondissement,48.83892,2.282485
 2026-12-24T23:11:22+00:00,2026-12-24T23:09:47+00:00,FR*V75*EPX15*35*5,Occupé (en charge),occupied,4 Avenue du Maine 75015 Paris,15e Arrondissement,48.844707,2.3198109
 2026-12-24T23:11:22+00:00,2026-12-24T23:10:55+00:00,FR*V75*EPX11*06*5,Disponible,available,63 Boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.86023,2.3719914
+2026-12-24T23:16:14+00:00,2026-12-24T23:14:01+00:00,FR*V75*EPX07*15*3,Disponible,available,21 Boulevard des Invalides 75007 Paris,07e Arrondissement,48.85582,2.3152447
+2026-12-24T23:16:14+00:00,2026-12-24T23:11:48+00:00,FR*V75*EPX09*05*1,Disponible,available,5 Rue de la Chaussée d'Antin 75009 Paris,09e Arrondissement,48.871643,2.3338861
+2026-12-24T23:16:14+00:00,2026-12-24T23:12:35+00:00,FR*V75*EPX09*05*5,Disponible,available,5 Rue de la Chaussée d'Antin 75009 Paris,09e Arrondissement,48.871643,2.3338861
+2026-12-24T23:16:14+00:00,2026-12-24T23:13:59+00:00,FR*V75*EPX20*17*5,Occupé (en charge),occupied,105 Rue Pelleport 75020 Paris,20e Arrondissement,48.870655,2.3991733
+2026-12-24T23:16:14+00:00,2026-12-24T23:13:40+00:00,FR*V75*EPX16*21*6,Disponible,available,55 Rue d'Auteuil 75016 Paris,16e Arrondissement,48.8478,2.2636
+2026-12-24T23:16:14+00:00,2026-12-24T23:11:19+00:00,FR*V75*EPX20*12*3,Disponible,available,52 Boulevard de Charonne 75020 Paris,20e Arrondissement,48.8519,2.3982
+2026-12-24T23:16:14+00:00,2026-12-24T23:12:56+00:00,FR*V75*EPX16*29*2,Disponible,available,8 Rue Rémusat 75016 Paris,16e Arrondissement,48.847847,2.272306
+2026-12-24T23:16:14+00:00,2026-12-24T23:14:30+00:00,FR*V75*EPX11*12*3,Disponible,available,125 Bis Avenue Parmentier 75011 Paris,11e Arrondissement,48.86908,2.371679
+2026-12-24T23:16:14+00:00,2026-12-24T23:14:33+00:00,FR*V75*EPX13*20*2,Disponible,available,10 Rue du Docteur Leray 75013 Paris,13e Arrondissement,48.82325,2.354296
+2026-12-24T23:16:14+00:00,2026-12-24T23:11:59+00:00,FR*V75*EPX09*03*3,Disponible,available,28 Rue d'Aumale 75009 Paris,09e Arrondissement,48.878643,2.3347774
+2026-12-24T23:16:14+00:00,2026-12-24T23:11:04+00:00,FR*V75*EPX19*09*1,Disponible,available,16 Rue de Botzaris 75019 Paris,19e Arrondissement,48.8769,2.3812
+2026-12-24T23:16:14+00:00,2026-12-24T23:11:51+00:00,FR*V75*EPX07*05*2,Disponible,available,2 Rue Duroc 75007 Paris,07e Arrondissement,48.84828,2.315725
+2026-12-24T23:16:14+00:00,2026-12-24T23:12:11+00:00,FR*V75*EPX08*19*6,Disponible,available,43 Rue de Monceau 75008 Paris,08e Arrondissement,48.877834,2.310832
+2026-12-24T23:16:14+00:00,2026-12-24T23:12:58+00:00,FR*V75*EPX17*25*4,Occupé (en charge),occupied,170 boulevard Pereire 75017 Paris,17e Arrondissement,48.882423,2.2922037
+2026-12-24T23:16:14+00:00,2026-12-24T23:14:32+00:00,FR*V75*EPX16*27*5,Disponible,available,180 Avenue Victor Hugo 75016 Paris,16e Arrondissement,48.865818,2.2762194
+2026-12-24T23:16:14+00:00,2026-12-24T23:13:42+00:00,FR*V75*EPX06*11*5,Disponible,available,6 Rue Michelet 75006 Paris,06e Arrondissement,48.842564,2.3363895
