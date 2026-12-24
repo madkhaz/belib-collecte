@@ -40,3 +40,11 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-24T00:18:56+00:00,2026-12-24T00:14:39+00:00,FR*V75*EPX15*27*2,Disponible,available,4 Rue Beaugrenelle 75015 Paris,15e Arrondissement,48.8479,2.2847
 2026-12-24T00:18:56+00:00,2026-12-24T00:15:18+00:00,FR*V75*EPX17*10*1,Occupé (en charge),occupied,67 Rue Dulong 75017 Paris,17e Arrondissement,48.8863,2.3151
 2026-12-24T00:18:56+00:00,2026-12-24T00:15:57+00:00,FR*V75*EPX13*15*4,Occupé (en charge),occupied,245 Rue de Tolbiac 75013 Paris,13e Arrondissement,48.826233,2.34245
+2026-12-24T00:23:48+00:00,2026-12-24T00:22:05+00:00,FR*V75*EPX15*36*2,Disponible,available,41 Boulevard Pasteur 75015 Paris,15e Arrondissement,48.842644,2.313266
+2026-12-24T00:23:48+00:00,2026-12-24T00:19:03+00:00,FR*V75*EPX03*02*1,En maintenance,out_of_service,17 Place de la République 75003 Paris,Paris centre,48.86745,2.3630073
+2026-12-24T00:23:48+00:00,2026-12-24T00:21:19+00:00,FR*V75*EPX15*35*4,Disponible,available,4 Avenue du Maine 75015 Paris,15e Arrondissement,48.844707,2.3198109
+2026-12-24T00:23:48+00:00,2026-12-24T00:21:41+00:00,FR*V75*EPX09*03*3,En maintenance,out_of_service,28 Rue d'Aumale 75009 Paris,09e Arrondissement,48.878643,2.3347774
+2026-12-24T00:23:48+00:00,2026-12-24T00:21:15+00:00,FR*V75*EPX15*34*2,Disponible,available,67 Rue Mademoiselle 75015 Paris,15e Arrondissement,48.84348,2.2994812
+2026-12-24T00:23:48+00:00,2026-12-24T00:20:42+00:00,FR*V75*EPX12*17*2,Occupé (en charge),occupied,122 ter Rue de Picpus 75012 Paris,12e Arrondissement,48.837315,2.4022446
+2026-12-24T00:23:48+00:00,2026-12-24T00:21:37+00:00,FR*V75*EPX17*11*1,Occupé (en charge),occupied,210 Rue de Courcelles 75017 Paris,17e Arrondissement,48.8867,2.2955
+2026-12-24T00:23:48+00:00,2026-12-24T00:22:18+00:00,FR*V75*EPX15*35*3,Disponible,available,4 Avenue du Maine 75015 Paris,15e Arrondissement,48.844707,2.3198109
