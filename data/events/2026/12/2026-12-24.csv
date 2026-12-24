@@ -319,3 +319,14 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-24T04:13:34+00:00,2026-12-24T04:11:15+00:00,FR*V75*EPX02*08*5,Disponible,available,19 Rue Dalayrac 75002 Paris,Paris centre,48.86818,2.335097
 2026-12-24T04:13:34+00:00,2026-12-24T04:09:35+00:00,FR*V75*EPX05*11*3,Occupé (en charge),occupied,112 Rue Monge 75005 Paris,05e Arrondissement,48.839275,2.3507414
 2026-12-24T04:13:34+00:00,2026-12-24T04:08:12+00:00,FR*V75*EPX06*48*2*1,Disponible,available,4 Rue de Montfaucon 75006 Paris,06e Arrondissement,48.852833,2.335829
+2026-12-24T04:30:31+00:00,2026-12-24T04:23:53+00:00,FR*V75*EPX12*17*1,Occupé (en charge),occupied,122 ter Rue de Picpus 75012 Paris,12e Arrondissement,48.837315,2.4022446
+2026-12-24T04:30:31+00:00,2026-12-24T04:13:23+00:00,FR*V75*EPX11*02*4,Occupé (en charge),occupied,162 Rue de la Roquette 75011 Paris,11e Arrondissement,48.858604,2.384125
+2026-12-24T04:30:31+00:00,2026-12-24T04:29:03+00:00,FR*V75*EPX18*12*1,En maintenance,out_of_service,120 Rue Ordener 75018 Paris,18e Arrondissement,48.893276,2.3395
+2026-12-24T04:30:31+00:00,2026-12-24T04:24:40+00:00,FR*V75*EPX15*28*2,Disponible,available,108 Rue Balard 75015 Paris,15e Arrondissement,48.8373,2.2787
+2026-12-24T04:30:31+00:00,2026-12-24T04:24:48+00:00,FR*V75*EPX02*08*5,En maintenance,out_of_service,19 Rue Dalayrac 75002 Paris,Paris centre,48.86818,2.335097
+2026-12-24T04:30:31+00:00,2026-12-24T04:14:51+00:00,FR*V75*EPX02*01*4,Disponible,available,21 Rue Notre-Dame des Victoires 75002 Paris,Paris centre,48.869698,2.3423247
+2026-12-24T04:30:31+00:00,2026-12-24T04:28:32+00:00,FR*V75*EPX08*16*1,Occupé (en charge),occupied,12 Avenue de Messine 75008 Paris,08e Arrondissement,48.87593,2.314194
+2026-12-24T04:30:31+00:00,2026-12-24T04:26:13+00:00,FR*V75*EPX16*18*3,Disponible,available,157 Boulevard Murat 75016 Paris,16e Arrondissement,48.8379,2.2628
+2026-12-24T04:30:31+00:00,2026-12-24T04:13:08+00:00,FR*V75*EPX08*16*5,Occupé (en charge),occupied,12 Avenue de Messine 75008 Paris,08e Arrondissement,48.87593,2.314194
+2026-12-24T04:30:31+00:00,2026-12-24T04:16:05+00:00,FR*V75*E9015*01*1,Occupé (en charge),occupied,18 Avenue Emile Zola 75015 Paris,15e Arrondissement,48.846214,2.279884
+2026-12-24T04:30:31+00:00,2026-12-24T04:23:32+00:00,FR*V75*EPX15*20*1,En maintenance,out_of_service,43 Rue du Docteur Finlay 75015 Paris,15e Arrondissement,48.8512,2.2913
