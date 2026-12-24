@@ -8985,3 +8985,17 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-24T21:49:25+00:00,2026-12-24T21:46:57+00:00,FR*V75*EPX09*13*4,Disponible,available,76 Rue de la Victoire 75009 PARIS,09e Arrondissement,48.875435,2.332551
 2026-12-24T21:49:25+00:00,2026-12-24T21:45:42+00:00,FR*V75*EPX12*11*2,Occupé (en charge),occupied,3 Rue Henard 75012 Paris,12e Arrondissement,48.84154,2.389211
 2026-12-24T21:49:25+00:00,2026-12-24T21:45:36+00:00,FR*V75*EPX02*03*4,Occupé (en charge),occupied,43 Rue Vivienne 75002 Paris,Paris centre,48.870564,2.3408933
+2026-12-24T21:54:17+00:00,2026-12-24T21:48:26+00:00,FR*V75*EPX05*04*5,Disponible,available,99 Rue Monge 75005 Paris,05e Arrondissement,48.84116,2.352454
+2026-12-24T21:54:17+00:00,2026-12-24T21:49:46+00:00,FR*V75*EPX16*08*4,Disponible,available,14 Avenue Théophile Gauthier 75016 Paris,16e Arrondissement,48.850754,2.2739246
+2026-12-24T21:54:17+00:00,2026-12-24T21:52:48+00:00,FR*V75*EPX17*17*1,Disponible,available,50 Boulevard Pereire 75017 Paris,17e Arrondissement,48.887695,2.3050365
+2026-12-24T21:54:17+00:00,2026-12-24T21:51:28+00:00,FR*V75*EPX15*12*2,Disponible,available,44 Rue Paul Barruel 75015 Paris,15e Arrondissement,48.837364,2.3059905
+2026-12-24T21:54:17+00:00,2026-12-24T21:53:50+00:00,FR*V75*EPX15*29*3,Disponible,available,78 Avenue de Suffren 75015 Paris,15e Arrondissement,48.851833,2.2997985
+2026-12-24T21:54:17+00:00,2026-12-24T21:50:12+00:00,FR*V75*EPX04*08*4,Disponible,available,37 Rue Sainte-Croix de la Bretonnerie 75004 Paris,Paris centre,48.858505,2.3543751
+2026-12-24T21:54:17+00:00,2026-12-24T21:51:50+00:00,FR*V75*EPX02*03*3,Disponible,available,43 Rue Vivienne 75002 Paris,Paris centre,48.870564,2.3408933
+2026-12-24T21:54:17+00:00,2026-12-24T21:48:19+00:00,FR*V75*EPX06*02*4,Occupé (en charge),occupied,8 Rue Danton 75006 Paris,06e Arrondissement,48.85262,2.342107
+2026-12-24T21:54:17+00:00,2026-12-24T21:48:16+00:00,FR*V75*EPX13*13*6,Occupé (en charge),occupied,24 Rue Vulpian 75013 Paris,13e Arrondissement,48.83105,2.3460584
+2026-12-24T21:54:17+00:00,2026-12-24T21:52:37+00:00,FR*V75*EPX13*02*2,En maintenance,out_of_service,131 Rue de Chevaleret 75013 Paris,13e Arrondissement,48.83186,2.372548
+2026-12-24T21:54:17+00:00,2026-12-24T21:52:43+00:00,FR*V75*EPX13*15*2,Disponible,available,245 Rue de Tolbiac 75013 Paris,13e Arrondissement,48.826233,2.34245
+2026-12-24T21:54:17+00:00,2026-12-24T21:49:55+00:00,FR*V75*EPX17*21*4,Occupé (en charge),occupied,42 Rue Brunel 75017 Paris,17e Arrondissement,48.878845,2.2878556
+2026-12-24T21:54:17+00:00,2026-12-24T21:49:53+00:00,FR*V75*EPX09*03*4,Occupé (en charge),occupied,28 Rue d'Aumale 75009 Paris,09e Arrondissement,48.878643,2.3347774
+2026-12-24T21:54:17+00:00,2026-12-24T21:53:23+00:00,FR*V75*EPX07*08*1,Disponible,available,45 Avenue de la Bourdonnais 75007 Paris,07e Arrondissement,48.85807,2.299582
