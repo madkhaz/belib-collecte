@@ -54,3 +54,10 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-24T00:28:40+00:00,2026-12-24T00:27:38+00:00,FR*V75*EPX09*07*1,Disponible,available,8 boulevard de la Madeleine 75009 Paris,09e Arrondissement,48.86972,2.326691
 2026-12-24T00:28:40+00:00,2026-12-24T00:28:05+00:00,FR*V75*EPX08*49*4*1,Occupé (en charge),occupied,11 rue d'Artois 75008 Paris,08e Arrondissement,48.87301,2.3077497
 2026-12-24T00:28:40+00:00,2026-12-24T00:27:41+00:00,FR*V75*EPX15*60*2*1,Occupé (en charge),occupied,19 Rue Émile Duclaux 75015 Paris,15e Arrondissement,48.842052,2.309137
+2026-12-24T00:33:32+00:00,2026-12-24T00:30:34+00:00,FR*V75*EPX19*05*5,Occupé (en charge),occupied,126 Rue d'Aubervilliers 75019 Paris,19e Arrondissement,48.8917,2.3691
+2026-12-24T00:33:32+00:00,2026-12-24T00:30:34+00:00,FR*V75*EPX17*18*5,En maintenance,out_of_service,77 Avenue de Wagram 75017 Paris,17e Arrondissement,48.88003,2.2995074
+2026-12-24T00:33:32+00:00,2026-12-24T00:31:45+00:00,FR*V75*EPX13*06*5,Occupé (en charge),occupied,12 Rue Darmesteter 75013 Paris,13e Arrondissement,48.82315,2.3753989
+2026-12-24T00:33:32+00:00,2026-12-24T00:31:41+00:00,FR*V75*EPX10*05*3,Occupé (en charge),occupied,31 Rue Beaurepaire 75010 Paris,10e Arrondissement,48.87119,2.364206
+2026-12-24T00:33:32+00:00,2026-12-24T00:31:12+00:00,FR*V75*E9007*06*3,Disponible,available,2 Rue Pérignon 75007 Paris,07e Arrondissement,48.84793,2.309952
+2026-12-24T00:33:32+00:00,2026-12-24T00:30:46+00:00,FR*V75*EPX20*04*2,En maintenance,out_of_service,5 bis Rue du Capitaine Ferber 75020 Paris,20e Arrondissement,48.86536,2.405207
+2026-12-24T00:33:32+00:00,2026-12-24T00:33:18+00:00,FR*V75*EPX10*01*4,Disponible,available,1 Rue Pierre Chausson 75010 Paris,10e Arrondissement,48.87026,2.3600461
