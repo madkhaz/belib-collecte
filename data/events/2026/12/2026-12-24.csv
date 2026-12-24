@@ -197,3 +197,6 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-24T02:23:22+00:00,2026-12-24T02:18:49+00:00,FR*V75*EPX11*15*3,En maintenance,out_of_service,104 Avenue Ledru Rollin 75011 Paris,11e Arrondissement,48.85189,2.376434
 2026-12-24T02:23:22+00:00,2026-12-24T02:19:31+00:00,FR*V75*EPX16*28*7,Disponible,available,23 Boulevard Delessert 75016 Paris,16e Arrondissement,48.85857,2.2851212
 2026-12-24T02:23:22+00:00,2026-12-24T02:19:22+00:00,FR*V75*EPX20*04*2,En maintenance,out_of_service,5 bis Rue du Capitaine Ferber 75020 Paris,20e Arrondissement,48.86536,2.405207
+2026-12-24T02:28:14+00:00,2026-12-24T02:23:59+00:00,FR*V75*EPX03*02*1,Occupé (en charge),occupied,17 Place de la République 75003 Paris,Paris centre,48.86745,2.3630073
+2026-12-24T02:28:14+00:00,2026-12-24T02:24:38+00:00,FR*V75*E9009*01*3,Disponible,available,31 Boulevard de Clichy 75009 Paris,09e Arrondissement,48.88264,2.335728
+2026-12-24T02:28:14+00:00,2026-12-24T02:24:13+00:00,FR*V75*EPX16*14*1,En maintenance,out_of_service,42 bis Avenue Georges Mandel 75016 Paris,16e Arrondissement,48.864,2.2806
