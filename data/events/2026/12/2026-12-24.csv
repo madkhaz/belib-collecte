@@ -393,3 +393,8 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-24T05:04:37+00:00,2026-12-24T04:44:06+00:00,FR*V75*EPX15*06*2,Inconnu,unknown,11 Rue Gerbert 75015 Paris,15e Arrondissement,48.839577,2.2986453
 2026-12-24T05:04:37+00:00,2026-12-24T04:58:23+00:00,FR*V75*EPX19*11*3,Occupé (en charge),occupied,82 Rue de Crimée 75019 Paris,19e Arrondissement,48.8824,2.3866
 2026-12-24T05:04:37+00:00,2026-12-24T05:00:31+00:00,FR*V75*EPX17*22*2,Disponible,available,28 Avenue de Niel 75017 Paris,17e Arrondissement,48.88103,2.2956283
+2026-12-24T05:09:29+00:00,2026-12-24T05:05:58+00:00,FR*V75*EPX10*05*1,Occupé (en charge),occupied,31 Rue Beaurepaire 75010 Paris,10e Arrondissement,48.87119,2.364206
+2026-12-24T05:09:29+00:00,2026-12-24T05:07:07+00:00,FR*V75*EPX11*18*5,Disponible,available,105 avenue de la République 75011 Paris,11e Arrondissement,48.86322,2.3862243
+2026-12-24T05:09:29+00:00,2026-12-24T05:06:56+00:00,FR*V75*E9016*04*1,Occupé (en charge),occupied,4 Avenue Marcel Doret 75016 Paris,16e Arrondissement,48.837055,2.259932
+2026-12-24T05:09:29+00:00,2026-12-24T05:05:49+00:00,FR*V75*EPX15*35*4,Occupé (en charge),occupied,4 Avenue du Maine 75015 Paris,15e Arrondissement,48.844707,2.3198109
+2026-12-24T05:09:29+00:00,2026-12-24T05:09:23+00:00,FR*V75*EPX16*42*2*1,Occupé (en charge),occupied,5-7 Boulevard Murat 75016 Paris,16e Arrondissement,48.847607,2.2590032
