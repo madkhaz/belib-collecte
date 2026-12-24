@@ -259,3 +259,10 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-24T03:12:10+00:00,2026-12-24T03:09:52+00:00,FR*V75*EPX02*08*5,En maintenance,out_of_service,19 Rue Dalayrac 75002 Paris,Paris centre,48.86818,2.335097
 2026-12-24T03:12:10+00:00,2026-12-24T03:09:08+00:00,FR*V75*E9017*06*2,Disponible,available,81 Rue de Rome 75017 Paris,17e Arrondissement,48.882717,2.319768
 2026-12-24T03:12:10+00:00,2026-12-24T03:08:54+00:00,FR*V75*EPX01*04*6,Occupé (en charge),occupied,12 Rue des Pyramides 75001 Paris,Paris centre,48.86486,2.3329713
+2026-12-24T03:17:02+00:00,2026-12-24T03:12:53+00:00,FR*V75*E9017*04*3,Disponible,available,12 Boulevard de Courcelles 75017 Paris,17e Arrondissement,48.88117,2.313751
+2026-12-24T03:17:02+00:00,2026-12-24T03:12:01+00:00,FR*V75*EPX11*18*5,Occupé (en charge),occupied,105 avenue de la République 75011 Paris,11e Arrondissement,48.86322,2.3862243
+2026-12-24T03:17:02+00:00,2026-12-24T03:14:39+00:00,FR*V75*EPX08*01*3,Disponible,available,62 Rue Pierre Charron 75008 Paris,08e Arrondissement,48.869644,2.3036203
+2026-12-24T03:17:02+00:00,2026-12-24T03:13:51+00:00,FR*V75*EPX11*17*3,Disponible,available,110 Boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.864063,2.3713984
+2026-12-24T03:17:02+00:00,2026-12-24T03:11:49+00:00,FR*V75*EPX20*10*1,Occupé (en charge),occupied,2 Rue des Couronnes 75020 Paris,20e Arrondissement,48.8692,2.3809
+2026-12-24T03:17:02+00:00,2026-12-24T03:13:56+00:00,FR*V75*EPX05*04*1,Occupé (en charge),occupied,99 Rue Monge 75005 Paris,05e Arrondissement,48.84116,2.352454
+2026-12-24T03:17:02+00:00,2026-12-24T03:13:41+00:00,FR*V75*EPX08*11*4,Occupé (en charge),occupied,37 Rue la Boétie 75008 Paris,08e Arrondissement,48.8737,2.314663
