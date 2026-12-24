@@ -8702,3 +8702,15 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-24T20:45:38+00:00,2026-12-24T20:43:19+00:00,FR*V75*EPX12*18*7,Occupé (en charge),occupied,5 boulevard de Bercy 75012 Paris,12e Arrondissement,48.84036,2.378739
 2026-12-24T20:45:38+00:00,2026-12-24T20:45:00+00:00,FR*V75*EPX08*02*5,Occupé (en charge),occupied,19 Rue du Chateaubriand 75008 Paris,08e Arrondissement,48.873478,2.3008885
 2026-12-24T20:45:38+00:00,2026-12-24T20:44:40+00:00,FR*V75*EPX15*15*3,Disponible,available,79 Rue de Lourmel 75015 Paris,15e Arrondissement,48.845108,2.287503
+2026-12-24T20:50:31+00:00,2026-12-24T20:47:11+00:00,FR*V75*E9016*09*1,Disponible,available,2 Rue Chardon Lagache 75016 Paris,16e Arrondissement,48.84676,2.268339
+2026-12-24T20:50:31+00:00,2026-12-24T20:47:12+00:00,FR*V75*EPX08*05*4,Occupé (en charge),occupied,42 Avenue de Friedland 75008 Paris,08e Arrondissement,48.874165,2.2976358
+2026-12-24T20:50:31+00:00,2026-12-24T20:46:54+00:00,FR*V75*EPX16*12*3,Occupé (en charge),occupied,68 Avenue Mozart 75016 Paris,16e Arrondissement,48.8534,2.2685
+2026-12-24T20:50:31+00:00,2026-12-24T20:45:30+00:00,FR*V75*EPX16*17*4,En maintenance,out_of_service,77 Boulevard Exelmans 75016 Paris,16e Arrondissement,48.8433,2.2595
+2026-12-24T20:50:31+00:00,2026-12-24T20:48:54+00:00,FR*V75*EPX15*05*1,Occupé (en charge),occupied,192 Rue de la Croix Nivert 75015 Paris,15e Arrondissement,48.838886,2.2892983
+2026-12-24T20:50:31+00:00,2026-12-24T20:46:43+00:00,FR*V75*EPX17*21*4,Disponible,available,42 Rue Brunel 75017 Paris,17e Arrondissement,48.878845,2.2878556
+2026-12-24T20:50:31+00:00,2026-12-24T20:45:41+00:00,FR*V75*EPX19*05*1,Occupé (en charge),occupied,126 Rue d'Aubervilliers 75019 Paris,19e Arrondissement,48.8917,2.3691
+2026-12-24T20:50:31+00:00,2026-12-24T20:48:05+00:00,FR*V75*E9020*05*1,Occupé (en charge),occupied,104 Rue Louis Lumière 75020 Paris,20e Arrondissement,48.863766,2.41177
+2026-12-24T20:50:31+00:00,2026-12-24T20:45:11+00:00,FR*V75*EPX10*05*6,Disponible,available,31 Rue Beaurepaire 75010 Paris,10e Arrondissement,48.87119,2.364206
+2026-12-24T20:50:31+00:00,2026-12-24T20:49:37+00:00,FR*V75*EPX11*16*1,Occupé (en charge),occupied,1 Rue Roubo 75011 Paris,11e Arrondissement,48.849968,2.387246
+2026-12-24T20:50:31+00:00,2026-12-24T20:47:15+00:00,FR*V75*EPX11*19*2,Occupé (en charge),occupied,86-88 Avenue Philippe Auguste 75011 Paris,11e Arrondissement,48.85526,2.3919823
+2026-12-24T20:50:31+00:00,2026-12-24T20:48:42+00:00,FR*V75*EPX08*02*6,Occupé (en charge),occupied,19 Rue du Chateaubriand 75008 Paris,08e Arrondissement,48.873478,2.3008885
