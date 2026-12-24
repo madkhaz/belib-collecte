@@ -190,3 +190,10 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-24T02:18:29+00:00,2026-12-24T02:16:14+00:00,FR*V75*EPX16*39*2*1,Occupé (en charge),occupied,89 Av.Kléber 75016 Paris,16e Arrondissement,48.86408,2.2883
 2026-12-24T02:18:29+00:00,2026-12-24T02:13:50+00:00,FR*V75*EPX11*12*5,Disponible,available,125 Bis Avenue Parmentier 75011 Paris,11e Arrondissement,48.86908,2.371679
 2026-12-24T02:18:29+00:00,2026-12-24T02:13:10+00:00,FR*V75*EPX07*08*1,Occupé (en charge),occupied,45 Avenue de la Bourdonnais 75007 Paris,07e Arrondissement,48.85807,2.299582
+2026-12-24T02:23:22+00:00,2026-12-24T02:22:26+00:00,FR*V75*EPX03*02*1,En maintenance,out_of_service,17 Place de la République 75003 Paris,Paris centre,48.86745,2.3630073
+2026-12-24T02:23:22+00:00,2026-12-24T02:20:29+00:00,FR*V75*EPX16*18*4,En maintenance,out_of_service,157 Boulevard Murat 75016 Paris,16e Arrondissement,48.8379,2.2628
+2026-12-24T02:23:22+00:00,2026-12-24T02:18:19+00:00,FR*V75*EPX20*20*1,Occupé (en charge),occupied,86 Rue Pelleport 75020 Paris,20e Arrondissement,48.867603,2.4021437
+2026-12-24T02:23:22+00:00,2026-12-24T02:19:06+00:00,FR*V75*EPX20*03*1,En maintenance,out_of_service,14 Rue Sorbier 75020 Paris,20e Arrondissement,48.86732,2.3906963
+2026-12-24T02:23:22+00:00,2026-12-24T02:18:49+00:00,FR*V75*EPX11*15*3,En maintenance,out_of_service,104 Avenue Ledru Rollin 75011 Paris,11e Arrondissement,48.85189,2.376434
+2026-12-24T02:23:22+00:00,2026-12-24T02:19:31+00:00,FR*V75*EPX16*28*7,Disponible,available,23 Boulevard Delessert 75016 Paris,16e Arrondissement,48.85857,2.2851212
+2026-12-24T02:23:22+00:00,2026-12-24T02:19:22+00:00,FR*V75*EPX20*04*2,En maintenance,out_of_service,5 bis Rue du Capitaine Ferber 75020 Paris,20e Arrondissement,48.86536,2.405207
