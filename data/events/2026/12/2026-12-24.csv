@@ -280,3 +280,5 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-24T03:34:36+00:00,2026-12-24T03:30:10+00:00,FR*V75*EPX14*14*6,Disponible,available,8 Avenue de la Porte de Montrouge 75014 Paris,14e Arrondissement,48.82306,2.322823
 2026-12-24T03:34:36+00:00,2026-12-24T03:30:10+00:00,FR*V75*EPX16*14*1,En maintenance,out_of_service,42 bis Avenue Georges Mandel 75016 Paris,16e Arrondissement,48.864,2.2806
 2026-12-24T03:34:36+00:00,2026-12-24T03:31:58+00:00,FR*V75*EPX15*12*4,Occupé (en charge),occupied,44 Rue Paul Barruel 75015 Paris,15e Arrondissement,48.837364,2.3059905
+2026-12-24T03:39:28+00:00,2026-12-24T03:34:24+00:00,FR*V75*EPX16*18*4,Occupé (en charge),occupied,157 Boulevard Murat 75016 Paris,16e Arrondissement,48.8379,2.2628
+2026-12-24T03:39:28+00:00,2026-12-24T03:36:19+00:00,FR*V75*E9012*08*3,Occupé (en charge),occupied,10 Rue Villiot 75012 Paris,12e Arrondissement,48.841206,2.3748827
