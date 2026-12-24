@@ -61,3 +61,12 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-24T00:33:32+00:00,2026-12-24T00:31:12+00:00,FR*V75*E9007*06*3,Disponible,available,2 Rue Pérignon 75007 Paris,07e Arrondissement,48.84793,2.309952
 2026-12-24T00:33:32+00:00,2026-12-24T00:30:46+00:00,FR*V75*EPX20*04*2,En maintenance,out_of_service,5 bis Rue du Capitaine Ferber 75020 Paris,20e Arrondissement,48.86536,2.405207
 2026-12-24T00:33:32+00:00,2026-12-24T00:33:18+00:00,FR*V75*EPX10*01*4,Disponible,available,1 Rue Pierre Chausson 75010 Paris,10e Arrondissement,48.87026,2.3600461
+2026-12-24T00:38:25+00:00,2026-12-24T00:35:48+00:00,FR*V75*EPX19*03*6,Occupé (en charge),occupied,1 Rue Jacques Duchesne 75019 Paris,19e Arrondissement,48.898933,2.3740363
+2026-12-24T00:38:25+00:00,2026-12-24T00:36:48+00:00,FR*V75*EPX09*51*1*1,Disponible,available,26 avenue Trudaine 75009 Paris,09e Arrondissement,48.881023,2.3410876
+2026-12-24T00:38:25+00:00,2026-12-24T00:37:31+00:00,FR*V75*EPX16*19*4,Occupé (en charge),occupied,1 Avenue Marceau 75016 Paris,16e Arrondissement,48.8655,2.2996
+2026-12-24T00:38:25+00:00,2026-12-24T00:37:15+00:00,FR*V75*EPX20*14*2,Occupé (en charge),occupied,15 Boulevard Mortier 75020 Paris,20e Arrondissement,48.8657,2.4087
+2026-12-24T00:38:25+00:00,2026-12-24T00:33:39+00:00,FR*V75*E9016*08*1,Occupé (en charge),occupied,15 Boulevard Murat 75016 Paris,16e Arrondissement,48.846653,2.258213
+2026-12-24T00:38:25+00:00,2026-12-24T00:36:22+00:00,FR*V75*EPX11*12*5,Disponible,available,125 Bis Avenue Parmentier 75011 Paris,11e Arrondissement,48.86908,2.371679
+2026-12-24T00:38:25+00:00,2026-12-24T00:37:21+00:00,FR*V75*EPX17*10*3,Disponible,available,67 Rue Dulong 75017 Paris,17e Arrondissement,48.8863,2.3151
+2026-12-24T00:38:25+00:00,2026-12-24T00:34:00+00:00,FR*V75*EPX15*27*2,En maintenance,out_of_service,4 Rue Beaugrenelle 75015 Paris,15e Arrondissement,48.8479,2.2847
+2026-12-24T00:38:25+00:00,2026-12-24T00:37:44+00:00,FR*V75*EPX20*04*2,Occupé (en charge),occupied,5 bis Rue du Capitaine Ferber 75020 Paris,20e Arrondissement,48.86536,2.405207
