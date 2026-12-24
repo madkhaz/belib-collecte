@@ -372,3 +372,11 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-24T04:54:52+00:00,2026-12-24T04:52:12+00:00,FR*V75*EPX17*02*4,Disponible,available,12 Place du Général Koënig 75017 Paris,17e Arrondissement,48.88112,2.284095
 2026-12-24T04:54:52+00:00,2026-12-24T04:48:31+00:00,FR*V75*EPX15*15*3,Disponible,available,79 Rue de Lourmel 75015 Paris,15e Arrondissement,48.845108,2.287503
 2026-12-24T04:54:52+00:00,2026-12-24T04:48:58+00:00,FR*V75*EPX19*11*3,Occupé (en charge),occupied,82 Rue de Crimée 75019 Paris,19e Arrondissement,48.8824,2.3866
+2026-12-24T04:59:44+00:00,2026-12-24T04:56:53+00:00,FR*V75*E9019*02*3,Disponible,available,54 Boulevard Sérurier 75019 Paris,19e Arrondissement,48.88042,2.398476
+2026-12-24T04:59:44+00:00,2026-12-24T04:56:44+00:00,FR*V75*EPX10*01*1,Disponible,available,1 Rue Pierre Chausson 75010 Paris,10e Arrondissement,48.87026,2.3600461
+2026-12-24T04:59:44+00:00,2026-12-24T04:56:55+00:00,FR*V75*EPX07*16*2,Disponible,available,10 Rue jean Nicot 75007 Paris,07e Arrondissement,48.86113,2.3069868
+2026-12-24T04:59:44+00:00,2026-12-24T04:57:00+00:00,FR*V75*EPX15*33*1,Occupé (en charge),occupied,47 Rue de Vouillé 75015 Paris,15e Arrondissement,48.83389,2.3081343
+2026-12-24T04:59:44+00:00,2026-12-24T04:55:10+00:00,FR*V75*EPX15*27*2,Occupé (en charge),occupied,4 Rue Beaugrenelle 75015 Paris,15e Arrondissement,48.8479,2.2847
+2026-12-24T04:59:44+00:00,2026-12-24T04:55:53+00:00,FR*V75*EPX06*07*3,Occupé (en charge),occupied,38 Rue du Four 75006 Paris,06e Arrondissement,48.85245,2.3314662
+2026-12-24T04:59:44+00:00,2026-12-24T04:54:21+00:00,FR*V75*EPX15*37*1,Occupé (en charge),occupied,5 Place du Commerce 75015 Paris,15e Arrondissement,48.84545,2.292136
+2026-12-24T04:59:44+00:00,2026-12-24T04:57:59+00:00,FR*V75*EPX19*11*3,En maintenance,out_of_service,82 Rue de Crimée 75019 Paris,19e Arrondissement,48.8824,2.3866
