@@ -8,3 +8,15 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-24T00:04:03+00:00,2026-12-23T23:58:31+00:00,FR*V75*EPX07*15*5,Disponible,available,21 Boulevard des Invalides 75007 Paris,07e Arrondissement,48.85582,2.3152447
 2026-12-24T00:04:03+00:00,2026-12-24T00:00:44+00:00,FR*V75*EPX13*13*4,Disponible,available,24 Rue Vulpian 75013 Paris,13e Arrondissement,48.83105,2.3460584
 2026-12-24T00:04:19+00:00,2026-12-24T00:03:11+00:00,FR*V75*EPX17*21*1,Occupé (en charge),occupied,42 Rue Brunel 75017 Paris,17e Arrondissement,48.878845,2.2878556
+2026-12-24T00:09:11+00:00,2026-12-24T00:05:07+00:00,FR*V75*EPX08*07*4,Occupé (en charge),occupied,73 Rue de Rome 75008 Paris,08e Arrondissement,48.881832,2.32056
+2026-12-24T00:09:11+00:00,2026-12-24T00:03:20+00:00,FR*V75*EPX08*01*3,Occupé (en charge),occupied,62 Rue Pierre Charron 75008 Paris,08e Arrondissement,48.869644,2.3036203
+2026-12-24T00:09:11+00:00,2026-12-24T00:06:19+00:00,FR*V75*EPX11*17*3,Disponible,available,110 Boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.864063,2.3713984
+2026-12-24T00:09:11+00:00,2026-12-24T00:04:18+00:00,FR*V75*EPX06*02*4,Disponible,available,8 Rue Danton 75006 Paris,06e Arrondissement,48.85262,2.342107
+2026-12-24T00:09:11+00:00,2026-12-24T00:07:47+00:00,FR*V75*EPX03*03*4,Disponible,available,87 Boulevard Beaumarchais 75003 Paris,Paris centre,48.858967,2.36738
+2026-12-24T00:09:11+00:00,2026-12-24T00:03:30+00:00,FR*V75*EPX08*49*4*1,Disponible,available,11 rue d'Artois 75008 Paris,08e Arrondissement,48.87301,2.3077497
+2026-12-24T00:09:11+00:00,2026-12-24T00:03:37+00:00,FR*V75*EPX20*21*4,Disponible,available,5 rue Frédérick Lemaître 75020 Paris,20e Arrondissement,48.873646,2.3911798
+2026-12-24T00:09:11+00:00,2026-12-24T00:05:20+00:00,FR*V75*E9014*03*2,Disponible,available,9 Boulevard Edgar Quinet 75014 Paris,14e Arrondissement,48.841198,2.323891
+2026-12-24T00:09:11+00:00,2026-12-24T00:06:48+00:00,FR*V75*EPX19*15*6,Occupé (en charge),occupied,10 Avenue de la Porte d'Aubervilliers 75019 Paris,19e Arrondissement,48.899334,2.371162
+2026-12-24T00:09:11+00:00,2026-12-24T00:07:27+00:00,FR*V75*EPX08*16*5,En maintenance,out_of_service,12 Avenue de Messine 75008 Paris,08e Arrondissement,48.87593,2.314194
+2026-12-24T00:09:11+00:00,2026-12-24T00:05:45+00:00,FR*V75*EPX14*05*6,Disponible,available,1 Rue Boulard 75014 Paris,14e Arrondissement,48.834854,2.3297832
+2026-12-24T00:09:11+00:00,2026-12-24T00:07:46+00:00,FR*V75*EPX11*19*3,Occupé (en charge),occupied,86-88 Avenue Philippe Auguste 75011 Paris,11e Arrondissement,48.85526,2.3919823
