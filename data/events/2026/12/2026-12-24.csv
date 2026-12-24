@@ -221,3 +221,10 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-24T02:42:55+00:00,2026-12-24T02:40:42+00:00,FR*V75*EPX14*04*1,Occupé (en charge),occupied,10 Rue Castagnou 75014 Paris,14e Arrondissement,48.83273,2.32608
 2026-12-24T02:42:55+00:00,2026-12-24T02:39:39+00:00,FR*V75*EPX11*55*4*1,Disponible,available,8 boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.85447,2.37017
 2026-12-24T02:42:55+00:00,2026-12-24T02:39:48+00:00,FR*V75*EPX10*10*4,Occupé (en charge),occupied,28 Rue de Paradis 75010 Paris,10e Arrondissement,48.875076,2.352321
+2026-12-24T02:47:48+00:00,2026-12-24T02:43:27+00:00,FR*V75*EPX16*29*4,En maintenance,out_of_service,8 Rue Rémusat 75016 Paris,16e Arrondissement,48.847847,2.272306
+2026-12-24T02:47:48+00:00,2026-12-24T02:42:38+00:00,FR*V75*EPX11*09*4,Occupé (en charge),occupied,2 Avenue de Taillebourg 75011 Paris,11e Arrondissement,48.84948,2.397761
+2026-12-24T02:47:48+00:00,2026-12-24T02:43:53+00:00,FR*V75*EPX11*18*3,En maintenance,out_of_service,105 avenue de la République 75011 Paris,11e Arrondissement,48.86322,2.3862243
+2026-12-24T02:47:48+00:00,2026-12-24T02:42:39+00:00,FR*V75*EPX15*14*3,Disponible,available,95 Rue des Morillons 75015 Paris,15e Arrondissement,48.831997,2.3048475
+2026-12-24T02:47:48+00:00,2026-12-24T02:44:04+00:00,FR*V75*EPX19*11*1,En maintenance,out_of_service,82 Rue de Crimée 75019 Paris,19e Arrondissement,48.8824,2.3866
+2026-12-24T02:47:48+00:00,2026-12-24T02:42:54+00:00,FR*V75*EPX15*21*1,Disponible,available,1 Rue Jean Sicard 75015 Paris,15e Arrondissement,48.8287,2.2989
+2026-12-24T02:47:48+00:00,2026-12-24T02:44:03+00:00,FR*V75*EPX15*06*2,Disponible,available,11 Rue Gerbert 75015 Paris,15e Arrondissement,48.839577,2.2986453
