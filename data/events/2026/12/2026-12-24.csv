@@ -9143,3 +9143,14 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-24T22:23:49+00:00,2026-12-24T22:20:54+00:00,FR*V75*EPX16*27*6,Disponible,available,180 Avenue Victor Hugo 75016 Paris,16e Arrondissement,48.865818,2.2762194
 2026-12-24T22:23:49+00:00,2026-12-24T22:22:58+00:00,FR*V75*EPX17*02*4,Disponible,available,12 Place du Général Koënig 75017 Paris,17e Arrondissement,48.88112,2.284095
 2026-12-24T22:23:49+00:00,2026-12-24T22:21:23+00:00,FR*V75*EPX17*22*2,Disponible,available,28 Avenue de Niel 75017 Paris,17e Arrondissement,48.88103,2.2956283
+2026-12-24T22:28:41+00:00,2026-12-24T22:24:08+00:00,FR*V75*EPX13*22*1,Disponible,available,67 Avenue Edisson 75013 PARIS,13e Arrondissement,48.829895,2.3587494
+2026-12-24T22:28:41+00:00,2026-12-24T22:23:39+00:00,FR*V75*EPX08*08*2,Occupé (en charge),occupied,9 Boulevard des Batignolles 75008 Paris,08e Arrondissement,48.883015,2.325922
+2026-12-24T22:28:41+00:00,2026-12-24T22:24:28+00:00,FR*V75*EPX12*12*2,Disponible,available,44 Rue des Pirogues de Bercy 75012 Paris,12e Arrondissement,48.833412,2.388111
+2026-12-24T22:28:41+00:00,2026-12-24T22:24:56+00:00,FR*V75*EPX16*13*5,Occupé (en charge),occupied,115 Avenue de Malakoff 75016 Paris,16e Arrondissement,48.8735,2.2843
+2026-12-24T22:28:41+00:00,2026-12-24T22:23:03+00:00,FR*V75*EPX15*13*5,Disponible,available,29 Rue Cotentin 75015 Paris,15e Arrondissement,48.838547,2.312675
+2026-12-24T22:28:41+00:00,2026-12-24T22:25:16+00:00,FR*V75*EPX06*01*3,Disponible,available,9 Rue Lobineau 75006 Paris,06e Arrondissement,48.8516,2.3361368
+2026-12-24T22:28:41+00:00,2026-12-24T22:23:43+00:00,FR*V75*EPX04*06*4,Occupé (en charge),occupied,8 Quai du Marché Neuf 75004 Paris,Paris centre,48.8542,2.345341
+2026-12-24T22:28:41+00:00,2026-12-24T22:25:22+00:00,FR*V75*EPX08*13*2,Occupé (en charge),occupied,38 Rue François 1er 75008 Paris,08e Arrondissement,48.86821,2.3046348
+2026-12-24T22:28:41+00:00,2026-12-24T22:25:10+00:00,FR*V75*EPX12*16*2,Disponible,available,7 Rue de Pommard 75012 Paris,12e Arrondissement,48.835518,2.3850355
+2026-12-24T22:28:41+00:00,2026-12-24T22:23:15+00:00,FR*V75*EPX13*02*1,Occupé (en charge),occupied,131 Rue de Chevaleret 75013 Paris,13e Arrondissement,48.83186,2.372548
+2026-12-24T22:28:41+00:00,2026-12-24T22:25:06+00:00,FR*V75*EPX17*17*3,Disponible,available,50 Boulevard Pereire 75017 Paris,17e Arrondissement,48.887695,2.3050365
