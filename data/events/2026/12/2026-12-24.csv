@@ -282,3 +282,8 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-24T03:34:36+00:00,2026-12-24T03:31:58+00:00,FR*V75*EPX15*12*4,Occupé (en charge),occupied,44 Rue Paul Barruel 75015 Paris,15e Arrondissement,48.837364,2.3059905
 2026-12-24T03:39:28+00:00,2026-12-24T03:34:24+00:00,FR*V75*EPX16*18*4,Occupé (en charge),occupied,157 Boulevard Murat 75016 Paris,16e Arrondissement,48.8379,2.2628
 2026-12-24T03:39:28+00:00,2026-12-24T03:36:19+00:00,FR*V75*E9012*08*3,Occupé (en charge),occupied,10 Rue Villiot 75012 Paris,12e Arrondissement,48.841206,2.3748827
+2026-12-24T03:44:20+00:00,2026-12-24T03:39:07+00:00,FR*V75*EPX15*06*5,Occupé (en charge),occupied,11 Rue Gerbert 75015 Paris,15e Arrondissement,48.839577,2.2986453
+2026-12-24T03:44:20+00:00,2026-12-24T03:40:37+00:00,FR*V75*EPX08*11*4,Disponible,available,37 Rue la Boétie 75008 Paris,08e Arrondissement,48.8737,2.314663
+2026-12-24T03:44:20+00:00,2026-12-24T03:43:41+00:00,FR*V75*EPX16*30*3,Disponible,available,137 Rue de la Pompe 75016 Paris,16e Arrondissement,48.867313,2.280347
+2026-12-24T03:44:20+00:00,2026-12-24T03:42:07+00:00,FR*V75*EPX02*01*1,Disponible,available,21 Rue Notre-Dame des Victoires 75002 Paris,Paris centre,48.869698,2.3423247
+2026-12-24T03:44:20+00:00,2026-12-24T03:43:03+00:00,FR*V75*EPX09*03*2,En maintenance,out_of_service,28 Rue d'Aumale 75009 Paris,09e Arrondissement,48.878643,2.3347774
