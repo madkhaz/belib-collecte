@@ -212,3 +212,12 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-24T02:33:06+00:00,2026-12-24T02:28:53+00:00,FR*V75*EPX16*03*1,Occupé (en charge),occupied,2 Rue des Eaux 75016 Paris,16e Arrondissement,48.85666,2.2856026
 2026-12-24T02:33:06+00:00,2026-12-24T02:30:40+00:00,FR*V75*E9008*02*1,Disponible,available,72 Rue de Rome 75008 Paris,08e Arrondissement,48.8807,2.321369
 2026-12-24T02:33:06+00:00,2026-12-24T02:31:20+00:00,FR*V75*EPX14*01*1,Disponible,available,32 Rue Broussais 75014 Paris,14e Arrondissement,48.82844,2.336613
+2026-12-24T02:42:55+00:00,2026-12-24T02:37:17+00:00,FR*V75*EPX03*02*1,Occupé (en charge),occupied,17 Place de la République 75003 Paris,Paris centre,48.86745,2.3630073
+2026-12-24T02:42:55+00:00,2026-12-24T02:33:49+00:00,FR*V75*EPX16*29*4,Disponible,available,8 Rue Rémusat 75016 Paris,16e Arrondissement,48.847847,2.272306
+2026-12-24T02:42:55+00:00,2026-12-24T02:38:35+00:00,FR*V75*EPX15*28*2,Occupé (en charge),occupied,108 Rue Balard 75015 Paris,15e Arrondissement,48.8373,2.2787
+2026-12-24T02:42:55+00:00,2026-12-24T02:37:45+00:00,FR*V75*EPX11*09*4,En maintenance,out_of_service,2 Avenue de Taillebourg 75011 Paris,11e Arrondissement,48.84948,2.397761
+2026-12-24T02:42:55+00:00,2026-12-24T02:36:54+00:00,FR*V75*EPX11*12*5,Disponible,available,125 Bis Avenue Parmentier 75011 Paris,11e Arrondissement,48.86908,2.371679
+2026-12-24T02:42:55+00:00,2026-12-24T02:41:12+00:00,FR*V75*EPX19*01*1,Disponible,available,76 Rue Botzaris 75019 Paris,19e Arrondissement,48.879482,2.388647
+2026-12-24T02:42:55+00:00,2026-12-24T02:40:42+00:00,FR*V75*EPX14*04*1,Occupé (en charge),occupied,10 Rue Castagnou 75014 Paris,14e Arrondissement,48.83273,2.32608
+2026-12-24T02:42:55+00:00,2026-12-24T02:39:39+00:00,FR*V75*EPX11*55*4*1,Disponible,available,8 boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.85447,2.37017
+2026-12-24T02:42:55+00:00,2026-12-24T02:39:48+00:00,FR*V75*EPX10*10*4,Occupé (en charge),occupied,28 Rue de Paradis 75010 Paris,10e Arrondissement,48.875076,2.352321
