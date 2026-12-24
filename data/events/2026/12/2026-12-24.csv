@@ -342,3 +342,8 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-24T04:40:16+00:00,2026-12-24T04:39:06+00:00,FR*V75*EPX15*24*5,Disponible,available,139 Boulevard de Grenelle 75015 Paris,15e Arrondissement,48.8483,2.301
 2026-12-24T04:40:16+00:00,2026-12-24T04:37:18+00:00,FR*V75*EPX04*04*3,En maintenance,out_of_service,9 Boulevard Bourdon 75004 Paris,Paris centre,48.848423,2.366004
 2026-12-24T04:40:16+00:00,2026-12-24T04:37:26+00:00,FR*V75*EPX17*22*2,Occupé (en charge),occupied,28 Avenue de Niel 75017 Paris,17e Arrondissement,48.88103,2.2956283
+2026-12-24T04:45:08+00:00,2026-12-24T04:39:31+00:00,FR*V75*EPX18*17*3,Disponible,available,15 Rue Pierre Mauroy 75018 Paris,18e Arrondissement,48.89594,2.3579938
+2026-12-24T04:45:08+00:00,2026-12-24T04:40:39+00:00,FR*V75*EPX02*01*3,Disponible,available,21 Rue Notre-Dame des Victoires 75002 Paris,Paris centre,48.869698,2.3423247
+2026-12-24T04:45:08+00:00,2026-12-24T04:41:19+00:00,FR*V75*EPX17*18*5,Occupé (en charge),occupied,77 Avenue de Wagram 75017 Paris,17e Arrondissement,48.88003,2.2995074
+2026-12-24T04:45:08+00:00,2026-12-24T04:43:03+00:00,FR*V75*EPX10*10*3,Occupé (en charge),occupied,28 Rue de Paradis 75010 Paris,10e Arrondissement,48.875076,2.352321
+2026-12-24T04:45:08+00:00,2026-12-24T04:40:47+00:00,FR*V75*EPX08*16*5,Occupé (en charge),occupied,12 Avenue de Messine 75008 Paris,08e Arrondissement,48.87593,2.314194
