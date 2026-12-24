@@ -266,3 +266,9 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-24T03:17:02+00:00,2026-12-24T03:11:49+00:00,FR*V75*EPX20*10*1,Occupé (en charge),occupied,2 Rue des Couronnes 75020 Paris,20e Arrondissement,48.8692,2.3809
 2026-12-24T03:17:02+00:00,2026-12-24T03:13:56+00:00,FR*V75*EPX05*04*1,Occupé (en charge),occupied,99 Rue Monge 75005 Paris,05e Arrondissement,48.84116,2.352454
 2026-12-24T03:17:02+00:00,2026-12-24T03:13:41+00:00,FR*V75*EPX08*11*4,Occupé (en charge),occupied,37 Rue la Boétie 75008 Paris,08e Arrondissement,48.8737,2.314663
+2026-12-24T03:21:55+00:00,2026-12-24T03:19:21+00:00,FR*V75*EPX03*02*1,En maintenance,out_of_service,17 Place de la République 75003 Paris,Paris centre,48.86745,2.3630073
+2026-12-24T03:21:55+00:00,2026-12-24T03:17:16+00:00,FR*V75*EPX08*01*2,Occupé (en charge),occupied,62 Rue Pierre Charron 75008 Paris,08e Arrondissement,48.869644,2.3036203
+2026-12-24T03:21:55+00:00,2026-12-24T03:17:20+00:00,FR*V75*EPX09*13*2,En maintenance,out_of_service,76 Rue de la Victoire 75009 PARIS,09e Arrondissement,48.875435,2.332551
+2026-12-24T03:21:55+00:00,2026-12-24T03:20:56+00:00,FR*V75*EPX16*18*4,En maintenance,out_of_service,157 Boulevard Murat 75016 Paris,16e Arrondissement,48.8379,2.2628
+2026-12-24T03:21:55+00:00,2026-12-24T03:00:20+00:00,FR*V75*EPX15*06*4,Inconnu,unknown,11 Rue Gerbert 75015 Paris,15e Arrondissement,48.839577,2.2986453
+2026-12-24T03:21:55+00:00,2026-12-24T03:20:28+00:00,FR*V75*EPX06*48*2*1,Occupé (en charge),occupied,4 Rue de Montfaucon 75006 Paris,06e Arrondissement,48.852833,2.335829
