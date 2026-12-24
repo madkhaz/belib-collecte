@@ -9435,3 +9435,13 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-24T23:25:59+00:00,2026-12-24T23:23:23+00:00,FR*V75*EPX15*31*1,Occupé (en charge),occupied,44 Rue Sébastien Mercier 75015 Paris,15e Arrondissement,48.84391,2.279693
 2026-12-24T23:25:59+00:00,2026-12-24T23:23:35+00:00,FR*V75*EPX19*10*5,Occupé (en charge),occupied,8 Rue de Crimée 75019 Paris,19e Arrondissement,48.8777,2.3916
 2026-12-24T23:25:59+00:00,2026-12-24T23:21:41+00:00,FR*V75*EPX02*03*4,Disponible,available,43 Rue Vivienne 75002 Paris,Paris centre,48.870564,2.3408933
+2026-12-24T23:26:13+00:00,2026-12-24T23:24:52+00:00,FR*V75*EPX05*08*1,Disponible,available,66 Rue Gay-Lussac 75005 Paris,05e Arrondissement,48.842007,2.3430684
+2026-12-24T23:26:13+00:00,2026-12-24T23:23:43+00:00,FR*V75*EPX13*06*1,Disponible,available,12 Rue Darmesteter 75013 Paris,13e Arrondissement,48.82315,2.3753989
+2026-12-24T23:26:13+00:00,2026-12-24T23:24:09+00:00,FR*V75*EPX17*11*5,Occupé (en charge),occupied,210 Rue de Courcelles 75017 Paris,17e Arrondissement,48.8867,2.2955
+2026-12-24T23:26:13+00:00,2026-12-24T23:24:17+00:00,FR*V75*EPX16*12*5,Occupé (en charge),occupied,68 Avenue Mozart 75016 Paris,16e Arrondissement,48.8534,2.2685
+2026-12-24T23:26:13+00:00,2026-12-24T23:25:07+00:00,FR*V75*EPX20*05*5,Occupé (en charge),occupied,158 Boulevard de Charonne 75020 Paris,20e Arrondissement,48.856915,2.3941433
+2026-12-24T23:26:13+00:00,2026-12-24T23:25:08+00:00,FR*V75*EPX06*02*4,Disponible,available,8 Rue Danton 75006 Paris,06e Arrondissement,48.85262,2.342107
+2026-12-24T23:26:13+00:00,2026-12-24T23:24:47+00:00,FR*V75*EPX16*12*4,Disponible,available,68 Avenue Mozart 75016 Paris,16e Arrondissement,48.8534,2.2685
+2026-12-24T23:26:13+00:00,2026-12-24T23:25:32+00:00,FR*V75*EPX11*02*7,Disponible,available,162 Rue de la Roquette 75011 Paris,11e Arrondissement,48.858604,2.384125
+2026-12-24T23:26:13+00:00,2026-12-24T23:25:02+00:00,FR*V75*EPX09*08*1,Occupé (en charge),occupied,31 boulevard Rochechouart 75009 Paris,09e Arrondissement,48.882973,2.345487
+2026-12-24T23:26:13+00:00,2026-12-24T23:24:57+00:00,FR*V75*E9016*07*3,Occupé (en charge),occupied,12 Boulevard Emile Augier 75016 Paris,16e Arrondissement,48.859184,2.273944
