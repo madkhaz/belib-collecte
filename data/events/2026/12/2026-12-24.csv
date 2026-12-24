@@ -155,3 +155,10 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-24T01:34:46+00:00,2026-12-24T01:32:31+00:00,FR*V75*EPX02*01*4,Occupé (en charge),occupied,21 Rue Notre-Dame des Victoires 75002 Paris,Paris centre,48.869698,2.3423247
 2026-12-24T01:34:46+00:00,2026-12-24T01:30:28+00:00,FR*V75*EPX20*04*2,Occupé (en charge),occupied,5 bis Rue du Capitaine Ferber 75020 Paris,20e Arrondissement,48.86536,2.405207
 2026-12-24T01:34:46+00:00,2026-12-24T01:32:12+00:00,FR*V75*E9012*01*3,Occupé (en charge),occupied,3 Avenue du General Dodds 75012 Paris,12e Arrondissement,48.834084,2.405248
+2026-12-24T01:54:07+00:00,2026-12-24T01:37:54+00:00,FR*V75*EPX08*05*4,Disponible,available,42 Avenue de Friedland 75008 Paris,08e Arrondissement,48.874165,2.2976358
+2026-12-24T01:54:07+00:00,2026-12-24T01:35:58+00:00,FR*V75*EPX19*16*1,Disponible,available,1 Rue Manin 75019 Paris,19e Arrondissement,48.8766,2.3790176
+2026-12-24T01:54:07+00:00,2026-12-24T01:34:56+00:00,FR*V75*EPX02*02*3,Disponible,available,7 Rue d'Alexandrie 75002 Paris,Paris centre,48.868008,2.3508835
+2026-12-24T01:54:07+00:00,2026-12-24T01:41:04+00:00,FR*V75*EPX11*04*2,Occupé (en charge),occupied,126 Avenue Philippe Auguste 75011 Paris,11e Arrondissement,48.857796,2.390264
+2026-12-24T01:54:07+00:00,2026-12-24T01:40:10+00:00,FR*V75*EPX16*14*1,Disponible,available,42 bis Avenue Georges Mandel 75016 Paris,16e Arrondissement,48.864,2.2806
+2026-12-24T01:54:07+00:00,2026-12-24T01:35:43+00:00,FR*V75*EPX03*01*1,Disponible,available,204 Rue Saint-Martin 75003 Paris,Paris centre,48.86334,2.3526978
+2026-12-24T01:54:07+00:00,2026-12-24T01:39:06+00:00,FR*V75*EPX20*04*2,En maintenance,out_of_service,5 bis Rue du Capitaine Ferber 75020 Paris,20e Arrondissement,48.86536,2.405207
