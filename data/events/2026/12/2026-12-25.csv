@@ -475,3 +475,8 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-25T04:51:08+00:00,2026-12-25T04:45:47+00:00,FR*V75*EPX08*16*1,Occupé (en charge),occupied,12 Avenue de Messine 75008 Paris,08e Arrondissement,48.87593,2.314194
 2026-12-25T04:51:08+00:00,2026-12-25T04:47:57+00:00,FR*V75*EPX15*30*4,Disponible,available,3 Rue Olivier de Serres 75015 Paris,15e Arrondissement,48.837017,2.2986736
 2026-12-25T04:51:08+00:00,2026-12-25T04:46:17+00:00,FR*V75*E9016*04*3,Occupé (en charge),occupied,4 Avenue Marcel Doret 75016 Paris,16e Arrondissement,48.837055,2.259932
+2026-12-25T04:56:00+00:00,2026-12-25T04:51:03+00:00,FR*V75*EPX18*13*4,Disponible,available,62 Rue Ramey 75018 Paris,18e Arrondissement,48.891644,2.344978
+2026-12-25T04:56:00+00:00,2026-12-25T04:53:22+00:00,FR*V75*EPX20*10*3,Disponible,available,2 Rue des Couronnes 75020 Paris,20e Arrondissement,48.8692,2.3809
+2026-12-25T04:56:00+00:00,2026-12-25T04:53:05+00:00,FR*V75*E9012*03*1,Occupé (en charge),occupied,66 Cours de Vincennes 75012 Paris,12e Arrondissement,48.847218,2.404712
+2026-12-25T04:56:00+00:00,2026-12-25T04:53:04+00:00,FR*V75*EPX20*10*2,Disponible,available,2 Rue des Couronnes 75020 Paris,20e Arrondissement,48.8692,2.3809
+2026-12-25T04:56:00+00:00,2026-12-25T04:52:48+00:00,FR*V75*EPX10*02*1,Occupé (en charge),occupied,2 Rue Sibour 75010 Paris,10e Arrondissement,48.875076,2.3587236
