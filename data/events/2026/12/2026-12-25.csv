@@ -588,3 +588,10 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-25T06:32:56+00:00,2026-12-25T06:28:24+00:00,FR*V75*EPX17*07*5,Disponible,available,11 Rue Marguerite Long 75017 Paris,17e Arrondissement,48.8914,2.304
 2026-12-25T06:32:56+00:00,2026-12-25T06:28:44+00:00,FR*V75*EPX15*35*1,Occupé (en charge),occupied,4 Avenue du Maine 75015 Paris,15e Arrondissement,48.844707,2.3198109
 2026-12-25T06:32:56+00:00,2026-12-25T06:28:01+00:00,FR*V75*EPX20*10*4,Occupé (en charge),occupied,2 Rue des Couronnes 75020 Paris,20e Arrondissement,48.8692,2.3809
+2026-12-25T06:37:48+00:00,2026-12-25T06:35:05+00:00,FR*V75*EPX05*45*4*1,Disponible,available,14 rue Censier 75005 Paris,05e Arrondissement,48.84107,2.3543854
+2026-12-25T06:37:48+00:00,2026-12-25T06:34:58+00:00,FR*V75*EPX06*11*6,En maintenance,out_of_service,6 Rue Michelet 75006 Paris,06e Arrondissement,48.842564,2.3363895
+2026-12-25T06:37:48+00:00,2026-12-25T06:30:56+00:00,FR*V75*EPX08*05*2,Disponible,available,42 Avenue de Friedland 75008 Paris,08e Arrondissement,48.874165,2.2976358
+2026-12-25T06:37:48+00:00,2026-12-25T06:31:27+00:00,FR*V75*EPX11*12*6,Occupé (en charge),occupied,125 Bis Avenue Parmentier 75011 Paris,11e Arrondissement,48.86908,2.371679
+2026-12-25T06:37:48+00:00,2026-12-25T06:34:01+00:00,FR*V75*EPX13*02*2,En maintenance,out_of_service,131 Rue de Chevaleret 75013 Paris,13e Arrondissement,48.83186,2.372548
+2026-12-25T06:37:48+00:00,2026-12-25T06:34:10+00:00,FR*V75*EPX15*04*4,En maintenance,out_of_service,19 Rue Leblanc 75015 Paris,15e Arrondissement,48.83984,2.273328
+2026-12-25T06:37:48+00:00,2026-12-25T06:34:58+00:00,FR*V75*EPX11*10*2,Disponible,available,36 Rue Saint-Maur 75011 Paris,11e Arrondissement,48.861534,2.3809278
