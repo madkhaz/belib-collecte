@@ -6030,3 +6030,10 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-25T22:22:19+00:00,2026-12-25T22:17:50+00:00,FR*V75*EPX16*42*4*1,Occupé (en charge),occupied,5-7 Boulevard Murat 75016 Paris,16e Arrondissement,48.847607,2.2590032
 2026-12-25T22:22:19+00:00,2026-12-25T22:18:43+00:00,FR*V75*EPX03*01*3,Occupé (en charge),occupied,204 Rue Saint-Martin 75003 Paris,Paris centre,48.86334,2.3526978
 2026-12-25T22:22:19+00:00,2026-12-25T22:20:01+00:00,FR*V75*EPX14*12*5,Occupé (en charge),occupied,145 Rue Raymond Losserand 75014 Paris,14e Arrondissement,48.83126,2.313088
+2026-12-25T22:22:55+00:00,2026-12-25T22:21:45+00:00,FR*V75*EPX13*01*2,Occupé (en charge),occupied,77 Rue Nationale 75013 Paris,13e Arrondissement,48.826855,2.3665764
+2026-12-25T22:22:55+00:00,2026-12-25T22:21:37+00:00,FR*V75*EPX17*21*3,Occupé (en charge),occupied,42 Rue Brunel 75017 Paris,17e Arrondissement,48.878845,2.2878556
+2026-12-25T22:22:55+00:00,2026-12-25T22:21:46+00:00,FR*V75*EPX15*18*3,Disponible,available,10 Rue de la Fédération 75015 Paris,15e Arrondissement,48.85482,2.2904053
+2026-12-25T22:22:55+00:00,2026-12-25T22:22:00+00:00,FR*V75*EPX16*12*4,En maintenance,out_of_service,68 Avenue Mozart 75016 Paris,16e Arrondissement,48.8534,2.2685
+2026-12-25T22:22:55+00:00,2026-12-25T22:22:15+00:00,FR*V75*EPX08*14*3,Disponible,available,44 Avenue George V 75008 Paris,08e Arrondissement,48.87057,2.301121
+2026-12-25T22:22:55+00:00,2026-12-25T22:21:43+00:00,FR*V75*EPX08*08*1,Occupé (en charge),occupied,9 Boulevard des Batignolles 75008 Paris,08e Arrondissement,48.883015,2.325922
+2026-12-25T22:22:55+00:00,2026-12-25T22:21:52+00:00,FR*V75*EPX12*19*2,Occupé (en charge),occupied,7 rue Abel 75012 PARIS,12e Arrondissement,48.846645,2.3747718
