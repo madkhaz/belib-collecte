@@ -607,3 +607,11 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-25T06:42:40+00:00,2026-12-25T06:39:40+00:00,FR*V75*EPX15*20*5,Disponible,available,43 Rue du Docteur Finlay 75015 Paris,15e Arrondissement,48.8512,2.2913
 2026-12-25T06:42:40+00:00,2026-12-25T06:37:01+00:00,FR*V75*EPX09*08*1,Disponible,available,31 boulevard Rochechouart 75009 Paris,09e Arrondissement,48.882973,2.345487
 2026-12-25T06:42:40+00:00,2026-12-25T06:39:59+00:00,FR*V75*EPX15*04*4,Disponible,available,19 Rue Leblanc 75015 Paris,15e Arrondissement,48.83984,2.273328
+2026-12-25T06:47:33+00:00,2026-12-25T06:43:23+00:00,FR*V75*EPX15*37*4,Disponible,available,5 Place du Commerce 75015 Paris,15e Arrondissement,48.84545,2.292136
+2026-12-25T06:47:33+00:00,2026-12-25T06:44:05+00:00,FR*V75*EPX13*20*1,Disponible,available,10 Rue du Docteur Leray 75013 Paris,13e Arrondissement,48.82325,2.354296
+2026-12-25T06:47:33+00:00,2026-12-25T06:44:37+00:00,FR*V75*EPX06*02*4,En maintenance,out_of_service,8 Rue Danton 75006 Paris,06e Arrondissement,48.85262,2.342107
+2026-12-25T06:47:33+00:00,2026-12-25T06:43:41+00:00,FR*V75*EPX13*20*2,Disponible,available,10 Rue du Docteur Leray 75013 Paris,13e Arrondissement,48.82325,2.354296
+2026-12-25T06:47:33+00:00,2026-12-25T06:45:05+00:00,FR*V75*EPX09*02*3,Disponible,available,21 Rue de Chateaudun 75009 Paris,09e Arrondissement,48.87592,2.3382897
+2026-12-25T06:47:33+00:00,2026-12-25T06:45:14+00:00,FR*V75*EPX07*10*3,Disponible,available,26 Avenue Duquesne 75007 Paris,07e Arrondissement,48.851128,2.3106372
+2026-12-25T06:47:33+00:00,2026-12-25T06:42:13+00:00,FR*V75*EPX13*21*4,Disponible,available,58 Avenue D'Ivry 75013 Paris,13e Arrondissement,48.824066,2.364308
+2026-12-25T06:47:33+00:00,2026-12-25T06:44:37+00:00,FR*V75*EPX03*01*3,Disponible,available,204 Rue Saint-Martin 75003 Paris,Paris centre,48.86334,2.3526978
