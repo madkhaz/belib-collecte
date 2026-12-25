@@ -888,3 +888,16 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-25T08:38:12+00:00,2026-12-25T08:35:05+00:00,FR*V75*EPX15*04*4,Disponible,available,19 Rue Leblanc 75015 Paris,15e Arrondissement,48.83984,2.273328
 2026-12-25T08:38:12+00:00,2026-12-25T08:31:44+00:00,FR*V75*EPX08*11*3,Disponible,available,37 Rue la Boétie 75008 Paris,08e Arrondissement,48.8737,2.314663
 2026-12-25T08:38:12+00:00,2026-12-25T08:36:07+00:00,FR*V75*EPX11*19*3,Disponible,available,86-88 Avenue Philippe Auguste 75011 Paris,11e Arrondissement,48.85526,2.3919823
+2026-12-25T08:43:04+00:00,2026-12-25T08:38:21+00:00,FR*V75*EPX14*05*3,Disponible,available,1 Rue Boulard 75014 Paris,14e Arrondissement,48.834854,2.3297832
+2026-12-25T08:43:04+00:00,2026-12-25T08:39:04+00:00,FR*V75*EPX10*02*4,Disponible,available,2 Rue Sibour 75010 Paris,10e Arrondissement,48.875076,2.3587236
+2026-12-25T08:43:04+00:00,2026-12-25T08:40:32+00:00,FR*V75*EPX17*10*2,Disponible,available,67 Rue Dulong 75017 Paris,17e Arrondissement,48.8863,2.3151
+2026-12-25T08:43:04+00:00,2026-12-25T08:41:23+00:00,FR*V75*E9017*01*1,Occupé (en charge),occupied,2 Avenue de la Porte de Villiers 75017 Paris,17e Arrondissement,48.88328,2.286938
+2026-12-25T08:43:04+00:00,2026-12-25T08:40:16+00:00,FR*V75*EPX17*25*6,Disponible,available,170 boulevard Pereire 75017 Paris,17e Arrondissement,48.882423,2.2922037
+2026-12-25T08:43:04+00:00,2026-12-25T08:41:37+00:00,FR*V75*EPX19*13*2,Occupé (en charge),occupied,159 Rue Manin 75019 Paris,19e Arrondissement,48.886097,2.3936
+2026-12-25T08:43:04+00:00,2026-12-25T08:38:45+00:00,FR*V75*EPX15*23*1,Occupé (en charge),occupied,16 Rue de l'Arrivée 75015 Paris,15e Arrondissement,48.8432,2.3217
+2026-12-25T08:43:04+00:00,2026-12-25T08:38:06+00:00,FR*V75*EPX17*19*3,Disponible,available,19 Rue Brémontier 75017 Paris,17e Arrondissement,48.884953,2.3035011
+2026-12-25T08:43:04+00:00,2026-12-25T08:39:54+00:00,FR*V75*EPX09*09*4,Disponible,available,56 Rue la Fayette 75009 Paris,09e Arrondissement,48.875465,2.342083
+2026-12-25T08:43:04+00:00,2026-12-25T08:41:45+00:00,FR*V75*EPX15*04*4,En maintenance,out_of_service,19 Rue Leblanc 75015 Paris,15e Arrondissement,48.83984,2.273328
+2026-12-25T08:43:04+00:00,2026-12-25T08:39:46+00:00,FR*V75*EPX17*23*2,Disponible,available,28 Avenue de la Porte de Villiers 75017 Paris,17e Arrondissement,48.885426,2.2849722
+2026-12-25T08:43:04+00:00,2026-12-25T08:40:18+00:00,FR*V75*EPX12*57*6*1,Occupé (en charge),occupied,46 quai de la Rapée 75012 Paris,12e Arrondissement,48.841953,2.372828
+2026-12-25T08:43:04+00:00,2026-12-25T08:41:46+00:00,FR*V75*EPX07*17*4,Occupé (en charge),occupied,188 boulevard Saint -Germain 75007 Paris,07e Arrondissement,48.85461,2.329982
