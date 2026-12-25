@@ -4594,3 +4594,9 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-25T18:15:43+00:00,2026-12-25T18:12:41+00:00,FR*V75*E9012*03*3,Occupé (en charge),occupied,66 Cours de Vincennes 75012 Paris,12e Arrondissement,48.847218,2.404712
 2026-12-25T18:15:43+00:00,2026-12-25T18:11:29+00:00,FR*V75*EPX01*01*1,Occupé (en charge),occupied,3 Saint Roch 75001 Paris,Paris centre,48.864292,2.3314855
 2026-12-25T18:15:43+00:00,2026-12-25T18:14:14+00:00,FR*V75*E9015*01*3,Disponible,available,18 Avenue Emile Zola 75015 Paris,15e Arrondissement,48.846214,2.279884
+2026-12-25T18:15:58+00:00,2026-12-25T18:15:40+00:00,FR*V75*EPX17*08*2,Disponible,available,126 Rue Legendre 75017 Paris,17e Arrondissement,48.8888,2.3222
+2026-12-25T18:15:58+00:00,2026-12-25T18:15:29+00:00,FR*V75*EPX15*25*3,Disponible,available,2 Rue de Cronstadt 75015 Paris,15e Arrondissement,48.8349,2.3026
+2026-12-25T18:15:58+00:00,2026-12-25T18:15:15+00:00,FR*V75*EPX07*11*5,Disponible,available,13 Rue Ernest Psichari 75007 Paris,07e Arrondissement,48.85617,2.308076
+2026-12-25T18:15:58+00:00,2026-12-25T18:15:37+00:00,FR*V75*EPX16*19*4,Occupé (en charge),occupied,1 Avenue Marceau 75016 Paris,16e Arrondissement,48.8655,2.2996
+2026-12-25T18:15:58+00:00,2026-12-25T18:15:29+00:00,FR*V75*EPX15*15*4,Disponible,available,79 Rue de Lourmel 75015 Paris,15e Arrondissement,48.845108,2.287503
+2026-12-25T18:15:58+00:00,2026-12-25T18:15:29+00:00,FR*V75*EPX14*10*1,Disponible,available,66 Rue Henri Barbusse 75014 Paris,14e Arrondissement,48.83912,2.337229
