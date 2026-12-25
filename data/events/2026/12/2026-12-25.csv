@@ -585,3 +585,6 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-25T06:28:03+00:00,2026-12-25T06:25:30+00:00,FR*V75*EPX14*07*4,Disponible,available,41 Rue Didot 75014 Paris,14e Arrondissement,48.831856,2.3202972
 2026-12-25T06:28:03+00:00,2026-12-25T06:24:33+00:00,FR*V75*EPX16*01*6,Occupé (en charge),occupied,16 Rue Molitor 75016 Paris,16e Arrondissement,48.845284,2.2640333
 2026-12-25T06:28:03+00:00,2026-12-25T06:27:30+00:00,FR*V75*EPX15*04*4,Disponible,available,19 Rue Leblanc 75015 Paris,15e Arrondissement,48.83984,2.273328
+2026-12-25T06:32:56+00:00,2026-12-25T06:28:24+00:00,FR*V75*EPX17*07*5,Disponible,available,11 Rue Marguerite Long 75017 Paris,17e Arrondissement,48.8914,2.304
+2026-12-25T06:32:56+00:00,2026-12-25T06:28:44+00:00,FR*V75*EPX15*35*1,Occupé (en charge),occupied,4 Avenue du Maine 75015 Paris,15e Arrondissement,48.844707,2.3198109
+2026-12-25T06:32:56+00:00,2026-12-25T06:28:01+00:00,FR*V75*EPX20*10*4,Occupé (en charge),occupied,2 Rue des Couronnes 75020 Paris,20e Arrondissement,48.8692,2.3809
