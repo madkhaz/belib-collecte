@@ -215,3 +215,14 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-25T01:09:54+00:00,2026-12-25T01:07:42+00:00,FR*V75*EPX18*06*6,Occupé (en charge),occupied,150 Rue Marcadet 75018 Paris,18e Arrondissement,48.8913,2.3385
 2026-12-25T01:09:54+00:00,2026-12-25T01:08:54+00:00,FR*V75*EPX13*12*2,Occupé (en charge),occupied,12 Rue Gouthière 75013 Paris,13e Arrondissement,48.820423,2.3512075
 2026-12-25T01:09:54+00:00,2026-12-25T01:04:55+00:00,FR*V75*EPX12*20*4,Disponible,available,88 Rue de Bercy 75012 Paris,12e Arrondissement,48.838615,2.3818836
+2026-12-25T01:14:46+00:00,2026-12-25T01:09:59+00:00,FR*V75*EPX15*13*4,Occupé (en charge),occupied,29 Rue Cotentin 75015 Paris,15e Arrondissement,48.838547,2.312675
+2026-12-25T01:14:46+00:00,2026-12-25T01:12:43+00:00,FR*V75*EPX15*21*5,Occupé (en charge),occupied,1 Rue Jean Sicard 75015 Paris,15e Arrondissement,48.8287,2.2989
+2026-12-25T01:14:46+00:00,2026-12-25T01:11:38+00:00,FR*V75*EPX19*04*1,Disponible,available,60 Boulevard Sérurier 75019 Paris,19e Arrondissement,48.88101,2.3978
+2026-12-25T01:14:46+00:00,2026-12-25T01:09:55+00:00,FR*V75*EPX01*01*4,Occupé (en charge),occupied,3 Saint Roch 75001 Paris,Paris centre,48.864292,2.3314855
+2026-12-25T01:14:46+00:00,2026-12-25T01:09:57+00:00,FR*V75*EPX15*13*5,Occupé (en charge),occupied,29 Rue Cotentin 75015 Paris,15e Arrondissement,48.838547,2.312675
+2026-12-25T01:14:46+00:00,2026-12-25T01:09:57+00:00,FR*V75*EPX15*13*3,Disponible,available,29 Rue Cotentin 75015 Paris,15e Arrondissement,48.838547,2.312675
+2026-12-25T01:14:46+00:00,2026-12-25T01:12:24+00:00,FR*V75*EPX14*12*1,Occupé (en charge),occupied,145 Rue Raymond Losserand 75014 Paris,14e Arrondissement,48.83126,2.313088
+2026-12-25T01:14:46+00:00,2026-12-25T01:12:25+00:00,FR*V75*EPX07*50*5*1,Occupé (en charge),occupied,15 Av.Emile Deschanel 75007 Paris,07e Arrondissement,48.855835,2.3022223
+2026-12-25T01:14:46+00:00,2026-12-25T01:10:05+00:00,FR*V75*EPX02*08*5,Disponible,available,19 Rue Dalayrac 75002 Paris,Paris centre,48.86818,2.335097
+2026-12-25T01:14:46+00:00,2026-12-25T01:09:58+00:00,FR*V75*EPX15*13*2,Disponible,available,29 Rue Cotentin 75015 Paris,15e Arrondissement,48.838547,2.312675
+2026-12-25T01:14:46+00:00,2026-12-25T01:10:01+00:00,FR*V75*EPX15*13*1,Disponible,available,29 Rue Cotentin 75015 Paris,15e Arrondissement,48.838547,2.312675
