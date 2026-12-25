@@ -5486,3 +5486,26 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-25T20:29:40+00:00,2026-12-25T20:28:28+00:00,FR*V75*EPX15*07*1,Occupé (en charge),occupied,65 Avenue Emile Zola 75015 Paris,15e Arrondissement,48.846703,2.2844167
 2026-12-25T20:29:40+00:00,2026-12-25T20:24:25+00:00,FR*V75*EPX20*13*1,Occupé (en charge),occupied,5 Rue Frédéric Loliée 75020 Paris,20e Arrondissement,48.8495,2.4062
 2026-12-25T20:29:40+00:00,2026-12-25T20:27:51+00:00,FR*V75*EPX13*18*5,Disponible,available,143 boulevard Vincent Auriol 75013 Paris,13e Arrondissement,48.832825,2.36241
+2026-12-25T20:34:32+00:00,2026-12-25T20:31:12+00:00,FR*V75*EPX12*06*1,Disponible,available,94 Avenue de Saint-Mandé 75012 Paris,12e Arrondissement,48.8444,2.407044
+2026-12-25T20:34:32+00:00,2026-12-25T20:33:36+00:00,FR*V75*EPX17*13*2,Occupé (en charge),occupied,181 quater Avenue de Clichy 75017 Paris,17e Arrondissement,48.8935,2.3148
+2026-12-25T20:34:32+00:00,2026-12-25T20:29:30+00:00,FR*V75*EPX08*11*5,Occupé (en charge),occupied,37 Rue la Boétie 75008 Paris,08e Arrondissement,48.8737,2.314663
+2026-12-25T20:34:32+00:00,2026-12-25T20:30:08+00:00,FR*V75*EPX17*19*7,Occupé (en charge),occupied,19 Rue Brémontier 75017 Paris,17e Arrondissement,48.884953,2.3035011
+2026-12-25T20:34:32+00:00,2026-12-25T20:32:05+00:00,FR*V75*EPX07*13*1,Occupé (en charge),occupied,152 Rue de Grenelle 75007 Paris,07e Arrondissement,48.85806,2.310588
+2026-12-25T20:34:32+00:00,2026-12-25T20:33:33+00:00,FR*V75*EPX17*16*3,Disponible,available,47 Rue Navier 75017 Paris,17e Arrondissement,48.895756,2.3242009
+2026-12-25T20:34:32+00:00,2026-12-25T20:30:21+00:00,FR*V75*EPX08*17*5,Disponible,available,2 Avenue Matignon 75008 Paris,08e Arrondissement,48.87006,2.312597
+2026-12-25T20:34:32+00:00,2026-12-25T20:29:46+00:00,FR*V75*E9002*03*3,Occupé (en charge),occupied,52 Rue Étienne Marcel 75002 Paris,Paris centre,48.865788,2.342244
+2026-12-25T20:34:32+00:00,2026-12-25T20:30:18+00:00,FR*V75*EPX16*12*4,En maintenance,out_of_service,68 Avenue Mozart 75016 Paris,16e Arrondissement,48.8534,2.2685
+2026-12-25T20:34:32+00:00,2026-12-25T20:30:28+00:00,FR*V75*EPX20*11*4,Disponible,available,117 Rue de Lagny 75020 Paris,20e Arrondissement,48.8492,2.4133
+2026-12-25T20:34:32+00:00,2026-12-25T20:32:35+00:00,FR*V75*EPX17*19*1,Disponible,available,19 Rue Brémontier 75017 Paris,17e Arrondissement,48.884953,2.3035011
+2026-12-25T20:34:32+00:00,2026-12-25T20:32:44+00:00,FR*V75*EPX15*09*3,Disponible,available,74 Rue Vasco de Gama 75015 Paris,15e Arrondissement,48.835426,2.2851648
+2026-12-25T20:34:32+00:00,2026-12-25T20:34:00+00:00,FR*V75*E9012*05*3,Disponible,available,53 Rue Baron le Roy 75012 Paris,12e Arrondissement,48.833603,2.389173
+2026-12-25T20:34:32+00:00,2026-12-25T20:29:38+00:00,FR*V75*EPX11*01*7,Disponible,available,155 Avenue Ledru Rollin 75011 Paris,11e Arrondissement,48.855328,2.378338
+2026-12-25T20:34:32+00:00,2026-12-25T20:29:21+00:00,FR*V75*EPX10*09*2,Occupé (en charge),occupied,55 boulevard de la Villette 75010 Paris,10e Arrondissement,48.87565,2.372715
+2026-12-25T20:34:32+00:00,2026-12-25T20:33:10+00:00,FR*V75*EPX15*10*6,Disponible,available,26 Place Etienne Pernet 75015 Paris,15e Arrondissement,48.842594,2.2920513
+2026-12-25T20:34:32+00:00,2026-12-25T20:33:33+00:00,FR*V75*EPX14*01*2,Disponible,available,32 Rue Broussais 75014 Paris,14e Arrondissement,48.82844,2.336613
+2026-12-25T20:34:32+00:00,2026-12-25T20:29:51+00:00,FR*V75*EPX18*13*2,Occupé (en charge),occupied,62 Rue Ramey 75018 Paris,18e Arrondissement,48.891644,2.344978
+2026-12-25T20:34:32+00:00,2026-12-25T20:30:30+00:00,FR*V75*EPX02*03*2,Occupé (en charge),occupied,43 Rue Vivienne 75002 Paris,Paris centre,48.870564,2.3408933
+2026-12-25T20:34:32+00:00,2026-12-25T20:32:02+00:00,FR*V75*EPX17*17*4,Occupé (en charge),occupied,50 Boulevard Pereire 75017 Paris,17e Arrondissement,48.887695,2.3050365
+2026-12-25T20:34:32+00:00,2026-12-25T20:32:03+00:00,FR*V75*EPX09*05*2,Disponible,available,5 Rue de la Chaussée d'Antin 75009 Paris,09e Arrondissement,48.871643,2.3338861
+2026-12-25T20:34:32+00:00,2026-12-25T20:29:27+00:00,FR*V75*EPX11*18*4,Disponible,available,105 avenue de la République 75011 Paris,11e Arrondissement,48.86322,2.3862243
+2026-12-25T20:34:32+00:00,2026-12-25T20:31:45+00:00,FR*V75*EPX08*15*3,Occupé (en charge),occupied,24 Rue de Liège 75008 Paris,08e Arrondissement,48.879597,2.3263307
