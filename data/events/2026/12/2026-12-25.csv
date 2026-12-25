@@ -502,3 +502,7 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-25T05:30:09+00:00,2026-12-25T05:13:51+00:00,FR*V75*EPX17*17*3,Occupé (en charge),occupied,50 Boulevard Pereire 75017 Paris,17e Arrondissement,48.887695,2.3050365
 2026-12-25T05:30:09+00:00,2026-12-25T05:12:27+00:00,FR*V75*EPX11*07*2,Disponible,available,2 Rue du Commandant Lamy 75011 Paris,11e Arrondissement,48.85579,2.374203
 2026-12-25T05:30:09+00:00,2026-12-25T05:21:58+00:00,FR*V75*EPX19*11*3,Disponible,available,82 Rue de Crimée 75019 Paris,19e Arrondissement,48.8824,2.3866
+2026-12-25T05:35:02+00:00,2026-12-25T05:32:41+00:00,FR*V75*EPX15*17*2,Disponible,available,112 Avenue de Suffren 75015 Paris,15e Arrondissement,48.848923,2.3045475
+2026-12-25T05:35:02+00:00,2026-12-25T05:32:12+00:00,FR*V75*EPX17*02*2,Disponible,available,12 Place du Général Koënig 75017 Paris,17e Arrondissement,48.88112,2.284095
+2026-12-25T05:35:02+00:00,2026-12-25T05:32:09+00:00,FR*V75*EPX20*09*5,Disponible,available,6 Rue Guébriant 75020 Paris,20e Arrondissement,48.8731,2.4092
+2026-12-25T05:35:02+00:00,2026-12-25T05:30:00+00:00,FR*V75*EPX20*10*1,Occupé (en charge),occupied,2 Rue des Couronnes 75020 Paris,20e Arrondissement,48.8692,2.3809
