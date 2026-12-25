@@ -770,3 +770,14 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-25T07:54:48+00:00,2026-12-25T07:49:57+00:00,FR*V75*EPX08*16*5,Disponible,available,12 Avenue de Messine 75008 Paris,08e Arrondissement,48.87593,2.314194
 2026-12-25T07:54:48+00:00,2026-12-25T07:50:56+00:00,FR*V75*EPX07*09*1,Disponible,available,142 Rue du Bac 75007 Paris,07e Arrondissement,48.85082,2.3237967
 2026-12-25T07:54:48+00:00,2026-12-25T07:52:44+00:00,FR*V75*EPX16*20*4,Disponible,available,70 Avenue Henri Martin 75016 Paris,16e Arrondissement,48.8646,2.2754
+2026-12-25T07:59:41+00:00,2026-12-25T07:56:47+00:00,FR*V75*EPX17*04*3,Disponible,available,6 Avenue de la Porte Pouchet 75017 Paris,17e Arrondissement,48.897976,2.323452
+2026-12-25T07:59:41+00:00,2026-12-25T07:59:01+00:00,FR*V75*EPX16*26*5,Disponible,available,33 Rue du Ranelagh 75016 Paris,16e Arrondissement,48.853813,2.2768772
+2026-12-25T07:59:41+00:00,2026-12-25T07:56:43+00:00,FR*V75*EPX04*09*4,Disponible,available,2 Rue Neuve Saint-Pierre 75004 Paris,Paris centre,48.853573,2.363958
+2026-12-25T07:59:41+00:00,2026-12-25T07:57:07+00:00,FR*V75*EPX06*02*6,Disponible,available,8 Rue Danton 75006 Paris,06e Arrondissement,48.85262,2.342107
+2026-12-25T07:59:41+00:00,2026-12-25T07:57:06+00:00,FR*V75*EPX06*02*4,En maintenance,out_of_service,8 Rue Danton 75006 Paris,06e Arrondissement,48.85262,2.342107
+2026-12-25T07:59:41+00:00,2026-12-25T07:54:59+00:00,FR*V75*EPX08*07*2,Disponible,available,73 Rue de Rome 75008 Paris,08e Arrondissement,48.881832,2.32056
+2026-12-25T07:59:41+00:00,2026-12-25T07:58:35+00:00,FR*V75*EPX11*18*3,Disponible,available,105 avenue de la République 75011 Paris,11e Arrondissement,48.86322,2.3862243
+2026-12-25T07:59:41+00:00,2026-12-25T07:57:44+00:00,FR*V75*EPX16*19*1,Occupé (en charge),occupied,1 Avenue Marceau 75016 Paris,16e Arrondissement,48.8655,2.2996
+2026-12-25T07:59:41+00:00,2026-12-25T07:56:47+00:00,FR*V75*EPX15*16*2,Disponible,available,171 Rue de la Convention 75015 Paris,15e Arrondissement,48.838314,2.2943442
+2026-12-25T07:59:41+00:00,2026-12-25T07:55:27+00:00,FR*V75*EPX13*12*2,Disponible,available,12 Rue Gouthière 75013 Paris,13e Arrondissement,48.820423,2.3512075
+2026-12-25T07:59:41+00:00,2026-12-25T07:57:51+00:00,FR*V75*EPX17*64*2*1,Disponible,available,92 Bd des Batignolles 75017 Paris,17e Arrondissement,48.881844,2.317593
