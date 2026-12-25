@@ -485,3 +485,7 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-25T05:05:44+00:00,2026-12-25T05:01:20+00:00,FR*V75*EPX06*02*4,Disponible,available,8 Rue Danton 75006 Paris,06e Arrondissement,48.85262,2.342107
 2026-12-25T05:05:44+00:00,2026-12-25T05:03:48+00:00,FR*V75*EPX11*01*4,Occupé (en charge),occupied,155 Avenue Ledru Rollin 75011 Paris,11e Arrondissement,48.855328,2.378338
 2026-12-25T05:05:44+00:00,2026-12-25T05:03:44+00:00,FR*V75*EPX19*11*3,Occupé (en charge),occupied,82 Rue de Crimée 75019 Paris,19e Arrondissement,48.8824,2.3866
+2026-12-25T05:10:36+00:00,2026-12-25T05:06:21+00:00,FR*V75*EPX17*16*3,Disponible,available,47 Rue Navier 75017 Paris,17e Arrondissement,48.895756,2.3242009
+2026-12-25T05:10:36+00:00,2026-12-25T05:06:48+00:00,FR*V75*EPX13*02*2,En maintenance,out_of_service,131 Rue de Chevaleret 75013 Paris,13e Arrondissement,48.83186,2.372548
+2026-12-25T05:10:36+00:00,2026-12-25T05:06:19+00:00,FR*V75*E9012*03*1,Disponible,available,66 Cours de Vincennes 75012 Paris,12e Arrondissement,48.847218,2.404712
+2026-12-25T05:10:36+00:00,2026-12-25T05:06:16+00:00,FR*V75*EPX02*06*4,Disponible,available,24 Rue de la Paix 75002 Paris,Paris centre,48.869926,2.3320835
