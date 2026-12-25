@@ -5459,3 +5459,6 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-25T20:24:32+00:00,2026-12-25T20:21:37+00:00,FR*V75*EPX16*05*3,Disponible,available,112 Avenue de Versailles 75016 Paris,16e Arrondissement,48.843792,2.2698932
 2026-12-25T20:24:32+00:00,2026-12-25T20:23:37+00:00,FR*V75*E9016*06*1,Occupé (en charge),occupied,45 Avenue Victor Hugo 75016 Paris,16e Arrondissement,48.871464,2.289894
 2026-12-25T20:24:32+00:00,2026-12-25T20:20:34+00:00,FR*V75*EPX09*03*2,Disponible,available,28 Rue d'Aumale 75009 Paris,09e Arrondissement,48.878643,2.3347774
+2026-12-25T20:24:48+00:00,2026-12-25T20:15:44+00:00,FR*V75*EPX10*07*2,Disponible,available,24 Rue du Château Landon 75010 Paris,10e Arrondissement,48.881493,2.362957
+2026-12-25T20:24:48+00:00,2026-12-25T18:12:08+00:00,FR*V75*EPX11*15*3,Occupé (en charge),occupied,104 Avenue Ledru Rollin 75011 Paris,11e Arrondissement,48.85189,2.376434
+2026-12-25T20:24:48+00:00,2026-12-25T18:41:41+00:00,FR*V75*E9012*03*1,Occupé (en charge),occupied,66 Cours de Vincennes 75012 Paris,12e Arrondissement,48.847218,2.404712
