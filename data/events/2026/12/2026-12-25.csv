@@ -445,3 +445,14 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-25T04:12:29+00:00,2026-12-25T04:10:35+00:00,FR*V75*EPX20*09*6,Occupé (en charge),occupied,6 Rue Guébriant 75020 Paris,20e Arrondissement,48.8731,2.4092
 2026-12-25T04:12:29+00:00,2026-12-25T04:10:54+00:00,FR*V75*EPX02*08*5,En maintenance,out_of_service,19 Rue Dalayrac 75002 Paris,Paris centre,48.86818,2.335097
 2026-12-25T04:12:29+00:00,2026-12-25T04:08:24+00:00,FR*V75*EPX16*19*5,Disponible,available,1 Avenue Marceau 75016 Paris,16e Arrondissement,48.8655,2.2996
+2026-12-25T04:31:40+00:00,2026-12-25T04:30:03+00:00,FR*V75*EPX18*12*5,Disponible,available,120 Rue Ordener 75018 Paris,18e Arrondissement,48.893276,2.3395
+2026-12-25T04:31:40+00:00,2026-12-25T04:22:37+00:00,FR*V75*EPX16*28*5,Occupé (en charge),occupied,23 Boulevard Delessert 75016 Paris,16e Arrondissement,48.85857,2.2851212
+2026-12-25T04:31:40+00:00,2026-12-25T04:23:52+00:00,FR*V75*EPX11*09*2,Occupé (en charge),occupied,2 Avenue de Taillebourg 75011 Paris,11e Arrondissement,48.84948,2.397761
+2026-12-25T04:31:40+00:00,2026-12-25T04:27:26+00:00,FR*V75*EPX11*12*1,Disponible,available,125 Bis Avenue Parmentier 75011 Paris,11e Arrondissement,48.86908,2.371679
+2026-12-25T04:31:40+00:00,2026-12-25T04:25:22+00:00,FR*V75*EPX13*18*2,Disponible,available,143 boulevard Vincent Auriol 75013 Paris,13e Arrondissement,48.832825,2.36241
+2026-12-25T04:31:40+00:00,2026-12-25T04:12:34+00:00,FR*V75*EPX08*02*3,Disponible,available,19 Rue du Chateaubriand 75008 Paris,08e Arrondissement,48.873478,2.3008885
+2026-12-25T04:31:40+00:00,2026-12-25T04:14:20+00:00,FR*V75*EPX12*04*5,Disponible,available,251 Rue de Charenton 75012 Paris,12e Arrondissement,48.83641,2.3922555
+2026-12-25T04:31:40+00:00,2026-12-25T04:22:49+00:00,FR*V75*EPX07*02*4,Disponible,available,41 Avenue Bosquet 75007 Paris,07e Arrondissement,48.858295,2.3041859
+2026-12-25T04:31:40+00:00,2026-12-25T04:19:42+00:00,FR*V75*EPX16*19*3,Disponible,available,1 Avenue Marceau 75016 Paris,16e Arrondissement,48.8655,2.2996
+2026-12-25T04:31:40+00:00,2026-12-25T04:13:48+00:00,FR*V75*EPX19*11*3,Occupé (en charge),occupied,82 Rue de Crimée 75019 Paris,19e Arrondissement,48.8824,2.3866
+2026-12-25T04:31:40+00:00,2026-12-25T04:13:22+00:00,FR*V75*EPX08*13*4,Disponible,available,38 Rue François 1er 75008 Paris,08e Arrondissement,48.86821,2.3046348
