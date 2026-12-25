@@ -6228,3 +6228,10 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-25T23:11:57+00:00,2026-12-25T23:10:27+00:00,FR*V75*EPX13*12*5,Occupé (en charge),occupied,12 Rue Gouthière 75013 Paris,13e Arrondissement,48.820423,2.3512075
 2026-12-25T23:11:57+00:00,2026-12-25T23:10:23+00:00,FR*V75*EPX06*02*5,Disponible,available,8 Rue Danton 75006 Paris,06e Arrondissement,48.85262,2.342107
 2026-12-25T23:11:57+00:00,2026-12-25T23:07:59+00:00,FR*V75*EPX15*08*2,Disponible,available,109 Avenue Félix Faure 75015 Paris,15e Arrondissement,48.83892,2.282485
+2026-12-25T23:16:49+00:00,2026-12-25T23:14:03+00:00,FR*V75*EPX06*08*1,Occupé (en charge),occupied,2 Rue Péguy 75006 Paris,06e Arrondissement,48.843006,2.3280363
+2026-12-25T23:16:49+00:00,2026-12-25T23:11:31+00:00,FR*V75*EPX08*09*1,Disponible,available,7 Rue Francois 1er 75008 Paris,08e Arrondissement,48.865772,2.308419
+2026-12-25T23:16:49+00:00,2026-12-25T23:14:34+00:00,FR*V75*EPX20*16*1,Disponible,available,16 Rue du Télégraphe 75020 Paris,20e Arrondissement,48.87233,2.39951
+2026-12-25T23:16:49+00:00,2026-12-25T23:12:33+00:00,FR*V75*EPX12*05*1,Occupé (en charge),occupied,73 Boulevard Diderot 75012 Paris,12e Arrondissement,48.84733,2.3856323
+2026-12-25T23:16:49+00:00,2026-12-25T23:13:11+00:00,FR*V75*EPX11*15*1,Disponible,available,104 Avenue Ledru Rollin 75011 Paris,11e Arrondissement,48.85189,2.376434
+2026-12-25T23:16:49+00:00,2026-12-25T23:13:04+00:00,FR*V75*EPX20*17*3,Occupé (en charge),occupied,105 Rue Pelleport 75020 Paris,20e Arrondissement,48.870655,2.3991733
+2026-12-25T23:16:49+00:00,2026-12-25T23:14:15+00:00,FR*V75*EPX15*14*5,Disponible,available,95 Rue des Morillons 75015 Paris,15e Arrondissement,48.831997,2.3048475
