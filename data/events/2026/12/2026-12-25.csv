@@ -6194,3 +6194,7 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-25T23:01:55+00:00,2026-12-25T22:57:16+00:00,FR*V75*EPX15*27*1,Occupé (en charge),occupied,4 Rue Beaugrenelle 75015 Paris,15e Arrondissement,48.8479,2.2847
 2026-12-25T23:01:55+00:00,2026-12-25T22:56:04+00:00,FR*V75*EPX17*12*1,Occupé (en charge),occupied,40 Avenue de la Grande Armée 75017 Paris,17e Arrondissement,48.876,2.2884
 2026-12-25T23:01:55+00:00,2026-12-25T22:57:07+00:00,FR*V75*EPX08*11*1,Occupé (en charge),occupied,37 Rue la Boétie 75008 Paris,08e Arrondissement,48.8737,2.314663
+2026-12-25T23:02:12+00:00,2026-12-25T23:01:46+00:00,FR*V75*EPX18*17*2,Occupé (en charge),occupied,15 Rue Pierre Mauroy 75018 Paris,18e Arrondissement,48.89594,2.3579938
+2026-12-25T23:02:12+00:00,2026-12-25T23:01:43+00:00,FR*V75*EPX11*16*3,En maintenance,out_of_service,1 Rue Roubo 75011 Paris,11e Arrondissement,48.849968,2.387246
+2026-12-25T23:02:12+00:00,2026-12-25T23:01:20+00:00,FR*V75*EPX02*08*5,Occupé (en charge),occupied,19 Rue Dalayrac 75002 Paris,Paris centre,48.86818,2.335097
+2026-12-25T23:02:12+00:00,2026-12-25T23:01:27+00:00,FR*V75*EPX15*07*1,Disponible,available,65 Avenue Emile Zola 75015 Paris,15e Arrondissement,48.846703,2.2844167
