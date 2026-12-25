@@ -259,3 +259,14 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-25T01:29:24+00:00,2026-12-25T01:26:01+00:00,FR*V75*EPX02*08*5,Disponible,available,19 Rue Dalayrac 75002 Paris,Paris centre,48.86818,2.335097
 2026-12-25T01:29:24+00:00,2026-12-25T01:26:06+00:00,FR*V75*EPX06*06*1,En maintenance,out_of_service,2 Rue de Fleurus 75006 Paris,06e Arrondissement,48.847107,2.332121
 2026-12-25T01:29:24+00:00,2026-12-25T01:23:34+00:00,FR*V75*EPX08*16*5,Disponible,available,12 Avenue de Messine 75008 Paris,08e Arrondissement,48.87593,2.314194
+2026-12-25T01:34:16+00:00,2026-12-25T01:26:58+00:00,FR*V75*EPX07*52*2*1,Disponible,available,81 Avenue Bosquet 75007 Paris,07e Arrondissement,48.85526,2.3055363
+2026-12-25T01:34:16+00:00,2026-12-25T01:29:29+00:00,FR*V75*EPX14*14*4,Disponible,available,8 Avenue de la Porte de Montrouge 75014 Paris,14e Arrondissement,48.82306,2.322823
+2026-12-25T01:34:16+00:00,2026-12-25T01:27:33+00:00,FR*V75*EPX08*01*3,Occupé (en charge),occupied,62 Rue Pierre Charron 75008 Paris,08e Arrondissement,48.869644,2.3036203
+2026-12-25T01:34:16+00:00,2026-12-25T01:29:01+00:00,FR*V75*EPX20*15*4,En maintenance,out_of_service,356 Rue des Pyrénées 75020 Paris,20e Arrondissement,48.87387,2.3864658
+2026-12-25T01:34:16+00:00,2026-12-25T01:33:00+00:00,FR*V75*EPX12*58*6*1,Disponible,available,80 rue de Reuilly 75012 Paris,12e Arrondissement,48.843143,2.3912842
+2026-12-25T01:34:16+00:00,2026-12-25T01:26:35+00:00,FR*V75*EPX08*49*5*1,Occupé (en charge),occupied,11 rue d'Artois 75008 Paris,08e Arrondissement,48.87301,2.3077497
+2026-12-25T01:34:16+00:00,2026-12-25T01:27:22+00:00,FR*V75*EPX17*05*2,Disponible,available,66 Rue de la Jonquière 75017 Paris,17e Arrondissement,48.894165,2.3211582
+2026-12-25T01:34:16+00:00,2026-12-25T01:31:55+00:00,FR*V75*EPX09*03*3,En maintenance,out_of_service,28 Rue d'Aumale 75009 Paris,09e Arrondissement,48.878643,2.3347774
+2026-12-25T01:34:16+00:00,2026-12-25T01:28:44+00:00,FR*V75*EPX14*14*3,Disponible,available,8 Avenue de la Porte de Montrouge 75014 Paris,14e Arrondissement,48.82306,2.322823
+2026-12-25T01:34:16+00:00,2026-12-25T01:27:59+00:00,FR*V75*EPX13*12*4,Occupé (en charge),occupied,12 Rue Gouthière 75013 Paris,13e Arrondissement,48.820423,2.3512075
+2026-12-25T01:34:16+00:00,2026-12-25T01:28:43+00:00,FR*V75*EPX11*15*1,Disponible,available,104 Avenue Ledru Rollin 75011 Paris,11e Arrondissement,48.85189,2.376434
