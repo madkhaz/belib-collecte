@@ -6271,3 +6271,10 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-25T23:26:34+00:00,2026-12-25T23:24:30+00:00,FR*V75*EPX05*12*7,Disponible,available,18 Rue Linnée 75005 Paris,05e Arrondissement,48.845257,2.3548336
 2026-12-25T23:26:34+00:00,2026-12-25T23:24:00+00:00,FR*V75*EPX12*08*4,Occupé (en charge),occupied,2 Rue Fabre d'Églantine 75012 Paris,12e Arrondissement,48.845577,2.3953738
 2026-12-25T23:26:34+00:00,2026-12-25T23:23:22+00:00,FR*V75*EPX20*07*6,Occupé (en charge),occupied,142 Rue de Bagnolet 75020 Paris,20e Arrondissement,48.86143,2.4056437
+2026-12-25T23:31:26+00:00,2026-12-25T23:26:42+00:00,FR*V75*EPX15*05*2,Disponible,available,192 Rue de la Croix Nivert 75015 Paris,15e Arrondissement,48.838886,2.2892983
+2026-12-25T23:31:26+00:00,2026-12-25T23:28:45+00:00,FR*V75*EPX14*12*1,Occupé (en charge),occupied,145 Rue Raymond Losserand 75014 Paris,14e Arrondissement,48.83126,2.313088
+2026-12-25T23:31:26+00:00,2026-12-25T23:27:43+00:00,FR*V75*EPX19*01*3,Disponible,available,76 Rue Botzaris 75019 Paris,19e Arrondissement,48.879482,2.388647
+2026-12-25T23:31:26+00:00,2026-12-25T23:27:07+00:00,FR*V75*EPX08*17*4,Disponible,available,2 Avenue Matignon 75008 Paris,08e Arrondissement,48.87006,2.312597
+2026-12-25T23:31:26+00:00,2026-12-25T23:28:03+00:00,FR*V75*EPX17*10*3,Occupé (en charge),occupied,67 Rue Dulong 75017 Paris,17e Arrondissement,48.8863,2.3151
+2026-12-25T23:31:26+00:00,2026-12-25T23:28:18+00:00,FR*V75*EPX20*11*1,Occupé (en charge),occupied,117 Rue de Lagny 75020 Paris,20e Arrondissement,48.8492,2.4133
+2026-12-25T23:31:26+00:00,2026-12-25T23:29:00+00:00,FR*V75*EPX18*15*5,Occupé (en charge),occupied,220 Rue Marcadet 75018 Paris,18e Arrondissement,48.892082,2.3331354
