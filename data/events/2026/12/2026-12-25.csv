@@ -1184,3 +1184,27 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-25T09:52:11+00:00,2026-12-25T09:48:56+00:00,FR*V75*EPX19*07*3,Occupé (en charge),occupied,50 Rue Botzaris 75019 Paris,19e Arrondissement,48.8792,2.3839
 2026-12-25T09:52:11+00:00,2026-12-25T09:47:53+00:00,FR*V75*EPX20*06*3,Disponible,available,44 Rue des Couronnes 75020 Paris,20e Arrondissement,48.869877,2.3833184
 2026-12-25T09:52:11+00:00,2026-12-25T09:50:40+00:00,FR*V75*EPX18*65*2*1,Occupé (en charge),occupied,162 rue Championnet 75018 Paris,18e Arrondissement,48.894886,2.335522
+2026-12-25T09:57:04+00:00,2026-12-25T09:52:10+00:00,FR*V75*EPX13*18*3,Occupé (en charge),occupied,143 boulevard Vincent Auriol 75013 Paris,13e Arrondissement,48.832825,2.36241
+2026-12-25T09:57:04+00:00,2026-12-25T09:54:38+00:00,FR*V75*EPX18*10*5,Occupé (en charge),occupied,2 Boulevard de Clichy 75018 Paris,18e Arrondissement,48.8823,2.3395
+2026-12-25T09:57:04+00:00,2026-12-25T09:54:27+00:00,FR*V75*EPX16*20*5,Disponible,available,70 Avenue Henri Martin 75016 Paris,16e Arrondissement,48.8646,2.2754
+2026-12-25T09:57:04+00:00,2026-12-25T09:54:38+00:00,FR*V75*EPX15*12*2,Occupé (en charge),occupied,44 Rue Paul Barruel 75015 Paris,15e Arrondissement,48.837364,2.3059905
+2026-12-25T09:57:04+00:00,2026-12-25T09:56:31+00:00,FR*V75*EPX06*03*2,Disponible,available,2 Rue Mayet 75006 Paris,06e Arrondissement,48.84737,2.3182092
+2026-12-25T09:57:04+00:00,2026-12-25T09:54:09+00:00,FR*V75*EPX09*11*2,Occupé (en charge),occupied,12 Rue Milton 75009 Paris,09e Arrondissement,48.87772,2.3409176
+2026-12-25T09:57:04+00:00,2026-12-25T09:53:22+00:00,FR*V75*EPX19*10*4,Disponible,available,8 Rue de Crimée 75019 Paris,19e Arrondissement,48.8777,2.3916
+2026-12-25T09:57:04+00:00,2026-12-25T09:54:19+00:00,FR*V75*EPX05*10*2,Disponible,available,7 Rue Paul Painlevé 75005 Paris,05e Arrondissement,48.849903,2.3444285
+2026-12-25T09:57:04+00:00,2026-12-25T09:54:31+00:00,FR*V75*EPX14*12*1,Disponible,available,145 Rue Raymond Losserand 75014 Paris,14e Arrondissement,48.83126,2.313088
+2026-12-25T09:57:04+00:00,2026-12-25T09:55:59+00:00,FR*V75*EPX16*12*4,Disponible,available,68 Avenue Mozart 75016 Paris,16e Arrondissement,48.8534,2.2685
+2026-12-25T09:57:04+00:00,2026-12-25T09:53:48+00:00,FR*V75*EPX11*10*1,Disponible,available,36 Rue Saint-Maur 75011 Paris,11e Arrondissement,48.861534,2.3809278
+2026-12-25T09:57:04+00:00,2026-12-25T09:56:53+00:00,FR*V75*EPX20*18*2,Disponible,available,40 Rue Sorbier 75020 Paris,20e Arrondissement,48.865685,2.392972
+2026-12-25T09:57:04+00:00,2026-12-25T09:55:03+00:00,FR*V75*EPX16*04*2,Occupé (en charge),occupied,42 Rue Jean de la Fontaine 75016 Paris,16e Arrondissement,48.850998,2.2719011
+2026-12-25T09:57:04+00:00,2026-12-25T09:56:46+00:00,FR*V75*EPX15*29*5,Occupé (en charge),occupied,78 Avenue de Suffren 75015 Paris,15e Arrondissement,48.851833,2.2997985
+2026-12-25T09:57:04+00:00,2026-12-25T09:54:50+00:00,FR*V75*EPX01*04*5,Occupé (en charge),occupied,12 Rue des Pyramides 75001 Paris,Paris centre,48.86486,2.3329713
+2026-12-25T09:57:04+00:00,2026-12-25T09:52:13+00:00,FR*V75*EPX16*40*4*1,Disponible,available,93 Avenue Victor Hugo 75016 Paris,16e Arrondissement,48.86919,2.284743
+2026-12-25T09:57:04+00:00,2026-12-25T09:51:53+00:00,FR*V75*E9001*02*1,Disponible,available,1 Rue de L'Amiral De Coligny 75001 Paris,Paris centre,48.86003,2.34046
+2026-12-25T09:57:04+00:00,2026-12-25T09:56:43+00:00,FR*V75*EPX08*10*4,Occupé (en charge),occupied,69 Rue de Courcelles 75008 Paris,08e Arrondissement,48.87835,2.3044934
+2026-12-25T09:57:04+00:00,2026-12-25T09:54:21+00:00,FR*V75*EPX03*01*2,Disponible,available,204 Rue Saint-Martin 75003 Paris,Paris centre,48.86334,2.3526978
+2026-12-25T09:57:04+00:00,2026-12-25T09:55:47+00:00,FR*V75*EPX19*10*2,Occupé (en charge),occupied,8 Rue de Crimée 75019 Paris,19e Arrondissement,48.8777,2.3916
+2026-12-25T09:57:04+00:00,2026-12-25T09:52:15+00:00,FR*V75*EPX19*02*7,Disponible,available,61 Avenue de Flandre 75019 Paris,19e Arrondissement,48.888195,2.37308
+2026-12-25T09:57:04+00:00,2026-12-25T09:52:36+00:00,FR*V75*EPX09*03*1,Disponible,available,28 Rue d'Aumale 75009 Paris,09e Arrondissement,48.878643,2.3347774
+2026-12-25T09:57:04+00:00,2026-12-25T09:53:07+00:00,FR*V75*EPX10*07*1,Occupé (en charge),occupied,24 Rue du Château Landon 75010 Paris,10e Arrondissement,48.881493,2.362957
+2026-12-25T09:57:04+00:00,2026-12-25T09:54:52+00:00,FR*V75*EPX19*11*3,En maintenance,out_of_service,82 Rue de Crimée 75019 Paris,19e Arrondissement,48.8824,2.3866
