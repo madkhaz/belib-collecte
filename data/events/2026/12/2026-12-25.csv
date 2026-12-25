@@ -390,3 +390,6 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-25T03:06:37+00:00,2026-12-25T03:02:44+00:00,FR*V75*EPX11*16*3,En maintenance,out_of_service,1 Rue Roubo 75011 Paris,11e Arrondissement,48.849968,2.387246
 2026-12-25T03:06:37+00:00,2026-12-25T03:03:48+00:00,FR*V75*EPX06*10*3,Occupé (en charge),occupied,15 Rue Joseph Bara 75006 Paris,06e Arrondissement,48.84189,2.333149
 2026-12-25T03:06:37+00:00,2026-12-25T03:03:37+00:00,FR*V75*EPX15*33*2,Disponible,available,47 Rue de Vouillé 75015 Paris,15e Arrondissement,48.83389,2.3081343
+2026-12-25T03:11:29+00:00,2026-12-25T03:07:16+00:00,FR*V75*EPX18*14*2,Disponible,available,1 Avenue Rachel 75018 Paris,18e Arrondissement,48.884415,2.3305461
+2026-12-25T03:11:29+00:00,2026-12-25T03:07:17+00:00,FR*V75*EPX11*16*3,Occupé (en charge),occupied,1 Rue Roubo 75011 Paris,11e Arrondissement,48.849968,2.387246
+2026-12-25T03:11:29+00:00,2026-12-25T03:07:10+00:00,FR*V75*EPX06*06*1,En maintenance,out_of_service,2 Rue de Fleurus 75006 Paris,06e Arrondissement,48.847107,2.332121
