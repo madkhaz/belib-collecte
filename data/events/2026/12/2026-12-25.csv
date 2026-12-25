@@ -372,3 +372,6 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-25T02:42:15+00:00,2026-12-25T02:36:51+00:00,FR*V75*EPX17*10*3,Occupé (en charge),occupied,67 Rue Dulong 75017 Paris,17e Arrondissement,48.8863,2.3151
 2026-12-25T02:42:15+00:00,2026-12-25T02:39:02+00:00,FR*V75*EPX15*20*7,Disponible,available,43 Rue du Docteur Finlay 75015 Paris,15e Arrondissement,48.8512,2.2913
 2026-12-25T02:42:15+00:00,2026-12-25T02:32:35+00:00,FR*V75*EPX05*12*7,Occupé (en charge),occupied,18 Rue Linnée 75005 Paris,05e Arrondissement,48.845257,2.3548336
+2026-12-25T02:47:07+00:00,2026-12-25T02:44:41+00:00,FR*V75*EPX04*05*1,Disponible,available,36 Quai de Béthune 75004 Paris,Paris centre,48.851254,2.3564553
+2026-12-25T02:47:07+00:00,2026-12-25T02:42:25+00:00,FR*V75*EPX13*21*2,Disponible,available,58 Avenue D'Ivry 75013 Paris,13e Arrondissement,48.824066,2.364308
+2026-12-25T02:47:07+00:00,2026-12-25T02:42:48+00:00,FR*V75*EPX11*18*2,Disponible,available,105 avenue de la République 75011 Paris,11e Arrondissement,48.86322,2.3862243
