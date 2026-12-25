@@ -809,3 +809,11 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-25T08:09:26+00:00,2026-12-25T08:07:20+00:00,FR*V75*EPX20*08*3,Disponible,available,24 Rue Monte Cristo 75020 Paris,20e Arrondissement,48.855225,2.3984911
 2026-12-25T08:09:26+00:00,2026-12-25T08:05:45+00:00,FR*V75*EPX15*31*6,Occupé (en charge),occupied,44 Rue Sébastien Mercier 75015 Paris,15e Arrondissement,48.84391,2.279693
 2026-12-25T08:09:26+00:00,2026-12-25T08:06:10+00:00,FR*V75*EPX17*22*4,Occupé (en charge),occupied,28 Avenue de Niel 75017 Paris,17e Arrondissement,48.88103,2.2956283
+2026-12-25T08:14:19+00:00,2026-12-25T08:09:06+00:00,FR*V75*EPX19*09*4,Disponible,available,16 Rue de Botzaris 75019 Paris,19e Arrondissement,48.8769,2.3812
+2026-12-25T08:14:19+00:00,2026-12-25T08:11:03+00:00,FR*V75*E9020*04*3,Disponible,available,127 Rue des Pyrénées 75020 Paris,20e Arrondissement,48.857094,2.403802
+2026-12-25T08:14:19+00:00,2026-12-25T08:11:56+00:00,FR*V75*EPX20*17*2,Disponible,available,105 Rue Pelleport 75020 Paris,20e Arrondissement,48.870655,2.3991733
+2026-12-25T08:14:19+00:00,2026-12-25T08:10:53+00:00,FR*V75*EPX16*39*4*1,Occupé (en charge),occupied,89 Av.Kléber 75016 Paris,16e Arrondissement,48.86408,2.2883
+2026-12-25T08:14:19+00:00,2026-12-25T08:08:57+00:00,FR*V75*EPX15*32*1,Disponible,available,15 Rue Olier 75015 Paris,15e Arrondissement,48.835197,2.2914295
+2026-12-25T08:14:19+00:00,2026-12-25T08:11:44+00:00,FR*V75*E9020*01*3,Occupé (en charge),occupied,13 Avenue du Père Lachaise 75020 Paris,20e Arrondissement,48.86424,2.397724
+2026-12-25T08:14:19+00:00,2026-12-25T08:08:43+00:00,FR*V75*EPX11*16*5,Occupé (en charge),occupied,1 Rue Roubo 75011 Paris,11e Arrondissement,48.849968,2.387246
+2026-12-25T08:14:19+00:00,2026-12-25T08:11:39+00:00,FR*V75*EPX18*13*6,Occupé (en charge),occupied,62 Rue Ramey 75018 Paris,18e Arrondissement,48.891644,2.344978
