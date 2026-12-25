@@ -2125,3 +2125,11 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-25T12:17:58+00:00,2026-12-25T12:13:37+00:00,FR*V75*E9015*02*3,Disponible,available,16/18 Avenue du Maine 75015 Paris,15e Arrondissement,48.843754,2.320272
 2026-12-25T12:17:58+00:00,2026-12-25T12:12:26+00:00,FR*V75*EPX16*19*3,Disponible,available,1 Avenue Marceau 75016 Paris,16e Arrondissement,48.8655,2.2996
 2026-12-25T12:17:58+00:00,2026-12-25T12:13:36+00:00,FR*V75*EPX15*21*4,Disponible,available,1 Rue Jean Sicard 75015 Paris,15e Arrondissement,48.8287,2.2989
+2026-12-25T12:18:16+00:00,2026-12-25T12:17:52+00:00,FR*V75*EPX16*34*3,Disponible,available,39 Avenue Paul Doumer 75016 Paris,16e Arrondissement,48.860744,2.2825365
+2026-12-25T12:18:16+00:00,2026-12-25T12:17:27+00:00,FR*V75*EPX11*11*5,Disponible,available,27 Rue Faidherbe 75011 Paris,11e Arrondissement,48.852573,2.3830369
+2026-12-25T12:18:16+00:00,2026-12-25T12:17:25+00:00,FR*V75*EPX20*20*1,Occupé (en charge),occupied,86 Rue Pelleport 75020 Paris,20e Arrondissement,48.867603,2.4021437
+2026-12-25T12:18:16+00:00,2026-12-25T12:17:24+00:00,FR*V75*EPX16*10*2,Disponible,available,53 Avenue de Versailles 75016 Paris,16e Arrondissement,48.847862,2.2745266
+2026-12-25T12:18:16+00:00,2026-12-25T12:17:16+00:00,FR*V75*E9016*07*1,Occupé (en charge),occupied,12 Boulevard Emile Augier 75016 Paris,16e Arrondissement,48.859184,2.273944
+2026-12-25T12:18:16+00:00,2026-12-25T12:17:34+00:00,FR*V75*EPX11*17*4,Occupé (en charge),occupied,110 Boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.864063,2.3713984
+2026-12-25T12:18:16+00:00,2026-12-25T12:17:47+00:00,FR*V75*E9013*02*3,Disponible,available,137 Boulevard Vincent-Auriol 75013 Paris,13e Arrondissement,48.832893,2.363025
+2026-12-25T12:18:16+00:00,2026-12-25T12:17:32+00:00,FR*V75*EPX17*22*2,Occupé (en charge),occupied,28 Avenue de Niel 75017 Paris,17e Arrondissement,48.88103,2.2956283
