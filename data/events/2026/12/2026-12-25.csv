@@ -461,3 +461,6 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-25T04:36:32+00:00,2026-12-25T04:33:50+00:00,FR*V75*EPX15*16*4,Disponible,available,171 Rue de la Convention 75015 Paris,15e Arrondissement,48.838314,2.2943442
 2026-12-25T04:36:32+00:00,2026-12-25T04:34:14+00:00,FR*V75*EPX09*04*4,Disponible,available,35 Rue Victor Massé 75009 Paris,09e Arrondissement,48.88109,2.336666
 2026-12-25T04:36:32+00:00,2026-12-25T04:35:47+00:00,FR*V75*EPX13*01*4,Occupé (en charge),occupied,77 Rue Nationale 75013 Paris,13e Arrondissement,48.826855,2.3665764
+2026-12-25T04:41:24+00:00,2026-12-25T04:37:55+00:00,FR*V75*EPX06*02*4,En maintenance,out_of_service,8 Rue Danton 75006 Paris,06e Arrondissement,48.85262,2.342107
+2026-12-25T04:41:24+00:00,2026-12-25T04:37:43+00:00,FR*V75*EPX13*02*2,En maintenance,out_of_service,131 Rue de Chevaleret 75013 Paris,13e Arrondissement,48.83186,2.372548
+2026-12-25T04:41:24+00:00,2026-12-25T04:37:49+00:00,FR*V75*EPX16*13*1,Occupé (en charge),occupied,115 Avenue de Malakoff 75016 Paris,16e Arrondissement,48.8735,2.2843
