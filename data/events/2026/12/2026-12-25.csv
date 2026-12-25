@@ -357,3 +357,7 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-25T02:27:33+00:00,2026-12-25T02:26:26+00:00,FR*V75*EPX19*09*3,Occupé (en charge),occupied,16 Rue de Botzaris 75019 Paris,19e Arrondissement,48.8769,2.3812
 2026-12-25T02:27:33+00:00,2026-12-25T02:22:48+00:00,FR*V75*EPX13*01*1,Disponible,available,77 Rue Nationale 75013 Paris,13e Arrondissement,48.826855,2.3665764
 2026-12-25T02:27:33+00:00,2026-12-25T02:22:16+00:00,FR*V75*EPX13*06*4,Disponible,available,12 Rue Darmesteter 75013 Paris,13e Arrondissement,48.82315,2.3753989
+2026-12-25T02:32:25+00:00,2026-12-25T02:30:41+00:00,FR*V75*EPX15*27*4,Disponible,available,4 Rue Beaugrenelle 75015 Paris,15e Arrondissement,48.8479,2.2847
+2026-12-25T02:32:25+00:00,2026-12-25T02:31:31+00:00,FR*V75*EPX20*03*4,Occupé (en charge),occupied,14 Rue Sorbier 75020 Paris,20e Arrondissement,48.86732,2.3906963
+2026-12-25T02:32:25+00:00,2026-12-25T02:31:45+00:00,FR*V75*EPX06*02*4,En maintenance,out_of_service,8 Rue Danton 75006 Paris,06e Arrondissement,48.85262,2.342107
+2026-12-25T02:32:25+00:00,2026-12-25T02:30:11+00:00,FR*V75*EPX17*05*2,Disponible,available,66 Rue de la Jonquière 75017 Paris,17e Arrondissement,48.894165,2.3211582
