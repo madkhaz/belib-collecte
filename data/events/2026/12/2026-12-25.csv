@@ -975,3 +975,10 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-25T09:07:24+00:00,2026-12-25T09:01:40+00:00,FR*V75*EPX17*08*4,Disponible,available,126 Rue Legendre 75017 Paris,17e Arrondissement,48.8888,2.3222
 2026-12-25T09:07:24+00:00,2026-12-25T09:04:30+00:00,FR*V75*EPX13*01*4,Disponible,available,77 Rue Nationale 75013 Paris,13e Arrondissement,48.826855,2.3665764
 2026-12-25T09:07:24+00:00,2026-12-25T09:05:40+00:00,FR*V75*EPX19*11*3,En maintenance,out_of_service,82 Rue de Crimée 75019 Paris,19e Arrondissement,48.8824,2.3866
+2026-12-25T09:12:17+00:00,2026-12-25T09:09:45+00:00,FR*V75*EPX18*14*2,Occupé (en charge),occupied,1 Avenue Rachel 75018 Paris,18e Arrondissement,48.884415,2.3305461
+2026-12-25T09:12:17+00:00,2026-12-25T09:10:55+00:00,FR*V75*EPX19*02*4,Disponible,available,61 Avenue de Flandre 75019 Paris,19e Arrondissement,48.888195,2.37308
+2026-12-25T09:12:17+00:00,2026-12-25T09:07:18+00:00,FR*V75*EPX06*02*4,En maintenance,out_of_service,8 Rue Danton 75006 Paris,06e Arrondissement,48.85262,2.342107
+2026-12-25T09:12:17+00:00,2026-12-25T09:08:32+00:00,FR*V75*EPX19*13*2,Disponible,available,159 Rue Manin 75019 Paris,19e Arrondissement,48.886097,2.3936
+2026-12-25T09:12:17+00:00,2026-12-25T09:12:00+00:00,FR*V75*E9008*03*2,Disponible,available,2 Rue Louis Murat 75008 Paris,08e Arrondissement,48.875854,2.309542
+2026-12-25T09:12:17+00:00,2026-12-25T09:07:51+00:00,FR*V75*EPX15*29*5,Disponible,available,78 Avenue de Suffren 75015 Paris,15e Arrondissement,48.851833,2.2997985
+2026-12-25T09:12:17+00:00,2026-12-25T09:08:19+00:00,FR*V75*EPX16*28*4,Disponible,available,23 Boulevard Delessert 75016 Paris,16e Arrondissement,48.85857,2.2851212
