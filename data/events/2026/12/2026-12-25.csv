@@ -539,3 +539,14 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-25T05:59:25+00:00,2026-12-25T05:54:36+00:00,FR*V75*EPX09*12*3,Disponible,available,2 Rue Paul Escudier 75009 Paris,09e Arrondissement,48.880642,2.3317475
 2026-12-25T05:59:25+00:00,2026-12-25T05:54:37+00:00,FR*V75*EPX15*24*1,Disponible,available,139 Boulevard de Grenelle 75015 Paris,15e Arrondissement,48.8483,2.301
 2026-12-25T05:59:25+00:00,2026-12-25T05:55:36+00:00,FR*V75*EPX17*22*2,Disponible,available,28 Avenue de Niel 75017 Paris,17e Arrondissement,48.88103,2.2956283
+2026-12-25T06:04:18+00:00,2026-12-25T06:00:31+00:00,FR*V75*EPX05*45*4*1,Occupé (en charge),occupied,14 rue Censier 75005 Paris,05e Arrondissement,48.84107,2.3543854
+2026-12-25T06:04:18+00:00,2026-12-25T06:01:05+00:00,FR*V75*EPX09*09*2,Occupé (en charge),occupied,56 Rue la Fayette 75009 Paris,09e Arrondissement,48.875465,2.342083
+2026-12-25T06:04:18+00:00,2026-12-25T06:00:55+00:00,FR*V75*EPX20*13*3,Disponible,available,5 Rue Frédéric Loliée 75020 Paris,20e Arrondissement,48.8495,2.4062
+2026-12-25T06:04:18+00:00,2026-12-25T06:02:34+00:00,FR*V75*EPX06*02*4,En maintenance,out_of_service,8 Rue Danton 75006 Paris,06e Arrondissement,48.85262,2.342107
+2026-12-25T06:04:18+00:00,2026-12-25T05:59:34+00:00,FR*V75*EPX13*21*1,Disponible,available,58 Avenue D'Ivry 75013 Paris,13e Arrondissement,48.824066,2.364308
+2026-12-25T06:04:18+00:00,2026-12-25T06:02:16+00:00,FR*V75*EPX12*14*4,Disponible,available,7 boulevard de Picpus 75012 Paris,12e Arrondissement,48.840687,2.400428
+2026-12-25T06:04:18+00:00,2026-12-25T05:58:49+00:00,FR*V75*EPX02*08*5,En maintenance,out_of_service,19 Rue Dalayrac 75002 Paris,Paris centre,48.86818,2.335097
+2026-12-25T06:04:18+00:00,2026-12-25T06:00:40+00:00,FR*V75*EPX18*07*4,Disponible,available,1 Rue Jean-François Lépine 75018 Paris,18e Arrondissement,48.8861,2.3591
+2026-12-25T06:04:18+00:00,2026-12-25T05:59:18+00:00,FR*V75*EPX14*14*6,Disponible,available,8 Avenue de la Porte de Montrouge 75014 Paris,14e Arrondissement,48.82306,2.322823
+2026-12-25T06:04:18+00:00,2026-12-25T05:59:35+00:00,FR*V75*EPX16*17*1,Disponible,available,77 Boulevard Exelmans 75016 Paris,16e Arrondissement,48.8433,2.2595
+2026-12-25T06:04:18+00:00,2026-12-25T06:03:09+00:00,FR*V75*EPX15*30*1,Disponible,available,3 Rue Olivier de Serres 75015 Paris,15e Arrondissement,48.837017,2.2986736
