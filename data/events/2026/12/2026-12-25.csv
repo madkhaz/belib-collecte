@@ -417,3 +417,9 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-25T03:38:24+00:00,2026-12-25T03:33:31+00:00,FR*V75*EPX11*16*3,Occupé (en charge),occupied,1 Rue Roubo 75011 Paris,11e Arrondissement,48.849968,2.387246
 2026-12-25T03:38:24+00:00,2026-12-25T03:36:45+00:00,FR*V75*EPX06*10*3,En maintenance,out_of_service,15 Rue Joseph Bara 75006 Paris,06e Arrondissement,48.84189,2.333149
 2026-12-25T03:38:24+00:00,2026-12-25T03:33:06+00:00,FR*V75*EPX19*11*3,En maintenance,out_of_service,82 Rue de Crimée 75019 Paris,19e Arrondissement,48.8824,2.3866
+2026-12-25T03:43:17+00:00,2026-12-25T03:41:45+00:00,FR*V75*EPX16*18*4,En maintenance,out_of_service,157 Boulevard Murat 75016 Paris,16e Arrondissement,48.8379,2.2628
+2026-12-25T03:43:17+00:00,2026-12-25T03:42:38+00:00,FR*V75*EPX18*04*4,Occupé (en charge),occupied,17 Rue Caulaincourt 75018 Paris,18e Arrondissement,48.887253,2.3330069
+2026-12-25T03:43:17+00:00,2026-12-25T03:41:32+00:00,FR*V75*EPX12*06*3,Occupé (en charge),occupied,94 Avenue de Saint-Mandé 75012 Paris,12e Arrondissement,48.8444,2.407044
+2026-12-25T03:43:17+00:00,2026-12-25T03:38:13+00:00,FR*V75*EPX17*21*6,Occupé (en charge),occupied,42 Rue Brunel 75017 Paris,17e Arrondissement,48.878845,2.2878556
+2026-12-25T03:43:17+00:00,2026-12-25T03:42:34+00:00,FR*V75*EPX18*07*4,Occupé (en charge),occupied,1 Rue Jean-François Lépine 75018 Paris,18e Arrondissement,48.8861,2.3591
+2026-12-25T03:43:17+00:00,2026-12-25T03:39:53+00:00,FR*V75*EPX15*21*4,Occupé (en charge),occupied,1 Rue Jean Sicard 75015 Paris,15e Arrondissement,48.8287,2.2989
