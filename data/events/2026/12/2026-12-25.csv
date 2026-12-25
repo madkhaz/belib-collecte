@@ -5726,3 +5726,25 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-25T21:18:37+00:00,2026-12-25T21:16:15+00:00,FR*V75*EPX01*04*1,Disponible,available,12 Rue des Pyramides 75001 Paris,Paris centre,48.86486,2.3329713
 2026-12-25T21:18:37+00:00,2026-12-25T21:15:17+00:00,FR*V75*EPX17*10*1,Occupé (en charge),occupied,67 Rue Dulong 75017 Paris,17e Arrondissement,48.8863,2.3151
 2026-12-25T21:18:37+00:00,2026-12-25T21:13:13+00:00,FR*V75*EPX17*64*3*1,Occupé (en charge),occupied,92 Bd des Batignolles 75017 Paris,17e Arrondissement,48.881844,2.317593
+2026-12-25T21:23:30+00:00,2026-12-25T21:17:19+00:00,FR*V75*EPX15*21*5,Occupé (en charge),occupied,1 Rue Jean Sicard 75015 Paris,15e Arrondissement,48.8287,2.2989
+2026-12-25T21:23:30+00:00,2026-12-25T21:18:52+00:00,FR*V75*EPX19*07*2,Disponible,available,50 Rue Botzaris 75019 Paris,19e Arrondissement,48.8792,2.3839
+2026-12-25T21:23:30+00:00,2026-12-25T21:19:47+00:00,FR*V75*EPX01*05*4,Disponible,available,4 Rue des Croix des Petits Champs 75001 Paris,Paris centre,48.862465,2.3393006
+2026-12-25T21:23:30+00:00,2026-12-25T21:20:23+00:00,FR*V75*EPX16*12*3,Occupé (en charge),occupied,68 Avenue Mozart 75016 Paris,16e Arrondissement,48.8534,2.2685
+2026-12-25T21:23:30+00:00,2026-12-25T21:22:31+00:00,FR*V75*EPX15*21*2,Disponible,available,1 Rue Jean Sicard 75015 Paris,15e Arrondissement,48.8287,2.2989
+2026-12-25T21:23:30+00:00,2026-12-25T21:23:03+00:00,FR*V75*EPX02*06*1,Occupé (en charge),occupied,24 Rue de la Paix 75002 Paris,Paris centre,48.869926,2.3320835
+2026-12-25T21:23:30+00:00,2026-12-25T21:20:28+00:00,FR*V75*EPX06*02*6,Disponible,available,8 Rue Danton 75006 Paris,06e Arrondissement,48.85262,2.342107
+2026-12-25T21:23:30+00:00,2026-12-25T21:20:58+00:00,FR*V75*EPX16*18*4,Disponible,available,157 Boulevard Murat 75016 Paris,16e Arrondissement,48.8379,2.2628
+2026-12-25T21:23:30+00:00,2026-12-25T21:19:25+00:00,FR*V75*EPX05*10*2,Disponible,available,7 Rue Paul Painlevé 75005 Paris,05e Arrondissement,48.849903,2.3444285
+2026-12-25T21:23:30+00:00,2026-12-25T21:21:03+00:00,FR*V75*EPX14*12*1,Disponible,available,145 Rue Raymond Losserand 75014 Paris,14e Arrondissement,48.83126,2.313088
+2026-12-25T21:23:30+00:00,2026-12-25T21:21:57+00:00,FR*V75*EPX18*04*4,Disponible,available,17 Rue Caulaincourt 75018 Paris,18e Arrondissement,48.887253,2.3330069
+2026-12-25T21:23:30+00:00,2026-12-25T21:22:40+00:00,FR*V75*EPX12*16*3,Occupé (en charge),occupied,7 Rue de Pommard 75012 Paris,12e Arrondissement,48.835518,2.3850355
+2026-12-25T21:23:30+00:00,2026-12-25T21:17:42+00:00,FR*V75*EPX13*16*5,Disponible,available,147 Rue de Tolbiac 75013 Paris,13e Arrondissement,48.826084,2.358049
+2026-12-25T21:23:30+00:00,2026-12-25T21:19:26+00:00,FR*V75*EPX15*36*4,Disponible,available,41 Boulevard Pasteur 75015 Paris,15e Arrondissement,48.842644,2.313266
+2026-12-25T21:23:30+00:00,2026-12-25T21:22:55+00:00,FR*V75*EPX14*04*1,Occupé (en charge),occupied,10 Rue Castagnou 75014 Paris,14e Arrondissement,48.83273,2.32608
+2026-12-25T21:23:30+00:00,2026-12-25T21:20:52+00:00,FR*V75*EPX16*16*1,Disponible,available,1 Avenue Georges Mandel 75016 Paris,16e Arrondissement,48.863,2.2858
+2026-12-25T21:23:30+00:00,2026-12-25T21:17:18+00:00,FR*V75*EPX08*17*4,Disponible,available,2 Avenue Matignon 75008 Paris,08e Arrondissement,48.87006,2.312597
+2026-12-25T21:23:30+00:00,2026-12-25T21:20:11+00:00,FR*V75*EPX15*20*5,Disponible,available,43 Rue du Docteur Finlay 75015 Paris,15e Arrondissement,48.8512,2.2913
+2026-12-25T21:23:30+00:00,2026-12-25T21:21:24+00:00,FR*V75*EPX17*18*3,Disponible,available,77 Avenue de Wagram 75017 Paris,17e Arrondissement,48.88003,2.2995074
+2026-12-25T21:23:30+00:00,2026-12-25T21:18:28+00:00,FR*V75*E9011*03*1,Disponible,available,26 Rue Léon Frot 75011 Paris,11e Arrondissement,48.854664,2.387548
+2026-12-25T21:23:30+00:00,2026-12-25T21:17:44+00:00,FR*V75*EPX08*16*5,Disponible,available,12 Avenue de Messine 75008 Paris,08e Arrondissement,48.87593,2.314194
+2026-12-25T21:23:30+00:00,2026-12-25T21:21:42+00:00,FR*V75*EPX01*05*3,Occupé (en charge),occupied,4 Rue des Croix des Petits Champs 75001 Paris,Paris centre,48.862465,2.3393006
