@@ -189,3 +189,17 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-25T01:00:08+00:00,2026-12-25T00:59:06+00:00,FR*V75*EPX15*14*3,Occupé (en charge),occupied,95 Rue des Morillons 75015 Paris,15e Arrondissement,48.831997,2.3048475
 2026-12-25T01:00:08+00:00,2026-12-25T00:59:44+00:00,FR*V75*EPX08*02*3,Occupé (en charge),occupied,19 Rue du Chateaubriand 75008 Paris,08e Arrondissement,48.873478,2.3008885
 2026-12-25T01:00:08+00:00,2026-12-25T00:56:38+00:00,FR*V75*EPX15*27*2,En maintenance,out_of_service,4 Rue Beaugrenelle 75015 Paris,15e Arrondissement,48.8479,2.2847
+2026-12-25T01:05:01+00:00,2026-12-25T01:03:57+00:00,FR*V75*EPX15*13*4,En maintenance,out_of_service,29 Rue Cotentin 75015 Paris,15e Arrondissement,48.838547,2.312675
+2026-12-25T01:05:01+00:00,2026-12-25T01:03:40+00:00,FR*V75*EPX16*15*5,Occupé (en charge),occupied,20 Boulevard Émile Augier 75016 Paris,16e Arrondissement,48.8603,2.274
+2026-12-25T01:05:01+00:00,2026-12-25T01:02:06+00:00,FR*V75*EPX16*32*4,Occupé (en charge),occupied,5 Rue du Lieutenant-Colonel Déport 75016 Paris,16e Arrondissement,48.83897,2.255749
+2026-12-25T01:05:01+00:00,2026-12-25T01:00:46+00:00,FR*V75*EPX12*16*1,Occupé (en charge),occupied,7 Rue de Pommard 75012 Paris,12e Arrondissement,48.835518,2.3850355
+2026-12-25T01:05:01+00:00,2026-12-25T01:02:41+00:00,FR*V75*EPX15*13*5,Occupé (en charge),occupied,29 Rue Cotentin 75015 Paris,15e Arrondissement,48.838547,2.312675
+2026-12-25T01:05:01+00:00,2026-12-25T01:00:13+00:00,FR*V75*EPX15*13*3,En maintenance,out_of_service,29 Rue Cotentin 75015 Paris,15e Arrondissement,48.838547,2.312675
+2026-12-25T01:05:01+00:00,2026-12-25T01:03:29+00:00,FR*V75*EPX16*12*2,Occupé (en charge),occupied,68 Avenue Mozart 75016 Paris,16e Arrondissement,48.8534,2.2685
+2026-12-25T01:05:01+00:00,2026-12-25T01:03:42+00:00,FR*V75*EPX11*11*3,Disponible,available,27 Rue Faidherbe 75011 Paris,11e Arrondissement,48.852573,2.3830369
+2026-12-25T01:05:01+00:00,2026-12-25T01:04:04+00:00,FR*V75*EPX02*02*4,Occupé (en charge),occupied,7 Rue d'Alexandrie 75002 Paris,Paris centre,48.868008,2.3508835
+2026-12-25T01:05:01+00:00,2026-12-25T01:03:13+00:00,FR*V75*EPX15*14*3,Disponible,available,95 Rue des Morillons 75015 Paris,15e Arrondissement,48.831997,2.3048475
+2026-12-25T01:05:01+00:00,2026-12-25T01:01:44+00:00,FR*V75*EPX15*13*2,En maintenance,out_of_service,29 Rue Cotentin 75015 Paris,15e Arrondissement,48.838547,2.312675
+2026-12-25T01:05:01+00:00,2026-12-25T01:02:57+00:00,FR*V75*EPX16*23*2,Disponible,available,18 Avenue Victor Hugo 75016 Paris,16e Arrondissement,48.87244,2.2915578
+2026-12-25T01:05:01+00:00,2026-12-25T01:01:46+00:00,FR*V75*EPX15*27*2,Disponible,available,4 Rue Beaugrenelle 75015 Paris,15e Arrondissement,48.8479,2.2847
+2026-12-25T01:05:01+00:00,2026-12-25T01:02:23+00:00,FR*V75*EPX15*13*1,En maintenance,out_of_service,29 Rue Cotentin 75015 Paris,15e Arrondissement,48.838547,2.312675
