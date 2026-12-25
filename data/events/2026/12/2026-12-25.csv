@@ -6077,3 +6077,25 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-25T22:32:40+00:00,2026-12-25T22:30:49+00:00,FR*V75*EPX16*18*3,Occupé (en charge),occupied,157 Boulevard Murat 75016 Paris,16e Arrondissement,48.8379,2.2628
 2026-12-25T22:32:40+00:00,2026-12-25T22:28:26+00:00,FR*V75*EPX14*06*2,Occupé (en charge),occupied,23 Rue du Départ 75014 Paris,14e Arrondissement,48.842175,2.323305
 2026-12-25T22:32:40+00:00,2026-12-25T22:30:35+00:00,FR*V75*EPX16*02*3,Disponible,available,20 Avenue Raphaël 75016 Paris,16e Arrondissement,48.85926,2.267881
+2026-12-25T22:37:32+00:00,2026-12-25T22:32:06+00:00,FR*V75*EPX07*07*6,Disponible,available,76 Boulevard de la Tour-Maubourg 75007 Paris,07e Arrondissement,48.856014,2.3097644
+2026-12-25T22:37:32+00:00,2026-12-25T22:34:45+00:00,FR*V75*EPX16*29*1,Disponible,available,8 Rue Rémusat 75016 Paris,16e Arrondissement,48.847847,2.272306
+2026-12-25T22:37:32+00:00,2026-12-25T22:35:12+00:00,FR*V75*EPX20*02*2,Occupé (en charge),occupied,265 Rue de Belleville 75020 Paris,20e Arrondissement,48.87559,2.399738
+2026-12-25T22:37:32+00:00,2026-12-25T22:32:39+00:00,FR*V75*EPX12*15*7,Occupé (en charge),occupied,26 Rue Claude Decaen 75012 Paris,12e Arrondissement,48.83519,2.4002905
+2026-12-25T22:37:32+00:00,2026-12-25T22:33:36+00:00,FR*V75*EPX18*08*6,Disponible,available,28 Rue Championnet 75018 Paris,18e Arrondissement,48.8954,2.35
+2026-12-25T22:37:32+00:00,2026-12-25T22:35:25+00:00,FR*V75*EPX05*45*1*1,Occupé (en charge),occupied,14 rue Censier 75005 Paris,05e Arrondissement,48.84107,2.3543854
+2026-12-25T22:37:32+00:00,2026-12-25T22:32:44+00:00,FR*V75*EPX02*02*3,Disponible,available,7 Rue d'Alexandrie 75002 Paris,Paris centre,48.868008,2.3508835
+2026-12-25T22:37:32+00:00,2026-12-25T22:32:14+00:00,FR*V75*EPX11*17*3,En maintenance,out_of_service,110 Boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.864063,2.3713984
+2026-12-25T22:37:32+00:00,2026-12-25T22:35:30+00:00,FR*V75*EPX16*29*2,Occupé (en charge),occupied,8 Rue Rémusat 75016 Paris,16e Arrondissement,48.847847,2.272306
+2026-12-25T22:37:32+00:00,2026-12-25T22:35:23+00:00,FR*V75*EPX07*05*4,Occupé (en charge),occupied,2 Rue Duroc 75007 Paris,07e Arrondissement,48.84828,2.315725
+2026-12-25T22:37:32+00:00,2026-12-25T22:33:18+00:00,FR*V75*EPX07*08*3,Disponible,available,45 Avenue de la Bourdonnais 75007 Paris,07e Arrondissement,48.85807,2.299582
+2026-12-25T22:37:32+00:00,2026-12-25T22:35:40+00:00,FR*V75*EPX15*18*2,Disponible,available,10 Rue de la Fédération 75015 Paris,15e Arrondissement,48.85482,2.2904053
+2026-12-25T22:37:32+00:00,2026-12-25T22:32:15+00:00,FR*V75*EPX18*08*2,Disponible,available,28 Rue Championnet 75018 Paris,18e Arrondissement,48.8954,2.35
+2026-12-25T22:37:32+00:00,2026-12-25T22:34:55+00:00,FR*V75*EPX01*04*5,Disponible,available,12 Rue des Pyramides 75001 Paris,Paris centre,48.86486,2.3329713
+2026-12-25T22:37:32+00:00,2026-12-25T22:35:10+00:00,FR*V75*EPX17*07*6,Disponible,available,11 Rue Marguerite Long 75017 Paris,17e Arrondissement,48.8914,2.304
+2026-12-25T22:37:32+00:00,2026-12-25T22:32:47+00:00,FR*V75*E9005*02*2,Occupé (en charge),occupied,55 Rue Monge 75005 Paris,05e Arrondissement,48.84477,2.35242
+2026-12-25T22:37:32+00:00,2026-12-25T22:34:08+00:00,FR*V75*EPX11*07*1,Occupé (en charge),occupied,2 Rue du Commandant Lamy 75011 Paris,11e Arrondissement,48.85579,2.374203
+2026-12-25T22:37:32+00:00,2026-12-25T22:35:00+00:00,FR*V75*EPX16*15*1,Occupé (en charge),occupied,20 Boulevard Émile Augier 75016 Paris,16e Arrondissement,48.8603,2.274
+2026-12-25T22:37:32+00:00,2026-12-25T22:33:01+00:00,FR*V75*EPX13*13*1,Disponible,available,24 Rue Vulpian 75013 Paris,13e Arrondissement,48.83105,2.3460584
+2026-12-25T22:37:32+00:00,2026-12-25T22:34:22+00:00,FR*V75*EPX13*14*4,Disponible,available,2 Rue Marie-Andrée Lagroua Weil-Halle 75013 Paris,13e Arrondissement,48.82764,2.3810866
+2026-12-25T22:37:32+00:00,2026-12-25T22:35:53+00:00,FR*V75*EPX02*07*2,Disponible,available,1 Rue d'Uzès 75002 Paris,Paris centre,48.870422,2.3454537
+2026-12-25T22:37:32+00:00,2026-12-25T22:35:44+00:00,FR*V75*EPX07*11*2,Occupé (en charge),occupied,13 Rue Ernest Psichari 75007 Paris,07e Arrondissement,48.85617,2.308076
