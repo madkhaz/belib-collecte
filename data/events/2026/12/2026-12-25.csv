@@ -781,3 +781,14 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-25T07:59:41+00:00,2026-12-25T07:56:47+00:00,FR*V75*EPX15*16*2,Disponible,available,171 Rue de la Convention 75015 Paris,15e Arrondissement,48.838314,2.2943442
 2026-12-25T07:59:41+00:00,2026-12-25T07:55:27+00:00,FR*V75*EPX13*12*2,Disponible,available,12 Rue Gouthière 75013 Paris,13e Arrondissement,48.820423,2.3512075
 2026-12-25T07:59:41+00:00,2026-12-25T07:57:51+00:00,FR*V75*EPX17*64*2*1,Disponible,available,92 Bd des Batignolles 75017 Paris,17e Arrondissement,48.881844,2.317593
+2026-12-25T08:04:34+00:00,2026-12-25T07:59:25+00:00,FR*V75*EPX19*09*2,Disponible,available,16 Rue de Botzaris 75019 Paris,19e Arrondissement,48.8769,2.3812
+2026-12-25T08:04:34+00:00,2026-12-25T08:00:14+00:00,FR*V75*EPX16*39*6*1,Occupé (en charge),occupied,89 Av.Kléber 75016 Paris,16e Arrondissement,48.86408,2.2883
+2026-12-25T08:04:34+00:00,2026-12-25T08:01:26+00:00,FR*V75*EPX15*08*1,Disponible,available,109 Avenue Félix Faure 75015 Paris,15e Arrondissement,48.83892,2.282485
+2026-12-25T08:04:34+00:00,2026-12-25T07:59:25+00:00,FR*V75*EPX02*02*3,Disponible,available,7 Rue d'Alexandrie 75002 Paris,Paris centre,48.868008,2.3508835
+2026-12-25T08:04:34+00:00,2026-12-25T08:02:32+00:00,FR*V75*EPX06*02*4,Disponible,available,8 Rue Danton 75006 Paris,06e Arrondissement,48.85262,2.342107
+2026-12-25T08:04:34+00:00,2026-12-25T08:01:18+00:00,FR*V75*EPX16*24*2,Occupé (en charge),occupied,51 Avenue Raymond Poincaré 75016 Paris,16e Arrondissement,48.86697,2.2858796
+2026-12-25T08:04:34+00:00,2026-12-25T08:01:22+00:00,FR*V75*EPX13*02*2,En maintenance,out_of_service,131 Rue de Chevaleret 75013 Paris,13e Arrondissement,48.83186,2.372548
+2026-12-25T08:04:34+00:00,2026-12-25T08:01:56+00:00,FR*V75*EPX19*13*3,Disponible,available,159 Rue Manin 75019 Paris,19e Arrondissement,48.886097,2.3936
+2026-12-25T08:04:34+00:00,2026-12-25T08:01:49+00:00,FR*V75*EPX06*06*2,Disponible,available,2 Rue de Fleurus 75006 Paris,06e Arrondissement,48.847107,2.332121
+2026-12-25T08:04:34+00:00,2026-12-25T08:02:07+00:00,FR*V75*EPX03*03*6,Disponible,available,87 Boulevard Beaumarchais 75003 Paris,Paris centre,48.858967,2.36738
+2026-12-25T08:04:34+00:00,2026-12-25T08:00:09+00:00,FR*V75*EPX06*48*2*1,Occupé (en charge),occupied,4 Rue de Montfaucon 75006 Paris,06e Arrondissement,48.852833,2.335829
