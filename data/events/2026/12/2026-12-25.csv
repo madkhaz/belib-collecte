@@ -5378,3 +5378,18 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-25T20:09:55+00:00,2026-12-25T20:07:07+00:00,FR*V75*EPX15*16*3,Occupé (en charge),occupied,171 Rue de la Convention 75015 Paris,15e Arrondissement,48.838314,2.2943442
 2026-12-25T20:09:55+00:00,2026-12-25T20:06:37+00:00,FR*V75*EPX13*01*4,Occupé (en charge),occupied,77 Rue Nationale 75013 Paris,13e Arrondissement,48.826855,2.3665764
 2026-12-25T20:09:55+00:00,2026-12-25T20:07:54+00:00,FR*V75*EPX08*14*6,Disponible,available,44 Avenue George V 75008 Paris,08e Arrondissement,48.87057,2.301121
+2026-12-25T20:14:47+00:00,2026-12-25T20:09:16+00:00,FR*V75*EPX12*10*5,Occupé (en charge),occupied,1 Avenue Émile Laurent 75012 Paris,12e Arrondissement,48.84071,2.409631
+2026-12-25T20:14:47+00:00,2026-12-25T20:09:36+00:00,FR*V75*EPX15*23*4,Disponible,available,16 Rue de l'Arrivée 75015 Paris,15e Arrondissement,48.8432,2.3217
+2026-12-25T20:14:47+00:00,2026-12-25T20:09:50+00:00,FR*V75*EPX15*18*3,Occupé (en charge),occupied,10 Rue de la Fédération 75015 Paris,15e Arrondissement,48.85482,2.2904053
+2026-12-25T20:14:47+00:00,2026-12-25T20:09:10+00:00,FR*V75*EPX17*07*4,Disponible,available,11 Rue Marguerite Long 75017 Paris,17e Arrondissement,48.8914,2.304
+2026-12-25T20:14:47+00:00,2026-12-25T20:09:08+00:00,FR*V75*EPX06*10*3,En maintenance,out_of_service,15 Rue Joseph Bara 75006 Paris,06e Arrondissement,48.84189,2.333149
+2026-12-25T20:14:47+00:00,2026-12-25T20:11:18+00:00,FR*V75*E9002*03*3,Disponible,available,52 Rue Étienne Marcel 75002 Paris,Paris centre,48.865788,2.342244
+2026-12-25T20:14:47+00:00,2026-12-25T20:11:47+00:00,FR*V75*EPX20*20*1,Disponible,available,86 Rue Pelleport 75020 Paris,20e Arrondissement,48.867603,2.4021437
+2026-12-25T20:14:47+00:00,2026-12-25T20:12:22+00:00,FR*V75*EPX04*01*2,Occupé (en charge),occupied,23 Quai aux Fleurs 75004 Paris,Paris centre,48.854847,2.3505278
+2026-12-25T20:14:47+00:00,2026-12-25T20:11:24+00:00,FR*V75*EPX20*16*3,Disponible,available,16 Rue du Télégraphe 75020 Paris,20e Arrondissement,48.87233,2.39951
+2026-12-25T20:14:47+00:00,2026-12-25T20:09:39+00:00,FR*V75*EPX15*29*5,Occupé (en charge),occupied,78 Avenue de Suffren 75015 Paris,15e Arrondissement,48.851833,2.2997985
+2026-12-25T20:14:47+00:00,2026-12-25T20:11:21+00:00,FR*V75*EPX08*01*1,Occupé (en charge),occupied,62 Rue Pierre Charron 75008 Paris,08e Arrondissement,48.869644,2.3036203
+2026-12-25T20:14:47+00:00,2026-12-25T20:11:10+00:00,FR*V75*EPX15*34*2,Disponible,available,67 Rue Mademoiselle 75015 Paris,15e Arrondissement,48.84348,2.2994812
+2026-12-25T20:14:47+00:00,2026-12-25T20:11:42+00:00,FR*V75*EPX20*10*5,Disponible,available,2 Rue des Couronnes 75020 Paris,20e Arrondissement,48.8692,2.3809
+2026-12-25T20:14:47+00:00,2026-12-25T20:09:10+00:00,FR*V75*EPX08*12*4,Disponible,available,10 Rue de Berri 75008 Paris,08e Arrondissement,48.872448,2.3041663
+2026-12-25T20:14:47+00:00,2026-12-25T20:11:49+00:00,FR*V75*EPX05*13*4,Occupé (en charge),occupied,25 Rue Henri Barbusse 75005 Paris,05e Arrondissement,48.8415,2.338973
