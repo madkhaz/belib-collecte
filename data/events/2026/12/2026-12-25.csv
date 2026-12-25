@@ -2874,3 +2874,14 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-25T14:21:21+00:00,2026-12-25T14:17:56+00:00,FR*V75*EPX05*09*4,Disponible,available,58 Rue Monge 75005 Paris,05e Arrondissement,48.84443,2.3522773
 2026-12-25T14:21:21+00:00,2026-12-25T14:21:10+00:00,FR*V75*EPX08*17*2,Occupé (en charge),occupied,2 Avenue Matignon 75008 Paris,08e Arrondissement,48.87006,2.312597
 2026-12-25T14:21:21+00:00,2026-12-25T14:18:28+00:00,FR*V75*EPX17*22*5,Disponible,available,28 Avenue de Niel 75017 Paris,17e Arrondissement,48.88103,2.2956283
+2026-12-25T14:26:13+00:00,2026-12-25T14:22:49+00:00,FR*V75*EPX04*03*2,Disponible,available,13 Rue Malher 75004 Paris,Paris centre,48.85648,2.361378
+2026-12-25T14:26:13+00:00,2026-12-25T14:22:04+00:00,FR*V75*EPX06*06*3,Occupé (en charge),occupied,2 Rue de Fleurus 75006 Paris,06e Arrondissement,48.847107,2.332121
+2026-12-25T14:26:13+00:00,2026-12-25T14:22:53+00:00,FR*V75*EPX15*18*4,Occupé (en charge),occupied,10 Rue de la Fédération 75015 Paris,15e Arrondissement,48.85482,2.2904053
+2026-12-25T14:26:13+00:00,2026-12-25T14:22:33+00:00,FR*V75*EPX13*13*3,Occupé (en charge),occupied,24 Rue Vulpian 75013 Paris,13e Arrondissement,48.83105,2.3460584
+2026-12-25T14:26:13+00:00,2026-12-25T14:21:23+00:00,FR*V75*EPX06*10*3,Disponible,available,15 Rue Joseph Bara 75006 Paris,06e Arrondissement,48.84189,2.333149
+2026-12-25T14:26:13+00:00,2026-12-25T14:22:37+00:00,FR*V75*E9011*04*2,Occupé (en charge),occupied,94 Rue Saint-Maur 75011 Paris,11e Arrondissement,48.865356,2.377939
+2026-12-25T14:26:13+00:00,2026-12-25T14:22:21+00:00,FR*V75*EPX16*40*1*1,Disponible,available,93 Avenue Victor Hugo 75016 Paris,16e Arrondissement,48.86919,2.284743
+2026-12-25T14:26:13+00:00,2026-12-25T14:21:39+00:00,FR*V75*EPX03*02*4,Occupé (en charge),occupied,17 Place de la République 75003 Paris,Paris centre,48.86745,2.3630073
+2026-12-25T14:26:13+00:00,2026-12-25T14:21:38+00:00,FR*V75*EPX15*23*1,Disponible,available,16 Rue de l'Arrivée 75015 Paris,15e Arrondissement,48.8432,2.3217
+2026-12-25T14:26:13+00:00,2026-12-25T14:22:43+00:00,FR*V75*E9013*02*1,Disponible,available,137 Boulevard Vincent-Auriol 75013 Paris,13e Arrondissement,48.832893,2.363025
+2026-12-25T14:26:13+00:00,2026-12-25T14:22:36+00:00,FR*V75*EPX08*17*2,Disponible,available,2 Avenue Matignon 75008 Paris,08e Arrondissement,48.87006,2.312597
