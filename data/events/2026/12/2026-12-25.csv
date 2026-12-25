@@ -352,3 +352,8 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-25T02:22:40+00:00,2026-12-25T02:18:08+00:00,FR*V75*EPX11*01*5,Occupé (en charge),occupied,155 Avenue Ledru Rollin 75011 Paris,11e Arrondissement,48.855328,2.378338
 2026-12-25T02:22:40+00:00,2026-12-25T02:18:33+00:00,FR*V75*E9015*01*1,Disponible,available,18 Avenue Emile Zola 75015 Paris,15e Arrondissement,48.846214,2.279884
 2026-12-25T02:22:40+00:00,2026-12-25T02:18:38+00:00,FR*V75*E9015*01*3,Disponible,available,18 Avenue Emile Zola 75015 Paris,15e Arrondissement,48.846214,2.279884
+2026-12-25T02:27:33+00:00,2026-12-25T02:22:23+00:00,FR*V75*EPX15*12*6,Disponible,available,44 Rue Paul Barruel 75015 Paris,15e Arrondissement,48.837364,2.3059905
+2026-12-25T02:27:33+00:00,2026-12-25T02:23:03+00:00,FR*V75*EPX10*03*5,Occupé (en charge),occupied,11 Avenue Richerand 75010 Paris,10e Arrondissement,48.87237,2.366288
+2026-12-25T02:27:33+00:00,2026-12-25T02:26:26+00:00,FR*V75*EPX19*09*3,Occupé (en charge),occupied,16 Rue de Botzaris 75019 Paris,19e Arrondissement,48.8769,2.3812
+2026-12-25T02:27:33+00:00,2026-12-25T02:22:48+00:00,FR*V75*EPX13*01*1,Disponible,available,77 Rue Nationale 75013 Paris,13e Arrondissement,48.826855,2.3665764
+2026-12-25T02:27:33+00:00,2026-12-25T02:22:16+00:00,FR*V75*EPX13*06*4,Disponible,available,12 Rue Darmesteter 75013 Paris,13e Arrondissement,48.82315,2.3753989
