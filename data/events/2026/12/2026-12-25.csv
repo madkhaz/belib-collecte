@@ -6121,3 +6121,17 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-25T22:42:25+00:00,2026-12-25T22:41:22+00:00,FR*V75*EPX16*30*7,Occupé (en charge),occupied,137 Rue de la Pompe 75016 Paris,16e Arrondissement,48.867313,2.280347
 2026-12-25T22:42:25+00:00,2026-12-25T22:41:14+00:00,FR*V75*EPX15*30*1,Disponible,available,3 Rue Olivier de Serres 75015 Paris,15e Arrondissement,48.837017,2.2986736
 2026-12-25T22:42:25+00:00,2026-12-25T22:36:29+00:00,FR*V75*EPX08*09*5,Disponible,available,7 Rue Francois 1er 75008 Paris,08e Arrondissement,48.865772,2.308419
+2026-12-25T22:47:17+00:00,2026-12-25T22:44:23+00:00,FR*V75*EPX07*52*2*1,Disponible,available,81 Avenue Bosquet 75007 Paris,07e Arrondissement,48.85526,2.3055363
+2026-12-25T22:47:17+00:00,2026-12-25T22:45:26+00:00,FR*V75*EPX14*06*4,Occupé (en charge),occupied,23 Rue du Départ 75014 Paris,14e Arrondissement,48.842175,2.323305
+2026-12-25T22:47:17+00:00,2026-12-25T22:44:22+00:00,FR*V75*EPX08*10*7,Occupé (en charge),occupied,69 Rue de Courcelles 75008 Paris,08e Arrondissement,48.87835,2.3044934
+2026-12-25T22:47:17+00:00,2026-12-25T22:44:46+00:00,FR*V75*EPX13*20*1,Disponible,available,10 Rue du Docteur Leray 75013 Paris,13e Arrondissement,48.82325,2.354296
+2026-12-25T22:47:17+00:00,2026-12-25T22:44:07+00:00,FR*V75*EPX08*17*5,Disponible,available,2 Avenue Matignon 75008 Paris,08e Arrondissement,48.87006,2.312597
+2026-12-25T22:47:17+00:00,2026-12-25T22:45:31+00:00,FR*V75*EPX06*10*3,Disponible,available,15 Rue Joseph Bara 75006 Paris,06e Arrondissement,48.84189,2.333149
+2026-12-25T22:47:17+00:00,2026-12-25T22:46:39+00:00,FR*V75*EPX16*31*2,Occupé (en charge),occupied,59 Avenue Marceau 75016 Paris,16e Arrondissement,48.869892,2.2976446
+2026-12-25T22:47:17+00:00,2026-12-25T22:44:20+00:00,FR*V75*EPX06*02*1,Disponible,available,8 Rue Danton 75006 Paris,06e Arrondissement,48.85262,2.342107
+2026-12-25T22:47:17+00:00,2026-12-25T22:45:19+00:00,FR*V75*EPX07*01*2,Disponible,available,1 Rue Chanaleilles 75007 Paris,07e Arrondissement,48.85304,2.3190124
+2026-12-25T22:47:17+00:00,2026-12-25T22:44:37+00:00,FR*V75*EPX11*09*3,Disponible,available,2 Avenue de Taillebourg 75011 Paris,11e Arrondissement,48.84948,2.397761
+2026-12-25T22:47:17+00:00,2026-12-25T22:42:42+00:00,FR*V75*EPX11*01*5,Disponible,available,155 Avenue Ledru Rollin 75011 Paris,11e Arrondissement,48.855328,2.378338
+2026-12-25T22:47:17+00:00,2026-12-25T22:43:08+00:00,FR*V75*EPX08*19*3,Occupé (en charge),occupied,43 Rue de Monceau 75008 Paris,08e Arrondissement,48.877834,2.310832
+2026-12-25T22:47:17+00:00,2026-12-25T22:43:49+00:00,FR*V75*EPX15*23*5,Disponible,available,16 Rue de l'Arrivée 75015 Paris,15e Arrondissement,48.8432,2.3217
+2026-12-25T22:47:17+00:00,2026-12-25T22:46:14+00:00,FR*V75*EPX01*01*1,En maintenance,out_of_service,3 Saint Roch 75001 Paris,Paris centre,48.864292,2.3314855
