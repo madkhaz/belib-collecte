@@ -615,3 +615,12 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-25T06:47:33+00:00,2026-12-25T06:45:14+00:00,FR*V75*EPX07*10*3,Disponible,available,26 Avenue Duquesne 75007 Paris,07e Arrondissement,48.851128,2.3106372
 2026-12-25T06:47:33+00:00,2026-12-25T06:42:13+00:00,FR*V75*EPX13*21*4,Disponible,available,58 Avenue D'Ivry 75013 Paris,13e Arrondissement,48.824066,2.364308
 2026-12-25T06:47:33+00:00,2026-12-25T06:44:37+00:00,FR*V75*EPX03*01*3,Disponible,available,204 Rue Saint-Martin 75003 Paris,Paris centre,48.86334,2.3526978
+2026-12-25T06:52:25+00:00,2026-12-25T06:51:14+00:00,FR*V75*EPX10*05*1,Disponible,available,31 Rue Beaurepaire 75010 Paris,10e Arrondissement,48.87119,2.364206
+2026-12-25T06:52:25+00:00,2026-12-25T06:50:51+00:00,FR*V75*EPX12*14*2,Disponible,available,7 boulevard de Picpus 75012 Paris,12e Arrondissement,48.840687,2.400428
+2026-12-25T06:52:25+00:00,2026-12-25T06:47:03+00:00,FR*V75*EPX18*04*4,Disponible,available,17 Rue Caulaincourt 75018 Paris,18e Arrondissement,48.887253,2.3330069
+2026-12-25T06:52:25+00:00,2026-12-25T06:49:03+00:00,FR*V75*EPX19*15*5,Disponible,available,10 Avenue de la Porte d'Aubervilliers 75019 Paris,19e Arrondissement,48.899334,2.371162
+2026-12-25T06:52:25+00:00,2026-12-25T06:51:19+00:00,FR*V75*EPX13*02*2,Disponible,available,131 Rue de Chevaleret 75013 Paris,13e Arrondissement,48.83186,2.372548
+2026-12-25T06:52:25+00:00,2026-12-25T06:48:11+00:00,FR*V75*EPX14*01*4,Disponible,available,32 Rue Broussais 75014 Paris,14e Arrondissement,48.82844,2.336613
+2026-12-25T06:52:25+00:00,2026-12-25T06:50:49+00:00,FR*V75*EPX20*06*1,Disponible,available,44 Rue des Couronnes 75020 Paris,20e Arrondissement,48.869877,2.3833184
+2026-12-25T06:52:25+00:00,2026-12-25T06:49:44+00:00,FR*V75*EPX17*11*6,Disponible,available,210 Rue de Courcelles 75017 Paris,17e Arrondissement,48.8867,2.2955
+2026-12-25T06:52:25+00:00,2026-12-25T06:49:45+00:00,FR*V75*EPX07*12*6,Disponible,available,6 place du Président Mithouard 75007 Paris,07e Arrondissement,48.851284,2.312916
