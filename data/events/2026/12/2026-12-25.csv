@@ -3341,3 +3341,9 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-25T15:28:50+00:00,2026-12-25T15:24:27+00:00,FR*V75*EPX15*35*5,Disponible,available,4 Avenue du Maine 75015 Paris,15e Arrondissement,48.844707,2.3198109
 2026-12-25T15:28:50+00:00,2026-12-25T15:24:47+00:00,FR*V75*EPX15*35*3,Disponible,available,4 Avenue du Maine 75015 Paris,15e Arrondissement,48.844707,2.3198109
 2026-12-25T15:28:50+00:00,2026-12-25T15:26:41+00:00,FR*V75*EPX09*03*1,Occupé (en charge),occupied,28 Rue d'Aumale 75009 Paris,09e Arrondissement,48.878643,2.3347774
+2026-12-25T15:29:07+00:00,2026-12-25T13:01:53+00:00,FR*V75*EPX15*21*7,Occupé (en charge),occupied,1 Rue Jean Sicard 75015 Paris,15e Arrondissement,48.8287,2.2989
+2026-12-25T15:29:07+00:00,2026-12-25T03:30:10+00:00,FR*V75*E9006*04*2,Disponible,available,20 Rue de Sevres 75006 Paris,06e Arrondissement,48.851025,2.326367
+2026-12-25T15:29:07+00:00,2026-12-25T07:00:07+00:00,FR*V75*EPX18*06*4,Disponible,available,150 Rue Marcadet 75018 Paris,18e Arrondissement,48.8913,2.3385
+2026-12-25T15:29:07+00:00,2026-12-25T09:47:24+00:00,FR*V75*EPX06*06*6,Disponible,available,2 Rue de Fleurus 75006 Paris,06e Arrondissement,48.847107,2.332121
+2026-12-25T15:29:07+00:00,2026-12-25T13:10:13+00:00,FR*V75*EPX04*01*4,Occupé (en charge),occupied,23 Quai aux Fleurs 75004 Paris,Paris centre,48.854847,2.3505278
+2026-12-25T15:29:07+00:00,2026-12-25T15:27:33+00:00,FR*V75*EPX16*40*4*1,Disponible,available,93 Avenue Victor Hugo 75016 Paris,16e Arrondissement,48.86919,2.284743
