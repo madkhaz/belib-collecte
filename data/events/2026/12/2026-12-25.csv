@@ -5897,3 +5897,15 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-25T21:53:03+00:00,2026-12-25T21:49:01+00:00,FR*V75*EPX01*02*2,Occupé (en charge),occupied,62 Jean-Jacques Rousseau 75001 Paris,Paris centre,48.86409,2.3437343
 2026-12-25T21:53:03+00:00,2026-12-25T21:50:29+00:00,FR*V75*EPX09*06*1,Disponible,available,13 Rue du conservatoire 75009 Paris,09e Arrondissement,48.87359,2.3466527
 2026-12-25T21:53:03+00:00,2026-12-25T21:51:55+00:00,FR*V75*EPX18*11*3,Occupé (en charge),occupied,1bis Rue Ravignan 75018 Paris,18e Arrondissement,48.88508,2.3375535
+2026-12-25T21:57:56+00:00,2026-12-25T21:53:27+00:00,FR*V75*EPX17*20*5,Disponible,available,28 Avenue Carnot 75017 Paris,17e Arrondissement,48.87683,2.2928
+2026-12-25T21:57:56+00:00,2026-12-25T21:53:02+00:00,FR*V75*EPX08*01*2,Disponible,available,62 Rue Pierre Charron 75008 Paris,08e Arrondissement,48.869644,2.3036203
+2026-12-25T21:57:56+00:00,2026-12-25T21:54:46+00:00,FR*V75*EPX06*02*6,Disponible,available,8 Rue Danton 75006 Paris,06e Arrondissement,48.85262,2.342107
+2026-12-25T21:57:56+00:00,2026-12-25T21:53:01+00:00,FR*V75*EPX06*10*3,Disponible,available,15 Rue Joseph Bara 75006 Paris,06e Arrondissement,48.84189,2.333149
+2026-12-25T21:57:56+00:00,2026-12-25T21:55:14+00:00,FR*V75*EPX15*12*1,Occupé (en charge),occupied,44 Rue Paul Barruel 75015 Paris,15e Arrondissement,48.837364,2.3059905
+2026-12-25T21:57:56+00:00,2026-12-25T21:54:47+00:00,FR*V75*EPX10*08*3,Occupé (en charge),occupied,6 Rue de Metz 75010 Paris,10e Arrondissement,48.87081,2.354076
+2026-12-25T21:57:56+00:00,2026-12-25T21:55:12+00:00,FR*V75*EPX13*18*6,Disponible,available,143 boulevard Vincent Auriol 75013 Paris,13e Arrondissement,48.832825,2.36241
+2026-12-25T21:57:56+00:00,2026-12-25T21:54:38+00:00,FR*V75*EPX14*05*1,Disponible,available,1 Rue Boulard 75014 Paris,14e Arrondissement,48.834854,2.3297832
+2026-12-25T21:57:56+00:00,2026-12-25T21:55:16+00:00,FR*V75*EPX14*01*2,Occupé (en charge),occupied,32 Rue Broussais 75014 Paris,14e Arrondissement,48.82844,2.336613
+2026-12-25T21:57:56+00:00,2026-12-25T21:53:21+00:00,FR*V75*EPX18*07*7,Occupé (en charge),occupied,1 Rue Jean-François Lépine 75018 Paris,18e Arrondissement,48.8861,2.3591
+2026-12-25T21:57:56+00:00,2026-12-25T21:53:14+00:00,FR*V75*EPX12*20*5,Occupé (en charge),occupied,88 Rue de Bercy 75012 Paris,12e Arrondissement,48.838615,2.3818836
+2026-12-25T21:57:56+00:00,2026-12-25T21:53:28+00:00,FR*V75*EPX09*13*4,Disponible,available,76 Rue de la Victoire 75009 PARIS,09e Arrondissement,48.875435,2.332551
