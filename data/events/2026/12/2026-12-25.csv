@@ -6198,3 +6198,19 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-25T23:02:12+00:00,2026-12-25T23:01:43+00:00,FR*V75*EPX11*16*3,En maintenance,out_of_service,1 Rue Roubo 75011 Paris,11e Arrondissement,48.849968,2.387246
 2026-12-25T23:02:12+00:00,2026-12-25T23:01:20+00:00,FR*V75*EPX02*08*5,Occupé (en charge),occupied,19 Rue Dalayrac 75002 Paris,Paris centre,48.86818,2.335097
 2026-12-25T23:02:12+00:00,2026-12-25T23:01:27+00:00,FR*V75*EPX15*07*1,Disponible,available,65 Avenue Emile Zola 75015 Paris,15e Arrondissement,48.846703,2.2844167
+2026-12-25T23:07:04+00:00,2026-12-25T23:04:10+00:00,FR*V75*EPX12*13*3,Occupé (en charge),occupied,120 cours de Vincennes 75012 Paris,12e Arrondissement,48.846306,2.410751
+2026-12-25T23:07:04+00:00,2026-12-25T23:04:34+00:00,FR*V75*EPX16*06*1,Occupé (en charge),occupied,63 Avenue d'Iéna 75016 Paris,16e Arrondissement,48.87133,2.295196
+2026-12-25T23:07:04+00:00,2026-12-25T23:04:23+00:00,FR*V75*EPX16*20*5,Disponible,available,70 Avenue Henri Martin 75016 Paris,16e Arrondissement,48.8646,2.2754
+2026-12-25T23:07:04+00:00,2026-12-25T23:04:06+00:00,FR*V75*EPX18*13*4,Occupé (en charge),occupied,62 Rue Ramey 75018 Paris,18e Arrondissement,48.891644,2.344978
+2026-12-25T23:07:04+00:00,2026-12-25T23:04:03+00:00,FR*V75*EPX06*48*3*1,Occupé (en charge),occupied,4 Rue de Montfaucon 75006 Paris,06e Arrondissement,48.852833,2.335829
+2026-12-25T23:07:04+00:00,2026-12-25T23:02:27+00:00,FR*V75*EPX11*17*3,En maintenance,out_of_service,110 Boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.864063,2.3713984
+2026-12-25T23:07:04+00:00,2026-12-25T23:04:16+00:00,FR*V75*EPX06*02*6,En maintenance,out_of_service,8 Rue Danton 75006 Paris,06e Arrondissement,48.85262,2.342107
+2026-12-25T23:07:04+00:00,2026-12-25T23:05:34+00:00,FR*V75*EPX13*18*4,Occupé (en charge),occupied,143 boulevard Vincent Auriol 75013 Paris,13e Arrondissement,48.832825,2.36241
+2026-12-25T23:07:04+00:00,2026-12-25T23:04:41+00:00,FR*V75*EPX05*10*2,Occupé (en charge),occupied,7 Rue Paul Painlevé 75005 Paris,05e Arrondissement,48.849903,2.3444285
+2026-12-25T23:07:04+00:00,2026-12-25T23:04:24+00:00,FR*V75*EPX12*02*1,Occupé (en charge),occupied,2 Rue du Charolais 75012 Paris,12e Arrondissement,48.83919,2.387853
+2026-12-25T23:07:04+00:00,2026-12-25T23:02:12+00:00,FR*V75*EPX16*02*2,Occupé (en charge),occupied,20 Avenue Raphaël 75016 Paris,16e Arrondissement,48.85926,2.267881
+2026-12-25T23:07:04+00:00,2026-12-25T23:00:20+00:00,FR*V75*E9007*04*1,Disponible,available,35 Rue du Bac 75007 Paris,07e Arrondissement,48.857124,2.327753
+2026-12-25T23:07:04+00:00,2026-12-25T23:04:28+00:00,FR*V75*EPX10*08*3,Disponible,available,6 Rue de Metz 75010 Paris,10e Arrondissement,48.87081,2.354076
+2026-12-25T23:07:04+00:00,2026-12-25T23:05:16+00:00,FR*V75*EPX11*18*2,Disponible,available,105 avenue de la République 75011 Paris,11e Arrondissement,48.86322,2.3862243
+2026-12-25T23:07:04+00:00,2026-12-25T23:05:21+00:00,FR*V75*EPX17*02*4,Disponible,available,12 Place du Général Koënig 75017 Paris,17e Arrondissement,48.88112,2.284095
+2026-12-25T23:07:04+00:00,2026-12-25T23:06:28+00:00,FR*V75*E9007*05*1,Occupé (en charge),occupied,22 Rue Fabert 75007 Paris,07e Arrondissement,48.860657,2.311441
