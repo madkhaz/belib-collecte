@@ -64,3 +64,13 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-25T00:15:31+00:00,2026-12-25T00:09:36+00:00,FR*V75*EPX20*15*1,Occupé (en charge),occupied,356 Rue des Pyrénées 75020 Paris,20e Arrondissement,48.87387,2.3864658
 2026-12-25T00:15:31+00:00,2026-12-25T00:10:30+00:00,FR*V75*EPX16*26*4,Occupé (en charge),occupied,33 Rue du Ranelagh 75016 Paris,16e Arrondissement,48.853813,2.2768772
 2026-12-25T00:15:31+00:00,2026-12-25T00:10:49+00:00,FR*V75*EPX10*09*1,Occupé (en charge),occupied,55 boulevard de la Villette 75010 Paris,10e Arrondissement,48.87565,2.372715
+2026-12-25T00:20:23+00:00,2026-12-25T00:18:49+00:00,FR*V75*EPX19*05*4,Disponible,available,126 Rue d'Aubervilliers 75019 Paris,19e Arrondissement,48.8917,2.3691
+2026-12-25T00:20:23+00:00,2026-12-25T00:18:07+00:00,FR*V75*EPX11*09*2,Occupé (en charge),occupied,2 Avenue de Taillebourg 75011 Paris,11e Arrondissement,48.84948,2.397761
+2026-12-25T00:20:23+00:00,2026-12-25T00:16:36+00:00,FR*V75*EPX13*02*2,Disponible,available,131 Rue de Chevaleret 75013 Paris,13e Arrondissement,48.83186,2.372548
+2026-12-25T00:20:23+00:00,2026-12-25T00:17:07+00:00,FR*V75*EPX16*22*4,Occupé (en charge),occupied,60 Avenue Victor Hugo 75016 Paris,16e Arrondissement,48.870342,2.286851
+2026-12-25T00:20:23+00:00,2026-12-25T00:16:02+00:00,FR*V75*EPX05*10*3,Disponible,available,7 Rue Paul Painlevé 75005 Paris,05e Arrondissement,48.849903,2.3444285
+2026-12-25T00:20:23+00:00,2026-12-25T00:16:52+00:00,FR*V75*EPX16*01*1,Occupé (en charge),occupied,16 Rue Molitor 75016 Paris,16e Arrondissement,48.845284,2.2640333
+2026-12-25T00:20:23+00:00,2026-12-25T00:19:35+00:00,FR*V75*EPX13*02*7,Occupé (en charge),occupied,131 Rue de Chevaleret 75013 Paris,13e Arrondissement,48.83186,2.372548
+2026-12-25T00:20:23+00:00,2026-12-25T00:17:05+00:00,FR*V75*EPX20*08*3,Occupé (en charge),occupied,24 Rue Monte Cristo 75020 Paris,20e Arrondissement,48.855225,2.3984911
+2026-12-25T00:20:23+00:00,2026-12-25T00:18:57+00:00,FR*V75*EPX07*05*3,Occupé (en charge),occupied,2 Rue Duroc 75007 Paris,07e Arrondissement,48.84828,2.315725
+2026-12-25T00:20:23+00:00,2026-12-25T00:18:06+00:00,FR*V75*EPX08*09*4,Occupé (en charge),occupied,7 Rue Francois 1er 75008 Paris,08e Arrondissement,48.865772,2.308419
