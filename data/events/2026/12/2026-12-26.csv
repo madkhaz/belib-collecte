@@ -282,3 +282,8 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-26T04:00:17+00:00,2026-12-26T03:58:24+00:00,FR*V75*EPX11*12*5,Disponible,available,125 Bis Avenue Parmentier 75011 Paris,11e Arrondissement,48.86908,2.371679
 2026-12-26T04:00:17+00:00,2026-12-26T03:59:18+00:00,FR*V75*EPX11*12*4,Disponible,available,125 Bis Avenue Parmentier 75011 Paris,11e Arrondissement,48.86908,2.371679
 2026-12-26T04:00:17+00:00,2026-12-26T03:56:18+00:00,FR*V75*EPX05*01*4,Disponible,available,21 Quai de la Tournelle 75005 Paris,05e Arrondissement,48.850033,2.354431
+2026-12-26T04:05:09+00:00,2026-12-26T04:04:03+00:00,FR*V75*EPX15*05*1,Occupé (en charge),occupied,192 Rue de la Croix Nivert 75015 Paris,15e Arrondissement,48.838886,2.2892983
+2026-12-26T04:05:09+00:00,2026-12-26T04:03:02+00:00,FR*V75*EPX14*04*5,En maintenance,out_of_service,10 Rue Castagnou 75014 Paris,14e Arrondissement,48.83273,2.32608
+2026-12-26T04:05:09+00:00,2026-12-26T04:02:03+00:00,FR*V75*E9007*05*1,Disponible,available,22 Rue Fabert 75007 Paris,07e Arrondissement,48.860657,2.311441
+2026-12-26T04:05:09+00:00,2026-12-26T04:01:25+00:00,FR*V75*EPX17*12*1,Disponible,available,40 Avenue de la Grande Armée 75017 Paris,17e Arrondissement,48.876,2.2884
+2026-12-26T04:05:09+00:00,2026-12-26T04:04:20+00:00,FR*V75*E9015*01*1,Occupé (en charge),occupied,18 Avenue Emile Zola 75015 Paris,15e Arrondissement,48.846214,2.279884
