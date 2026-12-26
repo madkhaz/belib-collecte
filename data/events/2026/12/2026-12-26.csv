@@ -366,3 +366,9 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-26T05:10:18+00:00,2026-12-26T05:05:01+00:00,FR*V75*EPX20*10*1,Disponible,available,2 Rue des Couronnes 75020 Paris,20e Arrondissement,48.8692,2.3809
 2026-12-26T05:10:18+00:00,2026-12-26T05:09:06+00:00,FR*V75*EPX07*02*3,Disponible,available,41 Avenue Bosquet 75007 Paris,07e Arrondissement,48.858295,2.3041859
 2026-12-26T05:10:18+00:00,2026-12-26T05:05:59+00:00,FR*V75*EPX14*05*6,Occupé (en charge),occupied,1 Rue Boulard 75014 Paris,14e Arrondissement,48.834854,2.3297832
+2026-12-26T05:15:10+00:00,2026-12-26T05:12:21+00:00,FR*V75*EPX17*22*1,Disponible,available,28 Avenue de Niel 75017 Paris,17e Arrondissement,48.88103,2.2956283
+2026-12-26T05:15:10+00:00,2026-12-26T05:14:46+00:00,FR*V75*EPX20*12*5,En maintenance,out_of_service,52 Boulevard de Charonne 75020 Paris,20e Arrondissement,48.8519,2.3982
+2026-12-26T05:15:10+00:00,2026-12-26T05:09:58+00:00,FR*V75*EPX08*49*5*1,Occupé (en charge),occupied,11 rue d'Artois 75008 Paris,08e Arrondissement,48.87301,2.3077497
+2026-12-26T05:15:10+00:00,2026-12-26T05:11:10+00:00,FR*V75*EPX15*16*4,Disponible,available,171 Rue de la Convention 75015 Paris,15e Arrondissement,48.838314,2.2943442
+2026-12-26T05:15:10+00:00,2026-12-26T05:13:15+00:00,FR*V75*EPX08*13*3,Disponible,available,38 Rue François 1er 75008 Paris,08e Arrondissement,48.86821,2.3046348
+2026-12-26T05:15:10+00:00,2026-12-26T05:11:28+00:00,FR*V75*EPX08*20*1,Disponible,available,40 Rue de Courcelles 75008 Paris,08e Arrondissement,48.876186,2.3082976
