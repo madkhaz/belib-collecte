@@ -392,3 +392,12 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-26T05:29:47+00:00,2026-12-26T05:25:03+00:00,FR*V75*EPX17*21*4,Disponible,available,42 Rue Brunel 75017 Paris,17e Arrondissement,48.878845,2.2878556
 2026-12-26T05:29:47+00:00,2026-12-26T05:26:16+00:00,FR*V75*EPX09*02*3,Occupé (en charge),occupied,21 Rue de Chateaudun 75009 Paris,09e Arrondissement,48.87592,2.3382897
 2026-12-26T05:29:47+00:00,2026-12-26T05:25:44+00:00,FR*V75*EPX15*15*3,Disponible,available,79 Rue de Lourmel 75015 Paris,15e Arrondissement,48.845108,2.287503
+2026-12-26T05:34:39+00:00,2026-12-26T05:27:31+00:00,FR*V75*EPX06*07*6,Disponible,available,38 Rue du Four 75006 Paris,06e Arrondissement,48.85245,2.3314662
+2026-12-26T05:34:39+00:00,2026-12-26T05:27:57+00:00,FR*V75*EPX20*10*1,En maintenance,out_of_service,2 Rue des Couronnes 75020 Paris,20e Arrondissement,48.8692,2.3809
+2026-12-26T05:34:39+00:00,2026-12-26T05:32:37+00:00,FR*V75*EPX11*12*5,En maintenance,out_of_service,125 Bis Avenue Parmentier 75011 Paris,11e Arrondissement,48.86908,2.371679
+2026-12-26T05:34:39+00:00,2026-12-26T05:28:03+00:00,FR*V75*EPX02*03*1,Occupé (en charge),occupied,43 Rue Vivienne 75002 Paris,Paris centre,48.870564,2.3408933
+2026-12-26T05:34:39+00:00,2026-12-26T05:29:48+00:00,FR*V75*EPX17*06*3,Disponible,available,1 Rue Navier 75017 Paris,18e Arrondissement,48.8955,2.3283
+2026-12-26T05:34:39+00:00,2026-12-26T05:30:32+00:00,FR*V75*EPX15*16*4,Disponible,available,171 Rue de la Convention 75015 Paris,15e Arrondissement,48.838314,2.2943442
+2026-12-26T05:34:39+00:00,2026-12-26T05:31:40+00:00,FR*V75*EPX10*11*4,Occupé (en charge),occupied,15 Rue Rocroy 75010 Paris,10e Arrondissement,48.880123,2.3509617
+2026-12-26T05:34:39+00:00,2026-12-26T05:30:42+00:00,FR*V75*EPX15*27*1,Disponible,available,4 Rue Beaugrenelle 75015 Paris,15e Arrondissement,48.8479,2.2847
+2026-12-26T05:34:39+00:00,2026-12-26T05:28:07+00:00,FR*V75*EPX17*02*6,Occupé (en charge),occupied,12 Place du Général Koënig 75017 Paris,17e Arrondissement,48.88112,2.284095
