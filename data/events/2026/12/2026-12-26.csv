@@ -1100,3 +1100,25 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-26T09:09:54+00:00,2026-12-26T09:05:17+00:00,FR*V75*EPX05*09*4,Occupé (en charge),occupied,58 Rue Monge 75005 Paris,05e Arrondissement,48.84443,2.3522773
 2026-12-26T09:09:54+00:00,2026-12-26T09:06:52+00:00,FR*V75*EPX20*02*1,Occupé (en charge),occupied,265 Rue de Belleville 75020 Paris,20e Arrondissement,48.87559,2.399738
 2026-12-26T09:09:54+00:00,2026-12-26T09:04:45+00:00,FR*V75*EPX16*24*6,Occupé (en charge),occupied,51 Avenue Raymond Poincaré 75016 Paris,16e Arrondissement,48.86697,2.2858796
+2026-12-26T09:14:46+00:00,2026-12-26T09:09:45+00:00,FR*V75*EPX15*13*4,Occupé (en charge),occupied,29 Rue Cotentin 75015 Paris,15e Arrondissement,48.838547,2.312675
+2026-12-26T09:14:46+00:00,2026-12-26T09:12:07+00:00,FR*V75*E9002*02*3,Occupé (en charge),occupied,44 Rue Étienne Marcel 75002 Paris,Paris centre,48.86531,2.343436
+2026-12-26T09:14:46+00:00,2026-12-26T09:10:41+00:00,FR*V75*EPX17*20*6,Occupé (en charge),occupied,28 Avenue Carnot 75017 Paris,17e Arrondissement,48.87683,2.2928
+2026-12-26T09:14:46+00:00,2026-12-26T09:10:58+00:00,FR*V75*EPX15*27*4,Disponible,available,4 Rue Beaugrenelle 75015 Paris,15e Arrondissement,48.8479,2.2847
+2026-12-26T09:14:46+00:00,2026-12-26T09:11:44+00:00,FR*V75*EPX05*09*3,Occupé (en charge),occupied,58 Rue Monge 75005 Paris,05e Arrondissement,48.84443,2.3522773
+2026-12-26T09:14:46+00:00,2026-12-26T09:09:51+00:00,FR*V75*EPX02*02*3,Occupé (en charge),occupied,7 Rue d'Alexandrie 75002 Paris,Paris centre,48.868008,2.3508835
+2026-12-26T09:14:46+00:00,2026-12-26T09:09:47+00:00,FR*V75*EPX15*13*5,Disponible,available,29 Rue Cotentin 75015 Paris,15e Arrondissement,48.838547,2.312675
+2026-12-26T09:14:46+00:00,2026-12-26T09:09:55+00:00,FR*V75*EPX15*22*2,Occupé (en charge),occupied,2 Rue Houdart de Lamotte 75015 Paris,15e Arrondissement,48.8407,2.2876
+2026-12-26T09:14:46+00:00,2026-12-26T09:11:10+00:00,FR*V75*EPX15*07*2,Disponible,available,65 Avenue Emile Zola 75015 Paris,15e Arrondissement,48.846703,2.2844167
+2026-12-26T09:14:46+00:00,2026-12-26T09:09:44+00:00,FR*V75*EPX15*13*3,Disponible,available,29 Rue Cotentin 75015 Paris,15e Arrondissement,48.838547,2.312675
+2026-12-26T09:14:46+00:00,2026-12-26T09:12:09+00:00,FR*V75*EPX17*08*3,Disponible,available,126 Rue Legendre 75017 Paris,17e Arrondissement,48.8888,2.3222
+2026-12-26T09:14:46+00:00,2026-12-26T09:10:08+00:00,FR*V75*EPX17*19*6,Occupé (en charge),occupied,19 Rue Brémontier 75017 Paris,17e Arrondissement,48.884953,2.3035011
+2026-12-26T09:14:46+00:00,2026-12-26T09:12:13+00:00,FR*V75*E9012*08*1,Occupé (en charge),occupied,10 Rue Villiot 75012 Paris,12e Arrondissement,48.841206,2.3748827
+2026-12-26T09:14:46+00:00,2026-12-26T09:09:47+00:00,FR*V75*EPX15*13*6,Disponible,available,29 Rue Cotentin 75015 Paris,15e Arrondissement,48.838547,2.312675
+2026-12-26T09:14:46+00:00,2026-12-26T09:10:27+00:00,FR*V75*EPX16*20*3,Occupé (en charge),occupied,70 Avenue Henri Martin 75016 Paris,16e Arrondissement,48.8646,2.2754
+2026-12-26T09:14:46+00:00,2026-12-26T09:10:13+00:00,FR*V75*EPX20*17*1,Occupé (en charge),occupied,105 Rue Pelleport 75020 Paris,20e Arrondissement,48.870655,2.3991733
+2026-12-26T09:14:46+00:00,2026-12-26T09:09:46+00:00,FR*V75*EPX15*13*2,Disponible,available,29 Rue Cotentin 75015 Paris,15e Arrondissement,48.838547,2.312675
+2026-12-26T09:14:46+00:00,2026-12-26T09:11:00+00:00,FR*V75*EPX15*24*5,Disponible,available,139 Boulevard de Grenelle 75015 Paris,15e Arrondissement,48.8483,2.301
+2026-12-26T09:14:46+00:00,2026-12-26T09:10:45+00:00,FR*V75*EPX19*11*5,Occupé (en charge),occupied,82 Rue de Crimée 75019 Paris,19e Arrondissement,48.8824,2.3866
+2026-12-26T09:14:46+00:00,2026-12-26T09:11:37+00:00,FR*V75*E9016*08*3,En maintenance,out_of_service,15 Boulevard Murat 75016 Paris,16e Arrondissement,48.846653,2.258213
+2026-12-26T09:14:46+00:00,2026-12-26T09:09:49+00:00,FR*V75*EPX15*13*1,Disponible,available,29 Rue Cotentin 75015 Paris,15e Arrondissement,48.838547,2.312675
+2026-12-26T09:14:46+00:00,2026-12-26T09:10:28+00:00,FR*V75*EPX09*05*3,Occupé (en charge),occupied,5 Rue de la Chaussée d'Antin 75009 Paris,09e Arrondissement,48.871643,2.3338861
