@@ -8155,3 +8155,4 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-26T22:55:07+00:00,2026-12-26T22:50:30+00:00,FR*V75*EPX01*05*3,Occupé (en charge),occupied,4 Rue des Croix des Petits Champs 75001 Paris,Paris centre,48.862465,2.3393006
 2026-12-26T22:55:07+00:00,2026-12-26T22:50:46+00:00,FR*V75*EPX15*14*2,Occupé (en charge),occupied,95 Rue des Morillons 75015 Paris,15e Arrondissement,48.831997,2.3048475
 2026-12-26T22:55:07+00:00,2026-12-26T22:33:01+00:00,FR*V75*E9007*04*2,Inconnu,unknown,35 Rue du Bac 75007 Paris,07e Arrondissement,48.857124,2.327753
+2026-12-26T22:59:59+00:00,2026-12-26T22:54:59+00:00,FR*V75*EPX11*06*3,Disponible,available,63 Boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.86023,2.3719914
