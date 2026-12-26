@@ -2603,3 +2603,5 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-26T12:16:27+00:00,2026-12-26T12:14:12+00:00,FR*V75*EPX11*15*1,Occupé (en charge),occupied,104 Avenue Ledru Rollin 75011 Paris,11e Arrondissement,48.85189,2.376434
 2026-12-26T12:16:27+00:00,2026-12-26T12:13:22+00:00,FR*V75*EPX07*07*4,Occupé (en charge),occupied,76 Boulevard de la Tour-Maubourg 75007 Paris,07e Arrondissement,48.856014,2.3097644
 2026-12-26T12:16:27+00:00,2026-12-26T12:13:59+00:00,FR*V75*EPX08*09*5,Occupé (en charge),occupied,7 Rue Francois 1er 75008 Paris,08e Arrondissement,48.865772,2.308419
+2026-12-26T12:16:41+00:00,2026-12-26T12:15:33+00:00,FR*V75*EPX10*11*1,Disponible,available,15 Rue Rocroy 75010 Paris,10e Arrondissement,48.880123,2.3509617
+2026-12-26T12:16:41+00:00,2026-12-26T03:56:18+00:00,FR*V75*EPX05*01*4,Disponible,available,21 Quai de la Tournelle 75005 Paris,05e Arrondissement,48.850033,2.354431
