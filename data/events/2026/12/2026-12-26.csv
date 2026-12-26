@@ -248,3 +248,5 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-26T03:26:11+00:00,2026-12-26T03:23:28+00:00,FR*V75*EPX12*02*3,En maintenance,out_of_service,2 Rue du Charolais 75012 Paris,12e Arrondissement,48.83919,2.387853
 2026-12-26T03:26:11+00:00,2026-12-26T03:23:53+00:00,FR*V75*EPX14*04*5,En maintenance,out_of_service,10 Rue Castagnou 75014 Paris,14e Arrondissement,48.83273,2.32608
 2026-12-26T03:26:11+00:00,2026-12-26T03:22:35+00:00,FR*V75*EPX09*06*1,Disponible,available,13 Rue du conservatoire 75009 Paris,09e Arrondissement,48.87359,2.3466527
+2026-12-26T03:31:03+00:00,2026-12-26T03:30:10+00:00,FR*V75*EPX14*07*4,Disponible,available,41 Rue Didot 75014 Paris,14e Arrondissement,48.831856,2.3202972
+2026-12-26T03:31:03+00:00,2026-12-26T03:30:16+00:00,FR*V75*EPX14*04*5,Occupé (en charge),occupied,10 Rue Castagnou 75014 Paris,14e Arrondissement,48.83273,2.32608
