@@ -49,3 +49,13 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-26T00:25:34+00:00,2026-12-26T00:24:06+00:00,FR*V75*EPX20*08*5,Occupé (en charge),occupied,24 Rue Monte Cristo 75020 Paris,20e Arrondissement,48.855225,2.3984911
 2026-12-26T00:25:34+00:00,2026-12-26T00:20:42+00:00,FR*V75*EPX14*12*3,Disponible,available,145 Rue Raymond Losserand 75014 Paris,14e Arrondissement,48.83126,2.313088
 2026-12-26T00:25:34+00:00,2026-12-26T00:24:35+00:00,FR*V75*EPX07*17*4,Disponible,available,188 boulevard Saint -Germain 75007 Paris,07e Arrondissement,48.85461,2.329982
+2026-12-26T00:30:27+00:00,2026-12-26T00:25:18+00:00,FR*V75*EPX17*08*2,Occupé (en charge),occupied,126 Rue Legendre 75017 Paris,17e Arrondissement,48.8888,2.3222
+2026-12-26T00:30:27+00:00,2026-12-26T00:25:51+00:00,FR*V75*EPX02*02*3,Disponible,available,7 Rue d'Alexandrie 75002 Paris,Paris centre,48.868008,2.3508835
+2026-12-26T00:30:27+00:00,2026-12-26T00:26:31+00:00,FR*V75*EPX09*05*4,Disponible,available,5 Rue de la Chaussée d'Antin 75009 Paris,09e Arrondissement,48.871643,2.3338861
+2026-12-26T00:30:27+00:00,2026-12-26T00:26:04+00:00,FR*V75*EPX20*10*4,Disponible,available,2 Rue des Couronnes 75020 Paris,20e Arrondissement,48.8692,2.3809
+2026-12-26T00:30:27+00:00,2026-12-26T00:29:05+00:00,FR*V75*E9013*07*1,En maintenance,out_of_service,118 Rue Regnault 75013 Paris,13e Arrondissement,48.82312,2.367798
+2026-12-26T00:30:27+00:00,2026-12-26T00:26:16+00:00,FR*V75*EPX20*10*3,Occupé (en charge),occupied,2 Rue des Couronnes 75020 Paris,20e Arrondissement,48.8692,2.3809
+2026-12-26T00:30:27+00:00,2026-12-26T00:28:19+00:00,FR*V75*EPX20*09*2,Disponible,available,6 Rue Guébriant 75020 Paris,20e Arrondissement,48.8731,2.4092
+2026-12-26T00:30:27+00:00,2026-12-26T00:29:50+00:00,FR*V75*EPX01*04*5,Occupé (en charge),occupied,12 Rue des Pyramides 75001 Paris,Paris centre,48.86486,2.3329713
+2026-12-26T00:30:27+00:00,2026-12-26T00:29:25+00:00,FR*V75*EPX16*02*4,Disponible,available,20 Avenue Raphaël 75016 Paris,16e Arrondissement,48.85926,2.267881
+2026-12-26T00:30:27+00:00,2026-12-26T00:26:50+00:00,FR*V75*EPX08*10*4,Disponible,available,69 Rue de Courcelles 75008 Paris,08e Arrondissement,48.87835,2.3044934
