@@ -96,3 +96,11 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-26T01:03:23+00:00,2026-12-26T00:58:49+00:00,FR*V75*EPX06*05*2,Occupé (en charge),occupied,5 Rue Jacques Callot 75006 Paris,06e Arrondissement,48.855206,2.337108
 2026-12-26T01:03:23+00:00,2026-12-26T01:03:04+00:00,FR*V75*EPX16*07*4,Disponible,available,2 square Tolstoï 75016 Paris,16e Arrondissement,48.8531,2.261698
 2026-12-26T01:03:23+00:00,2026-12-26T01:01:47+00:00,FR*V75*EPX12*20*5,Disponible,available,88 Rue de Bercy 75012 Paris,12e Arrondissement,48.838615,2.3818836
+2026-12-26T01:08:15+00:00,2026-12-26T01:04:25+00:00,FR*V75*EPX05*07*3,Disponible,available,1 Rue Dante 75005 Paris,05e Arrondissement,48.851387,2.3472476
+2026-12-26T01:08:15+00:00,2026-12-26T01:06:20+00:00,FR*V75*EPX18*14*1,Disponible,available,1 Avenue Rachel 75018 Paris,18e Arrondissement,48.884415,2.3305461
+2026-12-26T01:08:15+00:00,2026-12-26T01:07:14+00:00,FR*V75*EPX13*07*4,Occupé (en charge),occupied,16 Rue Bobillot 75013 Paris,13e Arrondissement,48.82958,2.3537664
+2026-12-26T01:08:15+00:00,2026-12-26T01:03:05+00:00,FR*V75*EPX08*49*1*1,Occupé (en charge),occupied,11 rue d'Artois 75008 Paris,08e Arrondissement,48.87301,2.3077497
+2026-12-26T01:08:15+00:00,2026-12-26T01:03:45+00:00,FR*V75*EPX02*08*5,En maintenance,out_of_service,19 Rue Dalayrac 75002 Paris,Paris centre,48.86818,2.335097
+2026-12-26T01:08:15+00:00,2026-12-26T01:05:30+00:00,FR*V75*E9007*04*1,Disponible,available,35 Rue du Bac 75007 Paris,07e Arrondissement,48.857124,2.327753
+2026-12-26T01:08:15+00:00,2026-12-26T01:04:56+00:00,FR*V75*EPX20*15*1,Disponible,available,356 Rue des Pyrénées 75020 Paris,20e Arrondissement,48.87387,2.3864658
+2026-12-26T01:08:15+00:00,2026-12-26T01:05:24+00:00,FR*V75*EPX09*05*3,Disponible,available,5 Rue de la Chaussée d'Antin 75009 Paris,09e Arrondissement,48.871643,2.3338861
