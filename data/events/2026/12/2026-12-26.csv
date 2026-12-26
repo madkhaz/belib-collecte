@@ -573,3 +573,25 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-26T06:53:42+00:00,2026-12-26T06:52:39+00:00,FR*V75*EPX14*14*5,Occupé (en charge),occupied,8 Avenue de la Porte de Montrouge 75014 Paris,14e Arrondissement,48.82306,2.322823
 2026-12-26T06:53:42+00:00,2026-12-26T06:53:02+00:00,FR*V75*EPX09*06*1,En maintenance,out_of_service,13 Rue du conservatoire 75009 Paris,09e Arrondissement,48.87359,2.3466527
 2026-12-26T06:53:42+00:00,2026-12-26T06:49:48+00:00,FR*V75*EPX12*19*2,Occupé (en charge),occupied,7 rue Abel 75012 PARIS,12e Arrondissement,48.846645,2.3747718
+2026-12-26T06:58:34+00:00,2026-12-26T06:54:40+00:00,FR*V75*EPX01*04*2,Occupé (en charge),occupied,12 Rue des Pyramides 75001 Paris,Paris centre,48.86486,2.3329713
+2026-12-26T06:58:34+00:00,2026-12-26T06:55:00+00:00,FR*V75*EPX13*27*3,Occupé (en charge),occupied,189 Rue Tolbiac 75013 Paris,13e Arrondissement,48.82583,2.35127
+2026-12-26T06:58:34+00:00,2026-12-26T06:55:24+00:00,FR*V75*EPX04*09*5,Disponible,available,2 Rue Neuve Saint-Pierre 75004 Paris,Paris centre,48.853573,2.363958
+2026-12-26T06:58:34+00:00,2026-12-26T06:55:42+00:00,FR*V75*EPX05*45*1*1,Disponible,available,14 rue Censier 75005 Paris,05e Arrondissement,48.84107,2.3543854
+2026-12-26T06:58:34+00:00,2026-12-26T06:54:15+00:00,FR*V75*EPX15*18*3,Disponible,available,10 Rue de la Fédération 75015 Paris,15e Arrondissement,48.85482,2.2904053
+2026-12-26T06:58:34+00:00,2026-12-26T06:54:15+00:00,FR*V75*EPX20*10*1,Disponible,available,2 Rue des Couronnes 75020 Paris,20e Arrondissement,48.8692,2.3809
+2026-12-26T06:58:34+00:00,2026-12-26T06:55:37+00:00,FR*V75*EPX07*04*1,Disponible,available,55 Avenue de Ségur 75007 Paris,07e Arrondissement,48.849297,2.3077698
+2026-12-26T06:58:34+00:00,2026-12-26T06:53:29+00:00,FR*V75*EPX15*06*5,Occupé (en charge),occupied,11 Rue Gerbert 75015 Paris,15e Arrondissement,48.839577,2.2986453
+2026-12-26T06:58:34+00:00,2026-12-26T06:56:31+00:00,FR*V75*EPX13*13*6,Disponible,available,24 Rue Vulpian 75013 Paris,13e Arrondissement,48.83105,2.3460584
+2026-12-26T06:58:34+00:00,2026-12-26T06:57:09+00:00,FR*V75*EPX15*16*4,En maintenance,out_of_service,171 Rue de la Convention 75015 Paris,15e Arrondissement,48.838314,2.2943442
+2026-12-26T06:58:34+00:00,2026-12-26T06:57:23+00:00,FR*V75*EPX02*03*1,Disponible,available,43 Rue Vivienne 75002 Paris,Paris centre,48.870564,2.3408933
+2026-12-26T06:58:34+00:00,2026-12-26T06:57:01+00:00,FR*V75*EPX07*09*2,Disponible,available,142 Rue du Bac 75007 Paris,07e Arrondissement,48.85082,2.3237967
+2026-12-26T06:58:34+00:00,2026-12-26T06:57:29+00:00,FR*V75*EPX16*15*3,Disponible,available,20 Boulevard Émile Augier 75016 Paris,16e Arrondissement,48.8603,2.274
+2026-12-26T06:58:34+00:00,2026-12-26T06:53:58+00:00,FR*V75*E9017*06*2,Disponible,available,81 Rue de Rome 75017 Paris,17e Arrondissement,48.882717,2.319768
+2026-12-26T06:58:34+00:00,2026-12-26T06:55:22+00:00,FR*V75*EPX13*13*2,Disponible,available,24 Rue Vulpian 75013 Paris,13e Arrondissement,48.83105,2.3460584
+2026-12-26T06:58:34+00:00,2026-12-26T06:56:39+00:00,FR*V75*EPX13*06*5,Disponible,available,12 Rue Darmesteter 75013 Paris,13e Arrondissement,48.82315,2.3753989
+2026-12-26T06:58:34+00:00,2026-12-26T06:57:05+00:00,FR*V75*EPX13*21*2,Disponible,available,58 Avenue D'Ivry 75013 Paris,13e Arrondissement,48.824066,2.364308
+2026-12-26T06:58:34+00:00,2026-12-26T06:56:20+00:00,FR*V75*EPX13*07*6,Occupé (en charge),occupied,16 Rue Bobillot 75013 Paris,13e Arrondissement,48.82958,2.3537664
+2026-12-26T06:58:34+00:00,2026-12-26T06:56:03+00:00,FR*V75*EPX20*10*2,Occupé (en charge),occupied,2 Rue des Couronnes 75020 Paris,20e Arrondissement,48.8692,2.3809
+2026-12-26T06:58:34+00:00,2026-12-26T06:53:26+00:00,FR*V75*EPX13*06*4,Disponible,available,12 Rue Darmesteter 75013 Paris,13e Arrondissement,48.82315,2.3753989
+2026-12-26T06:58:34+00:00,2026-12-26T06:53:39+00:00,FR*V75*EPX09*06*1,Disponible,available,13 Rue du conservatoire 75009 Paris,09e Arrondissement,48.87359,2.3466527
+2026-12-26T06:58:34+00:00,2026-12-26T06:56:46+00:00,FR*V75*EPX15*16*3,Disponible,available,171 Rue de la Convention 75015 Paris,15e Arrondissement,48.838314,2.2943442
