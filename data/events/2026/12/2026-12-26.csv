@@ -379,3 +379,11 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-26T05:20:02+00:00,2026-12-26T05:19:52+00:00,FR*V75*EPX11*12*5,Disponible,available,125 Bis Avenue Parmentier 75011 Paris,11e Arrondissement,48.86908,2.371679
 2026-12-26T05:20:02+00:00,2026-12-26T05:19:31+00:00,FR*V75*EPX04*09*3,Occupé (en charge),occupied,2 Rue Neuve Saint-Pierre 75004 Paris,Paris centre,48.853573,2.363958
 2026-12-26T05:20:02+00:00,2026-12-26T05:15:00+00:00,FR*V75*EPX20*17*3,Disponible,available,105 Rue Pelleport 75020 Paris,20e Arrondissement,48.870655,2.3991733
+2026-12-26T05:24:54+00:00,2026-12-26T05:23:07+00:00,FR*V75*EPX08*01*4,Disponible,available,62 Rue Pierre Charron 75008 Paris,08e Arrondissement,48.869644,2.3036203
+2026-12-26T05:24:54+00:00,2026-12-26T05:20:40+00:00,FR*V75*EPX18*12*5,Disponible,available,120 Rue Ordener 75018 Paris,18e Arrondissement,48.893276,2.3395
+2026-12-26T05:24:54+00:00,2026-12-26T05:22:52+00:00,FR*V75*EPX17*22*1,En maintenance,out_of_service,28 Avenue de Niel 75017 Paris,17e Arrondissement,48.88103,2.2956283
+2026-12-26T05:24:54+00:00,2026-12-26T05:23:50+00:00,FR*V75*EPX15*25*3,Occupé (en charge),occupied,2 Rue de Cronstadt 75015 Paris,15e Arrondissement,48.8349,2.3026
+2026-12-26T05:24:54+00:00,2026-12-26T05:21:17+00:00,FR*V75*EPX20*10*1,Disponible,available,2 Rue des Couronnes 75020 Paris,20e Arrondissement,48.8692,2.3809
+2026-12-26T05:24:54+00:00,2026-12-26T05:24:15+00:00,FR*V75*EPX07*08*3,Occupé (en charge),occupied,45 Avenue de la Bourdonnais 75007 Paris,07e Arrondissement,48.85807,2.299582
+2026-12-26T05:24:54+00:00,2026-12-26T05:21:27+00:00,FR*V75*EPX15*16*4,En maintenance,out_of_service,171 Rue de la Convention 75015 Paris,15e Arrondissement,48.838314,2.2943442
+2026-12-26T05:24:54+00:00,2026-12-26T05:21:19+00:00,FR*V75*EPX09*02*3,En maintenance,out_of_service,21 Rue de Chateaudun 75009 Paris,09e Arrondissement,48.87592,2.3382897
