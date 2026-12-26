@@ -8,3 +8,9 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-26T00:00:55+00:00,2026-12-25T23:59:28+00:00,FR*V75*EPX08*19*3,Disponible,available,43 Rue de Monceau 75008 Paris,08e Arrondissement,48.877834,2.310832
 2026-12-26T00:00:55+00:00,2026-12-25T23:56:30+00:00,FR*V75*EPX14*12*5,Disponible,available,145 Rue Raymond Losserand 75014 Paris,14e Arrondissement,48.83126,2.313088
 2026-12-26T00:00:55+00:00,2026-12-25T23:59:10+00:00,FR*V75*EPX17*23*6,Occupé (en charge),occupied,28 Avenue de la Porte de Villiers 75017 Paris,17e Arrondissement,48.885426,2.2849722
+2026-12-26T00:05:47+00:00,2026-12-26T00:01:24+00:00,FR*V75*E9020*05*3,Disponible,available,104 Rue Louis Lumière 75020 Paris,20e Arrondissement,48.863766,2.41177
+2026-12-26T00:05:47+00:00,2026-12-26T00:03:25+00:00,FR*V75*EPX13*04*3,Disponible,available,52 Boulevard Arago 75013 Paris,13e Arrondissement,48.835163,2.3446052
+2026-12-26T00:05:47+00:00,2026-12-26T00:03:16+00:00,FR*V75*EPX16*02*1,Disponible,available,20 Avenue Raphaël 75016 Paris,16e Arrondissement,48.85926,2.267881
+2026-12-26T00:05:47+00:00,2026-12-26T00:04:37+00:00,FR*V75*EPX13*20*3,Disponible,available,10 Rue du Docteur Leray 75013 Paris,13e Arrondissement,48.82325,2.354296
+2026-12-26T00:05:47+00:00,2026-12-26T00:02:36+00:00,FR*V75*EPX16*28*6,Occupé (en charge),occupied,23 Boulevard Delessert 75016 Paris,16e Arrondissement,48.85857,2.2851212
+2026-12-26T00:05:47+00:00,2026-12-26T00:03:49+00:00,FR*V75*EPX13*06*4,Occupé (en charge),occupied,12 Rue Darmesteter 75013 Paris,13e Arrondissement,48.82315,2.3753989
