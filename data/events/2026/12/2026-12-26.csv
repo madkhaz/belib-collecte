@@ -239,3 +239,12 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-26T03:22:45+00:00,2026-12-25T19:27:14+00:00,FR*V75*EPX12*13*4,En maintenance,out_of_service,120 cours de Vincennes 75012 Paris,12e Arrondissement,48.846306,2.410751
 2026-12-26T03:22:45+00:00,2026-12-26T03:17:15+00:00,FR*V75*EPX14*14*6,Occupé (en charge),occupied,8 Avenue de la Porte de Montrouge 75014 Paris,14e Arrondissement,48.82306,2.322823
 2026-12-26T03:22:45+00:00,2026-12-26T03:19:52+00:00,FR*V75*EPX14*12*5,Occupé (en charge),occupied,145 Rue Raymond Losserand 75014 Paris,14e Arrondissement,48.83126,2.313088
+2026-12-26T03:26:11+00:00,2026-12-26T03:22:22+00:00,FR*V75*EPX12*13*3,Occupé (en charge),occupied,120 cours de Vincennes 75012 Paris,12e Arrondissement,48.846306,2.410751
+2026-12-26T03:26:11+00:00,2026-12-26T03:23:52+00:00,FR*V75*EPX09*07*1,Disponible,available,8 boulevard de la Madeleine 75009 Paris,09e Arrondissement,48.86972,2.326691
+2026-12-26T03:26:11+00:00,2026-12-26T03:23:37+00:00,FR*V75*EPX11*09*2,Disponible,available,2 Avenue de Taillebourg 75011 Paris,11e Arrondissement,48.84948,2.397761
+2026-12-26T03:26:11+00:00,2026-12-26T03:22:42+00:00,FR*V75*EPX19*13*3,Disponible,available,159 Rue Manin 75019 Paris,19e Arrondissement,48.886097,2.3936
+2026-12-26T03:26:11+00:00,2026-12-26T03:22:58+00:00,FR*V75*EPX12*13*1,Occupé (en charge),occupied,120 cours de Vincennes 75012 Paris,12e Arrondissement,48.846306,2.410751
+2026-12-26T03:26:11+00:00,2026-12-26T03:21:59+00:00,FR*V75*EPX12*13*4,Disponible,available,120 cours de Vincennes 75012 Paris,12e Arrondissement,48.846306,2.410751
+2026-12-26T03:26:11+00:00,2026-12-26T03:23:28+00:00,FR*V75*EPX12*02*3,En maintenance,out_of_service,2 Rue du Charolais 75012 Paris,12e Arrondissement,48.83919,2.387853
+2026-12-26T03:26:11+00:00,2026-12-26T03:23:53+00:00,FR*V75*EPX14*04*5,En maintenance,out_of_service,10 Rue Castagnou 75014 Paris,14e Arrondissement,48.83273,2.32608
+2026-12-26T03:26:11+00:00,2026-12-26T03:22:35+00:00,FR*V75*EPX09*06*1,Disponible,available,13 Rue du conservatoire 75009 Paris,09e Arrondissement,48.87359,2.3466527
