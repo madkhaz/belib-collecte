@@ -8342,3 +8342,16 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-26T23:34:29+00:00,2026-12-26T23:27:37+00:00,FR*V75*EPX15*04*4,En maintenance,out_of_service,19 Rue Leblanc 75015 Paris,15e Arrondissement,48.83984,2.273328
 2026-12-26T23:34:29+00:00,2026-12-26T23:29:05+00:00,FR*V75*EPX16*30*7,Occupé (en charge),occupied,137 Rue de la Pompe 75016 Paris,16e Arrondissement,48.867313,2.280347
 2026-12-26T23:34:29+00:00,2026-12-26T23:33:07+00:00,FR*V75*E9015*07*1,Occupé (en charge),occupied,21 Rue Theophraste Renaudot 75015 Paris,15e Arrondissement,48.841286,2.296744
+2026-12-26T23:39:21+00:00,2026-12-26T23:34:05+00:00,FR*V75*EPX02*07*4,Disponible,available,1 Rue d'Uzès 75002 Paris,Paris centre,48.870422,2.3454537
+2026-12-26T23:39:21+00:00,2026-12-26T23:35:13+00:00,FR*V75*EPX14*13*7,Occupé (en charge),occupied,26 Boulevard Jourdan 75014 Paris,14e Arrondissement,48.82076,2.3370783
+2026-12-26T23:39:21+00:00,2026-12-26T23:36:51+00:00,FR*V75*EPX10*10*6,Occupé (en charge),occupied,28 Rue de Paradis 75010 Paris,10e Arrondissement,48.875076,2.352321
+2026-12-26T23:39:21+00:00,2026-12-26T23:38:28+00:00,FR*V75*EPX12*16*1,Occupé (en charge),occupied,7 Rue de Pommard 75012 Paris,12e Arrondissement,48.835518,2.3850355
+2026-12-26T23:39:21+00:00,2026-12-26T23:38:54+00:00,FR*V75*EPX10*03*5,Occupé (en charge),occupied,11 Avenue Richerand 75010 Paris,10e Arrondissement,48.87237,2.366288
+2026-12-26T23:39:21+00:00,2026-12-26T23:35:44+00:00,FR*V75*EPX20*11*4,Occupé (en charge),occupied,117 Rue de Lagny 75020 Paris,20e Arrondissement,48.8492,2.4133
+2026-12-26T23:39:21+00:00,2026-12-26T23:35:46+00:00,FR*V75*EPX16*12*4,Disponible,available,68 Avenue Mozart 75016 Paris,16e Arrondissement,48.8534,2.2685
+2026-12-26T23:39:21+00:00,2026-12-26T23:36:25+00:00,FR*V75*EPX13*10*1,Disponible,available,21 Rue Fernand Braudel 75013 Paris,13e Arrondissement,48.83623,2.3724644
+2026-12-26T23:39:21+00:00,2026-12-26T23:37:11+00:00,FR*V75*EPX20*03*1,Disponible,available,14 Rue Sorbier 75020 Paris,20e Arrondissement,48.86732,2.3906963
+2026-12-26T23:39:21+00:00,2026-12-26T23:37:19+00:00,FR*V75*EPX12*04*4,Occupé (en charge),occupied,251 Rue de Charenton 75012 Paris,12e Arrondissement,48.83641,2.3922555
+2026-12-26T23:39:21+00:00,2026-12-26T23:38:12+00:00,FR*V75*EPX12*58*2*1,Disponible,available,80 rue de Reuilly 75012 Paris,12e Arrondissement,48.843143,2.3912842
+2026-12-26T23:39:21+00:00,2026-12-26T23:37:26+00:00,FR*V75*EPX10*03*4,Occupé (en charge),occupied,11 Avenue Richerand 75010 Paris,10e Arrondissement,48.87237,2.366288
+2026-12-26T23:39:21+00:00,2026-12-26T23:38:51+00:00,FR*V75*EPX16*28*1,Occupé (en charge),occupied,23 Boulevard Delessert 75016 Paris,16e Arrondissement,48.85857,2.2851212
