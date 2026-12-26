@@ -172,3 +172,11 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-26T02:18:13+00:00,2026-12-26T02:16:29+00:00,FR*V75*EPX17*12*2,Occupé (en charge),occupied,40 Avenue de la Grande Armée 75017 Paris,17e Arrondissement,48.876,2.2884
 2026-12-26T02:18:13+00:00,2026-12-26T02:13:02+00:00,FR*V75*EPX04*06*2,Occupé (en charge),occupied,8 Quai du Marché Neuf 75004 Paris,Paris centre,48.8542,2.345341
 2026-12-26T02:18:13+00:00,2026-12-26T02:17:01+00:00,FR*V75*EPX14*04*5,En maintenance,out_of_service,10 Rue Castagnou 75014 Paris,14e Arrondissement,48.83273,2.32608
+2026-12-26T02:23:05+00:00,2026-12-26T02:21:10+00:00,FR*V75*EPX04*03*2,Disponible,available,13 Rue Malher 75004 Paris,Paris centre,48.85648,2.361378
+2026-12-26T02:23:05+00:00,2026-12-26T02:20:54+00:00,FR*V75*EPX11*55*3*1,Disponible,available,8 boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.85447,2.37017
+2026-12-26T02:23:05+00:00,2026-12-26T02:21:31+00:00,FR*V75*EPX07*08*4,Occupé (en charge),occupied,45 Avenue de la Bourdonnais 75007 Paris,07e Arrondissement,48.85807,2.299582
+2026-12-26T02:23:05+00:00,2026-12-26T02:17:47+00:00,FR*V75*EPX02*02*3,Occupé (en charge),occupied,7 Rue d'Alexandrie 75002 Paris,Paris centre,48.868008,2.3508835
+2026-12-26T02:23:05+00:00,2026-12-26T02:19:09+00:00,FR*V75*EPX13*01*3,Occupé (en charge),occupied,77 Rue Nationale 75013 Paris,13e Arrondissement,48.826855,2.3665764
+2026-12-26T02:23:05+00:00,2026-12-26T02:19:51+00:00,FR*V75*EPX15*23*2,Occupé (en charge),occupied,16 Rue de l'Arrivée 75015 Paris,15e Arrondissement,48.8432,2.3217
+2026-12-26T02:23:05+00:00,2026-12-26T02:18:13+00:00,FR*V75*EPX14*04*5,Occupé (en charge),occupied,10 Rue Castagnou 75014 Paris,14e Arrondissement,48.83273,2.32608
+2026-12-26T02:23:05+00:00,2026-12-26T02:21:12+00:00,FR*V75*EPX12*06*4,Disponible,available,94 Avenue de Saint-Mandé 75012 Paris,12e Arrondissement,48.8444,2.407044
