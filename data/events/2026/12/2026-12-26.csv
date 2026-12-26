@@ -70,3 +70,10 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-26T00:40:13+00:00,2026-12-26T00:36:21+00:00,FR*V75*EPX13*20*4,Occupé (en charge),occupied,10 Rue du Docteur Leray 75013 Paris,13e Arrondissement,48.82325,2.354296
 2026-12-26T00:40:13+00:00,2026-12-26T00:39:00+00:00,FR*V75*EPX04*02*5,En maintenance,out_of_service,80 Rue François Miron 75004 Paris,Paris centre,48.855366,2.3591938
 2026-12-26T00:40:13+00:00,2026-12-26T00:38:56+00:00,FR*V75*EPX11*07*2,Disponible,available,2 Rue du Commandant Lamy 75011 Paris,11e Arrondissement,48.85579,2.374203
+2026-12-26T00:45:05+00:00,2026-12-26T00:43:39+00:00,FR*V75*EPX14*03*1,Occupé (en charge),occupied,56 Rue des Plantes 75014 Paris,14e Arrondissement,48.82837,2.3216963
+2026-12-26T00:45:05+00:00,2026-12-26T00:40:22+00:00,FR*V75*EPX04*02*1,Disponible,available,80 Rue François Miron 75004 Paris,Paris centre,48.855366,2.3591938
+2026-12-26T00:45:05+00:00,2026-12-26T00:43:06+00:00,FR*V75*EPX18*17*3,Occupé (en charge),occupied,15 Rue Pierre Mauroy 75018 Paris,18e Arrondissement,48.89594,2.3579938
+2026-12-26T00:45:05+00:00,2026-12-26T00:40:23+00:00,FR*V75*EPX04*02*2,Disponible,available,80 Rue François Miron 75004 Paris,Paris centre,48.855366,2.3591938
+2026-12-26T00:45:05+00:00,2026-12-26T00:41:07+00:00,FR*V75*EPX16*29*2,Disponible,available,8 Rue Rémusat 75016 Paris,16e Arrondissement,48.847847,2.272306
+2026-12-26T00:45:05+00:00,2026-12-26T00:40:20+00:00,FR*V75*EPX04*02*4,Disponible,available,80 Rue François Miron 75004 Paris,Paris centre,48.855366,2.3591938
+2026-12-26T00:45:05+00:00,2026-12-26T00:40:23+00:00,FR*V75*EPX04*02*5,Disponible,available,80 Rue François Miron 75004 Paris,Paris centre,48.855366,2.3591938
