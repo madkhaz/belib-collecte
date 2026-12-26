@@ -5404,3 +5404,37 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-26T17:11:10+00:00,2026-12-26T17:09:04+00:00,FR*V75*EPX16*42*2*1,Occupé (en charge),occupied,5-7 Boulevard Murat 75016 Paris,16e Arrondissement,48.847607,2.2590032
 2026-12-26T17:11:10+00:00,2026-12-26T17:10:07+00:00,FR*V75*E9005*01*2,Occupé (en charge),occupied,17 Place du Panthéon 75005 Paris,05e Arrondissement,48.845715,2.345032
 2026-12-26T17:11:10+00:00,2026-12-26T17:10:53+00:00,FR*V75*EPX07*11*3,Occupé (en charge),occupied,13 Rue Ernest Psichari 75007 Paris,07e Arrondissement,48.85617,2.308076
+2026-12-26T17:16:02+00:00,2026-12-26T17:11:17+00:00,FR*V75*EPX16*25*4,Disponible,available,2 Rue Pétrarque 75016 Paris,16e Arrondissement,48.861294,2.28423
+2026-12-26T17:16:02+00:00,2026-12-26T17:11:50+00:00,FR*V75*EPX01*02*1,Disponible,available,62 Jean-Jacques Rousseau 75001 Paris,Paris centre,48.86409,2.3437343
+2026-12-26T17:16:02+00:00,2026-12-26T17:12:06+00:00,FR*V75*EPX16*04*3,Disponible,available,42 Rue Jean de la Fontaine 75016 Paris,16e Arrondissement,48.850998,2.2719011
+2026-12-26T17:16:02+00:00,2026-12-26T17:14:06+00:00,FR*V75*EPX18*65*3*1,Disponible,available,162 rue Championnet 75018 Paris,18e Arrondissement,48.894886,2.335522
+2026-12-26T17:16:02+00:00,2026-12-26T17:11:03+00:00,FR*V75*EPX16*23*4,Disponible,available,18 Avenue Victor Hugo 75016 Paris,16e Arrondissement,48.87244,2.2915578
+2026-12-26T17:16:02+00:00,2026-12-26T17:14:16+00:00,FR*V75*EPX16*33*4,Disponible,available,55 Rue Cortambert 75016 Paris,16e Arrondissement,48.860096,2.2781284
+2026-12-26T17:16:02+00:00,2026-12-26T17:11:07+00:00,FR*V75*EPX17*20*5,Disponible,available,28 Avenue Carnot 75017 Paris,17e Arrondissement,48.87683,2.2928
+2026-12-26T17:16:02+00:00,2026-12-26T17:11:11+00:00,FR*V75*EPX06*03*3,Disponible,available,2 Rue Mayet 75006 Paris,06e Arrondissement,48.84737,2.3182092
+2026-12-26T17:16:02+00:00,2026-12-26T17:11:28+00:00,FR*V75*EPX08*08*2,Occupé (en charge),occupied,9 Boulevard des Batignolles 75008 Paris,08e Arrondissement,48.883015,2.325922
+2026-12-26T17:16:02+00:00,2026-12-26T17:11:52+00:00,FR*V75*EPX16*39*2*1,Disponible,available,89 Av.Kléber 75016 Paris,16e Arrondissement,48.86408,2.2883
+2026-12-26T17:16:02+00:00,2026-12-26T17:13:54+00:00,FR*V75*EPX18*14*1,Disponible,available,1 Avenue Rachel 75018 Paris,18e Arrondissement,48.884415,2.3305461
+2026-12-26T17:16:02+00:00,2026-12-26T17:11:38+00:00,FR*V75*EPX11*11*5,Occupé (en charge),occupied,27 Rue Faidherbe 75011 Paris,11e Arrondissement,48.852573,2.3830369
+2026-12-26T17:16:02+00:00,2026-12-26T17:13:55+00:00,FR*V75*EPX04*02*2,Disponible,available,80 Rue François Miron 75004 Paris,Paris centre,48.855366,2.3591938
+2026-12-26T17:16:02+00:00,2026-12-26T17:12:19+00:00,FR*V75*EPX19*05*5,Disponible,available,126 Rue d'Aubervilliers 75019 Paris,19e Arrondissement,48.8917,2.3691
+2026-12-26T17:16:02+00:00,2026-12-26T17:14:19+00:00,FR*V75*EPX13*20*2,Occupé (en charge),occupied,10 Rue du Docteur Leray 75013 Paris,13e Arrondissement,48.82325,2.354296
+2026-12-26T17:16:02+00:00,2026-12-26T17:11:25+00:00,FR*V75*EPX08*49*4*1,Occupé (en charge),occupied,11 rue d'Artois 75008 Paris,08e Arrondissement,48.87301,2.3077497
+2026-12-26T17:16:02+00:00,2026-12-26T17:11:46+00:00,FR*V75*EPX01*03*6,Occupé (en charge),occupied,14 Rue Bertin Poirée 75001 Paris,Paris centre,48.85881,2.3449502
+2026-12-26T17:16:02+00:00,2026-12-26T17:14:48+00:00,FR*V75*E9007*01*3,Occupé (en charge),occupied,47 Avenue Bosquet 75007 Paris,07e Arrondissement,48.85755,2.30437
+2026-12-26T17:16:02+00:00,2026-12-26T17:14:55+00:00,FR*V75*EPX08*13*2,Occupé (en charge),occupied,38 Rue François 1er 75008 Paris,08e Arrondissement,48.86821,2.3046348
+2026-12-26T17:16:02+00:00,2026-12-26T17:13:49+00:00,FR*V75*EPX13*07*1,Disponible,available,16 Rue Bobillot 75013 Paris,13e Arrondissement,48.82958,2.3537664
+2026-12-26T17:16:02+00:00,2026-12-26T17:11:53+00:00,FR*V75*EPX11*11*1,Disponible,available,27 Rue Faidherbe 75011 Paris,11e Arrondissement,48.852573,2.3830369
+2026-12-26T17:16:02+00:00,2026-12-26T17:14:55+00:00,FR*V75*EHBSAG*LOB*05*2,Occupé (en charge),occupied,4 Rue de Lobau 75004 Paris,Paris centre,48.856796,2.3538697
+2026-12-26T17:16:02+00:00,2026-12-26T17:12:45+00:00,FR*V75*EPX16*27*2,Occupé (en charge),occupied,180 Avenue Victor Hugo 75016 Paris,16e Arrondissement,48.865818,2.2762194
+2026-12-26T17:16:02+00:00,2026-12-26T17:13:23+00:00,FR*V75*EPX12*11*3,Disponible,available,3 Rue Henard 75012 Paris,12e Arrondissement,48.84154,2.389211
+2026-12-26T17:16:02+00:00,2026-12-26T17:13:59+00:00,FR*V75*EPX14*04*5,Occupé (en charge),occupied,10 Rue Castagnou 75014 Paris,14e Arrondissement,48.83273,2.32608
+2026-12-26T17:16:02+00:00,2026-12-26T17:14:47+00:00,FR*V75*E9007*06*3,Occupé (en charge),occupied,2 Rue Pérignon 75007 Paris,07e Arrondissement,48.84793,2.309952
+2026-12-26T17:16:02+00:00,2026-12-26T17:12:51+00:00,FR*V75*EPX16*01*4,Disponible,available,16 Rue Molitor 75016 Paris,16e Arrondissement,48.845284,2.2640333
+2026-12-26T17:16:02+00:00,2026-12-26T17:13:40+00:00,FR*V75*EPX13*14*4,Occupé (en charge),occupied,2 Rue Marie-Andrée Lagroua Weil-Halle 75013 Paris,13e Arrondissement,48.82764,2.3810866
+2026-12-26T17:16:02+00:00,2026-12-26T17:11:31+00:00,FR*V75*E9016*02*3,Occupé (en charge),occupied,37 Avenue d'Iéna 75016 Paris,16e Arrondissement,48.86851,2.295469
+2026-12-26T17:16:02+00:00,2026-12-26T17:15:14+00:00,FR*V75*EPX16*28*1,Disponible,available,23 Boulevard Delessert 75016 Paris,16e Arrondissement,48.85857,2.2851212
+2026-12-26T17:16:02+00:00,2026-12-26T17:13:17+00:00,FR*V75*EPX15*30*1,Disponible,available,3 Rue Olivier de Serres 75015 Paris,15e Arrondissement,48.837017,2.2986736
+2026-12-26T17:16:02+00:00,2026-12-26T17:12:36+00:00,FR*V75*EPX08*09*5,Disponible,available,7 Rue Francois 1er 75008 Paris,08e Arrondissement,48.865772,2.308419
+2026-12-26T17:16:02+00:00,2026-12-26T17:14:05+00:00,FR*V75*EPX17*18*4,Occupé (en charge),occupied,77 Avenue de Wagram 75017 Paris,17e Arrondissement,48.88003,2.2995074
+2026-12-26T17:16:02+00:00,2026-12-26T17:14:53+00:00,FR*V75*EPX16*13*6,Occupé (en charge),occupied,115 Avenue de Malakoff 75016 Paris,16e Arrondissement,48.8735,2.2843
