@@ -5964,3 +5964,13 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-26T18:09:54+00:00,2026-12-26T18:07:37+00:00,FR*V75*EPX16*24*6,Occupé (en charge),occupied,51 Avenue Raymond Poincaré 75016 Paris,16e Arrondissement,48.86697,2.2858796
 2026-12-26T18:09:54+00:00,2026-12-26T18:07:43+00:00,FR*V75*EPX17*22*2,Occupé (en charge),occupied,28 Avenue de Niel 75017 Paris,17e Arrondissement,48.88103,2.2956283
 2026-12-26T18:09:54+00:00,2026-12-26T18:07:43+00:00,FR*V75*EPX19*11*3,En maintenance,out_of_service,82 Rue de Crimée 75019 Paris,19e Arrondissement,48.8824,2.3866
+2026-12-26T18:10:10+00:00,2026-12-26T18:08:39+00:00,FR*V75*EPX15*20*6,Occupé (en charge),occupied,43 Rue du Docteur Finlay 75015 Paris,15e Arrondissement,48.8512,2.2913
+2026-12-26T18:10:10+00:00,2026-12-26T18:09:12+00:00,FR*V75*EPX14*05*5,Occupé (en charge),occupied,1 Rue Boulard 75014 Paris,14e Arrondissement,48.834854,2.3297832
+2026-12-26T18:10:10+00:00,2026-12-26T18:09:27+00:00,FR*V75*EPX15*28*4,Occupé (en charge),occupied,108 Rue Balard 75015 Paris,15e Arrondissement,48.8373,2.2787
+2026-12-26T18:10:10+00:00,2026-12-26T18:09:27+00:00,FR*V75*EPX13*21*5,Disponible,available,58 Avenue D'Ivry 75013 Paris,13e Arrondissement,48.824066,2.364308
+2026-12-26T18:10:10+00:00,2026-12-26T18:09:26+00:00,FR*V75*EPX17*05*2,En maintenance,out_of_service,66 Rue de la Jonquière 75017 Paris,17e Arrondissement,48.894165,2.3211582
+2026-12-26T18:10:10+00:00,2026-12-26T18:09:34+00:00,FR*V75*EPX15*22*1,Disponible,available,2 Rue Houdart de Lamotte 75015 Paris,15e Arrondissement,48.8407,2.2876
+2026-12-26T18:10:10+00:00,2026-12-26T18:09:19+00:00,FR*V75*EPX20*15*6,Occupé (en charge),occupied,356 Rue des Pyrénées 75020 Paris,20e Arrondissement,48.87387,2.3864658
+2026-12-26T18:10:10+00:00,2026-12-26T18:09:49+00:00,FR*V75*EPX08*10*6,Disponible,available,69 Rue de Courcelles 75008 Paris,08e Arrondissement,48.87835,2.3044934
+2026-12-26T18:10:10+00:00,2026-12-26T18:09:26+00:00,FR*V75*EPX05*13*2,Occupé (en charge),occupied,25 Rue Henri Barbusse 75005 Paris,05e Arrondissement,48.8415,2.338973
+2026-12-26T18:10:10+00:00,2026-12-26T18:08:38+00:00,FR*V75*EPX17*02*3,Occupé (en charge),occupied,12 Place du Général Koënig 75017 Paris,17e Arrondissement,48.88112,2.284095
