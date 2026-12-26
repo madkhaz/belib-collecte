@@ -417,3 +417,11 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-26T05:45:09+00:00,2026-12-26T05:42:11+00:00,FR*V75*EPX20*10*1,En maintenance,out_of_service,2 Rue des Couronnes 75020 Paris,20e Arrondissement,48.8692,2.3809
 2026-12-26T05:45:09+00:00,2026-12-26T05:40:47+00:00,FR*V75*EPX09*06*1,En maintenance,out_of_service,13 Rue du conservatoire 75009 Paris,09e Arrondissement,48.87359,2.3466527
 2026-12-26T05:45:09+00:00,2026-12-26T05:42:07+00:00,FR*V75*EPX14*11*5,Disponible,available,34 Avenue Jean Moulin 75014 Paris,14e Arrondissement,48.82668,2.3237355
+2026-12-26T05:50:02+00:00,2026-12-26T05:43:20+00:00,FR*V75*EPX04*09*5,Occupé (en charge),occupied,2 Rue Neuve Saint-Pierre 75004 Paris,Paris centre,48.853573,2.363958
+2026-12-26T05:50:02+00:00,2026-12-26T05:47:35+00:00,FR*V75*EPX17*22*1,Disponible,available,28 Avenue de Niel 75017 Paris,17e Arrondissement,48.88103,2.2956283
+2026-12-26T05:50:02+00:00,2026-12-26T05:48:45+00:00,FR*V75*EPX16*42*3*1,Occupé (en charge),occupied,5-7 Boulevard Murat 75016 Paris,16e Arrondissement,48.847607,2.2590032
+2026-12-26T05:50:02+00:00,2026-12-26T05:43:39+00:00,FR*V75*EPX17*19*6,Occupé (en charge),occupied,19 Rue Brémontier 75017 Paris,17e Arrondissement,48.884953,2.3035011
+2026-12-26T05:50:02+00:00,2026-12-26T05:43:05+00:00,FR*V75*EPX09*03*3,En maintenance,out_of_service,28 Rue d'Aumale 75009 Paris,09e Arrondissement,48.878643,2.3347774
+2026-12-26T05:50:02+00:00,2026-12-26T05:47:30+00:00,FR*V75*EPX16*40*1*1,Occupé (en charge),occupied,93 Avenue Victor Hugo 75016 Paris,16e Arrondissement,48.86919,2.284743
+2026-12-26T05:50:02+00:00,2026-12-26T05:46:46+00:00,FR*V75*EPX09*06*1,Disponible,available,13 Rue du conservatoire 75009 Paris,09e Arrondissement,48.87359,2.3466527
+2026-12-26T05:50:02+00:00,2026-12-26T05:47:46+00:00,FR*V75*EPX16*13*6,Disponible,available,115 Avenue de Malakoff 75016 Paris,16e Arrondissement,48.8735,2.2843
