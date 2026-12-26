@@ -7780,3 +7780,27 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-26T21:51:07+00:00,2026-12-26T21:48:49+00:00,FR*V75*EPX15*27*1,Disponible,available,4 Rue Beaugrenelle 75015 Paris,15e Arrondissement,48.8479,2.2847
 2026-12-26T21:51:07+00:00,2026-12-26T21:48:46+00:00,FR*V75*EPX08*09*4,Occupé (en charge),occupied,7 Rue Francois 1er 75008 Paris,08e Arrondissement,48.865772,2.308419
 2026-12-26T21:51:07+00:00,2026-12-26T21:50:03+00:00,FR*V75*EPX14*12*5,Occupé (en charge),occupied,145 Rue Raymond Losserand 75014 Paris,14e Arrondissement,48.83126,2.313088
+2026-12-26T21:56:00+00:00,2026-12-26T21:51:22+00:00,FR*V75*EPX06*08*5,Disponible,available,2 Rue Péguy 75006 Paris,06e Arrondissement,48.843006,2.3280363
+2026-12-26T21:56:00+00:00,2026-12-26T21:51:57+00:00,FR*V75*EPX02*07*4,Disponible,available,1 Rue d'Uzès 75002 Paris,Paris centre,48.870422,2.3454537
+2026-12-26T21:56:00+00:00,2026-12-26T21:53:44+00:00,FR*V75*EPX20*02*2,Disponible,available,265 Rue de Belleville 75020 Paris,20e Arrondissement,48.87559,2.399738
+2026-12-26T21:56:00+00:00,2026-12-26T21:55:02+00:00,FR*V75*EPX04*02*1,Disponible,available,80 Rue François Miron 75004 Paris,Paris centre,48.855366,2.3591938
+2026-12-26T21:56:00+00:00,2026-12-26T21:52:02+00:00,FR*V75*EPX16*11*1,Occupé (en charge),occupied,16 Place des États-Unis 75016 Paris,16e Arrondissement,48.8685,2.2927
+2026-12-26T21:56:00+00:00,2026-12-26T21:54:15+00:00,FR*V75*EPX13*04*3,Disponible,available,52 Boulevard Arago 75013 Paris,13e Arrondissement,48.835163,2.3446052
+2026-12-26T21:56:00+00:00,2026-12-26T21:51:55+00:00,FR*V75*EPX16*34*2,Occupé (en charge),occupied,39 Avenue Paul Doumer 75016 Paris,16e Arrondissement,48.860744,2.2825365
+2026-12-26T21:56:00+00:00,2026-12-26T21:55:12+00:00,FR*V75*EPX06*02*6,En maintenance,out_of_service,8 Rue Danton 75006 Paris,06e Arrondissement,48.85262,2.342107
+2026-12-26T21:56:00+00:00,2026-12-26T21:54:50+00:00,FR*V75*E9006*02*1,Disponible,available,11 Rue de Medicis 75006 Paris,06e Arrondissement,48.84824,2.339865
+2026-12-26T21:56:00+00:00,2026-12-26T21:55:27+00:00,FR*V75*EHBSAG*LOB*05*1,Disponible,available,4 Rue de Lobau 75004 Paris,Paris centre,48.856796,2.3538697
+2026-12-26T21:56:00+00:00,2026-12-26T21:53:39+00:00,FR*V75*EPX07*09*5,Occupé (en charge),occupied,142 Rue du Bac 75007 Paris,07e Arrondissement,48.85082,2.3237967
+2026-12-26T21:56:00+00:00,2026-12-26T21:55:25+00:00,FR*V75*EPX13*21*1,Occupé (en charge),occupied,58 Avenue D'Ivry 75013 Paris,13e Arrondissement,48.824066,2.364308
+2026-12-26T21:56:00+00:00,2026-12-26T21:55:38+00:00,FR*V75*EPX01*04*3,Occupé (en charge),occupied,12 Rue des Pyramides 75001 Paris,Paris centre,48.86486,2.3329713
+2026-12-26T21:56:00+00:00,2026-12-26T21:54:54+00:00,FR*V75*EPX11*01*7,Occupé (en charge),occupied,155 Avenue Ledru Rollin 75011 Paris,11e Arrondissement,48.855328,2.378338
+2026-12-26T21:56:00+00:00,2026-12-26T21:54:54+00:00,FR*V75*EPX14*08*2,Disponible,available,2 Boulevard Edgar Quinet 75014 Paris,14e Arrondissement,48.83951,2.3301675
+2026-12-26T21:56:00+00:00,2026-12-26T21:55:19+00:00,FR*V75*EPX02*06*2,Disponible,available,24 Rue de la Paix 75002 Paris,Paris centre,48.869926,2.3320835
+2026-12-26T21:56:00+00:00,2026-12-26T21:51:13+00:00,FR*V75*EPX17*10*1,Occupé (en charge),occupied,67 Rue Dulong 75017 Paris,17e Arrondissement,48.8863,2.3151
+2026-12-26T21:56:00+00:00,2026-12-26T21:53:04+00:00,FR*V75*EPX08*09*3,Disponible,available,7 Rue Francois 1er 75008 Paris,08e Arrondissement,48.865772,2.308419
+2026-12-26T21:56:00+00:00,2026-12-26T21:53:59+00:00,FR*V75*EPX15*04*4,En maintenance,out_of_service,19 Rue Leblanc 75015 Paris,15e Arrondissement,48.83984,2.273328
+2026-12-26T21:56:00+00:00,2026-12-26T21:53:09+00:00,FR*V75*EPX13*22*3,Disponible,available,67 Avenue Edisson 75013 PARIS,13e Arrondissement,48.829895,2.3587494
+2026-12-26T21:56:00+00:00,2026-12-26T21:53:03+00:00,FR*V75*EPX18*12*2,Occupé (en charge),occupied,120 Rue Ordener 75018 Paris,18e Arrondissement,48.893276,2.3395
+2026-12-26T21:56:00+00:00,2026-12-26T21:52:05+00:00,FR*V75*EPX14*06*5,Disponible,available,23 Rue du Départ 75014 Paris,14e Arrondissement,48.842175,2.323305
+2026-12-26T21:56:00+00:00,2026-12-26T21:54:17+00:00,FR*V75*EPX14*12*5,Disponible,available,145 Rue Raymond Losserand 75014 Paris,14e Arrondissement,48.83126,2.313088
+2026-12-26T21:56:00+00:00,2026-12-26T21:55:11+00:00,FR*V75*EPX13*11*3,Disponible,available,24 Rue des Frigos 75013 Paris,13e Arrondissement,48.83171,2.379246
