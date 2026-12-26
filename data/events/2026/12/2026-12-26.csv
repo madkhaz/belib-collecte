@@ -8320,3 +8320,25 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-26T23:29:37+00:00,2026-12-26T23:26:06+00:00,FR*V75*EPX16*19*1,Disponible,available,1 Avenue Marceau 75016 Paris,16e Arrondissement,48.8655,2.2996
 2026-12-26T23:29:37+00:00,2026-12-26T23:26:40+00:00,FR*V75*EPX12*19*1,Disponible,available,7 rue Abel 75012 PARIS,12e Arrondissement,48.846645,2.3747718
 2026-12-26T23:29:37+00:00,2026-12-26T23:26:35+00:00,FR*V75*EPX16*30*7,Disponible,available,137 Rue de la Pompe 75016 Paris,16e Arrondissement,48.867313,2.280347
+2026-12-26T23:34:29+00:00,2026-12-26T23:32:21+00:00,FR*V75*EPX17*17*1,Occupé (en charge),occupied,50 Boulevard Pereire 75017 Paris,17e Arrondissement,48.887695,2.3050365
+2026-12-26T23:34:29+00:00,2026-12-26T23:33:21+00:00,FR*V75*EPX07*07*6,Disponible,available,76 Boulevard de la Tour-Maubourg 75007 Paris,07e Arrondissement,48.856014,2.3097644
+2026-12-26T23:34:29+00:00,2026-12-26T23:31:32+00:00,FR*V75*E9004*02*3,Occupé (en charge),occupied,44 Quai Henri IV 75004 Paris,Paris centre,48.85023,2.3615763
+2026-12-26T23:34:29+00:00,2026-12-26T23:32:40+00:00,FR*V75*EPX19*01*4,Disponible,available,76 Rue Botzaris 75019 Paris,19e Arrondissement,48.879482,2.388647
+2026-12-26T23:34:29+00:00,2026-12-26T23:28:45+00:00,FR*V75*EPX11*08*4,Disponible,available,36 Boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.857258,2.37139
+2026-12-26T23:34:29+00:00,2026-12-26T23:30:56+00:00,FR*V75*EPX07*05*5,Occupé (en charge),occupied,2 Rue Duroc 75007 Paris,07e Arrondissement,48.84828,2.315725
+2026-12-26T23:34:29+00:00,2026-12-26T23:27:01+00:00,FR*V75*EPX20*14*3,Disponible,available,15 Boulevard Mortier 75020 Paris,20e Arrondissement,48.8657,2.4087
+2026-12-26T23:34:29+00:00,2026-12-26T23:29:03+00:00,FR*V75*EPX06*02*6,En maintenance,out_of_service,8 Rue Danton 75006 Paris,06e Arrondissement,48.85262,2.342107
+2026-12-26T23:34:29+00:00,2026-12-26T23:33:32+00:00,FR*V75*E9017*05*1,Disponible,available,83 Rue de Courcelles 75017 Paris,17e Arrondissement,48.879654,2.302442
+2026-12-26T23:34:29+00:00,2026-12-26T23:31:56+00:00,FR*V75*EPX06*10*1,Occupé (en charge),occupied,15 Rue Joseph Bara 75006 Paris,06e Arrondissement,48.84189,2.333149
+2026-12-26T23:34:29+00:00,2026-12-26T23:28:27+00:00,FR*V75*EPX02*02*4,Occupé (en charge),occupied,7 Rue d'Alexandrie 75002 Paris,Paris centre,48.868008,2.3508835
+2026-12-26T23:34:29+00:00,2026-12-26T23:28:55+00:00,FR*V75*EPX02*08*2,Disponible,available,19 Rue Dalayrac 75002 Paris,Paris centre,48.86818,2.335097
+2026-12-26T23:34:29+00:00,2026-12-26T23:29:39+00:00,FR*V75*EPX12*12*3,Occupé (en charge),occupied,44 Rue des Pirogues de Bercy 75012 Paris,12e Arrondissement,48.833412,2.388111
+2026-12-26T23:34:29+00:00,2026-12-26T23:31:06+00:00,FR*V75*EPX04*05*3,Disponible,available,36 Quai de Béthune 75004 Paris,Paris centre,48.851254,2.3564553
+2026-12-26T23:34:29+00:00,2026-12-26T23:31:59+00:00,FR*V75*EPX12*04*4,En maintenance,out_of_service,251 Rue de Charenton 75012 Paris,12e Arrondissement,48.83641,2.3922555
+2026-12-26T23:34:29+00:00,2026-12-26T23:29:14+00:00,FR*V75*EPX08*17*1,Disponible,available,2 Avenue Matignon 75008 Paris,08e Arrondissement,48.87006,2.312597
+2026-12-26T23:34:29+00:00,2026-12-26T23:31:40+00:00,FR*V75*EPX01*02*3,Disponible,available,62 Jean-Jacques Rousseau 75001 Paris,Paris centre,48.86409,2.3437343
+2026-12-26T23:34:29+00:00,2026-12-26T23:29:16+00:00,FR*V75*EPX12*06*5,Occupé (en charge),occupied,94 Avenue de Saint-Mandé 75012 Paris,12e Arrondissement,48.8444,2.407044
+2026-12-26T23:34:29+00:00,2026-12-26T23:33:00+00:00,FR*V75*EPX09*09*1,Disponible,available,56 Rue la Fayette 75009 Paris,09e Arrondissement,48.875465,2.342083
+2026-12-26T23:34:29+00:00,2026-12-26T23:27:37+00:00,FR*V75*EPX15*04*4,En maintenance,out_of_service,19 Rue Leblanc 75015 Paris,15e Arrondissement,48.83984,2.273328
+2026-12-26T23:34:29+00:00,2026-12-26T23:29:05+00:00,FR*V75*EPX16*30*7,Occupé (en charge),occupied,137 Rue de la Pompe 75016 Paris,16e Arrondissement,48.867313,2.280347
+2026-12-26T23:34:29+00:00,2026-12-26T23:33:07+00:00,FR*V75*E9015*07*1,Occupé (en charge),occupied,21 Rue Theophraste Renaudot 75015 Paris,15e Arrondissement,48.841286,2.296744
