@@ -427,3 +427,12 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-26T05:50:02+00:00,2026-12-26T05:47:46+00:00,FR*V75*EPX16*13*6,Disponible,available,115 Avenue de Malakoff 75016 Paris,16e Arrondissement,48.8735,2.2843
 2026-12-26T05:54:54+00:00,2026-12-26T05:52:47+00:00,FR*V75*EPX05*45*5*1,Occupé (en charge),occupied,14 rue Censier 75005 Paris,05e Arrondissement,48.84107,2.3543854
 2026-12-26T05:54:54+00:00,2026-12-26T05:51:42+00:00,FR*V75*EPX19*10*2,Disponible,available,8 Rue de Crimée 75019 Paris,19e Arrondissement,48.8777,2.3916
+2026-12-26T05:59:46+00:00,2026-12-26T05:55:35+00:00,FR*V75*EPX16*12*3,Disponible,available,68 Avenue Mozart 75016 Paris,16e Arrondissement,48.8534,2.2685
+2026-12-26T05:59:46+00:00,2026-12-26T05:53:51+00:00,FR*V75*EPX20*05*6,Disponible,available,158 Boulevard de Charonne 75020 Paris,20e Arrondissement,48.856915,2.3941433
+2026-12-26T05:59:46+00:00,2026-12-26T05:57:25+00:00,FR*V75*E9016*09*3,En maintenance,out_of_service,2 Rue Chardon Lagache 75016 Paris,16e Arrondissement,48.84676,2.268339
+2026-12-26T05:59:46+00:00,2026-12-26T05:57:30+00:00,FR*V75*EPX09*03*3,Disponible,available,28 Rue d'Aumale 75009 Paris,09e Arrondissement,48.878643,2.3347774
+2026-12-26T05:59:46+00:00,2026-12-26T05:56:04+00:00,FR*V75*EPX11*12*5,Disponible,available,125 Bis Avenue Parmentier 75011 Paris,11e Arrondissement,48.86908,2.371679
+2026-12-26T05:59:46+00:00,2026-12-26T05:58:41+00:00,FR*V75*EPX16*40*1*1,Disponible,available,93 Avenue Victor Hugo 75016 Paris,16e Arrondissement,48.86919,2.284743
+2026-12-26T05:59:46+00:00,2026-12-26T05:53:31+00:00,FR*V75*EPX13*27*5,Occupé (en charge),occupied,189 Rue Tolbiac 75013 Paris,13e Arrondissement,48.82583,2.35127
+2026-12-26T05:59:46+00:00,2026-12-26T05:53:19+00:00,FR*V75*EPX18*06*6,Disponible,available,150 Rue Marcadet 75018 Paris,18e Arrondissement,48.8913,2.3385
+2026-12-26T05:59:46+00:00,2026-12-26T05:54:12+00:00,FR*V75*EPX20*11*1,Disponible,available,117 Rue de Lagny 75020 Paris,20e Arrondissement,48.8492,2.4133
