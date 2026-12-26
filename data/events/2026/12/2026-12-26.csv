@@ -59,3 +59,6 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-26T00:30:27+00:00,2026-12-26T00:29:50+00:00,FR*V75*EPX01*04*5,Occupé (en charge),occupied,12 Rue des Pyramides 75001 Paris,Paris centre,48.86486,2.3329713
 2026-12-26T00:30:27+00:00,2026-12-26T00:29:25+00:00,FR*V75*EPX16*02*4,Disponible,available,20 Avenue Raphaël 75016 Paris,16e Arrondissement,48.85926,2.267881
 2026-12-26T00:30:27+00:00,2026-12-26T00:26:50+00:00,FR*V75*EPX08*10*4,Disponible,available,69 Rue de Courcelles 75008 Paris,08e Arrondissement,48.87835,2.3044934
+2026-12-26T00:35:20+00:00,2026-12-26T00:34:33+00:00,FR*V75*EPX02*05*1,Occupé (en charge),occupied,36 Rue Etienne Marcel 75002 Paris,Paris centre,48.86502,2.344388
+2026-12-26T00:35:20+00:00,2026-12-26T00:31:52+00:00,FR*V75*E9013*07*1,Disponible,available,118 Rue Regnault 75013 Paris,13e Arrondissement,48.82312,2.367798
+2026-12-26T00:35:20+00:00,2026-12-26T00:30:54+00:00,FR*V75*EPX14*01*2,Disponible,available,32 Rue Broussais 75014 Paris,14e Arrondissement,48.82844,2.336613
