@@ -350,3 +350,8 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-26T04:54:04+00:00,2026-12-26T04:51:32+00:00,FR*V75*EPX15*16*4,En maintenance,out_of_service,171 Rue de la Convention 75015 Paris,15e Arrondissement,48.838314,2.2943442
 2026-12-26T04:54:04+00:00,2026-12-26T04:49:54+00:00,FR*V75*EPX09*02*3,Occupé (en charge),occupied,21 Rue de Chateaudun 75009 Paris,09e Arrondissement,48.87592,2.3382897
 2026-12-26T04:54:04+00:00,2026-12-26T04:52:13+00:00,FR*V75*EPX16*40*6*1,Occupé (en charge),occupied,93 Avenue Victor Hugo 75016 Paris,16e Arrondissement,48.86919,2.284743
+2026-12-26T05:00:34+00:00,2026-12-26T04:59:45+00:00,FR*V75*EPX09*04*1,Disponible,available,35 Rue Victor Massé 75009 Paris,09e Arrondissement,48.88109,2.336666
+2026-12-26T05:00:34+00:00,2026-12-26T04:57:09+00:00,FR*V75*EPX16*34*2,Disponible,available,39 Avenue Paul Doumer 75016 Paris,16e Arrondissement,48.860744,2.2825365
+2026-12-26T05:00:34+00:00,2026-12-26T04:59:37+00:00,FR*V75*EPX20*10*1,En maintenance,out_of_service,2 Rue des Couronnes 75020 Paris,20e Arrondissement,48.8692,2.3809
+2026-12-26T05:00:34+00:00,2026-12-26T04:56:21+00:00,FR*V75*EPX11*12*5,En maintenance,out_of_service,125 Bis Avenue Parmentier 75011 Paris,11e Arrondissement,48.86908,2.371679
+2026-12-26T05:00:34+00:00,2026-12-26T04:57:19+00:00,FR*V75*EPX14*05*6,Disponible,available,1 Rue Boulard 75014 Paris,14e Arrondissement,48.834854,2.3297832
