@@ -774,3 +774,16 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-26T08:00:04+00:00,2026-12-26T07:56:29+00:00,FR*V75*EPX12*08*4,Disponible,available,2 Rue Fabre d'Églantine 75012 Paris,12e Arrondissement,48.845577,2.3953738
 2026-12-26T08:00:04+00:00,2026-12-26T07:54:14+00:00,FR*V75*EPX15*08*2,Occupé (en charge),occupied,109 Avenue Félix Faure 75015 Paris,15e Arrondissement,48.83892,2.282485
 2026-12-26T08:00:04+00:00,2026-12-26T07:57:29+00:00,FR*V75*EPX17*22*5,Disponible,available,28 Avenue de Niel 75017 Paris,17e Arrondissement,48.88103,2.2956283
+2026-12-26T08:04:57+00:00,2026-12-26T08:03:29+00:00,FR*V75*EPX08*19*1,Disponible,available,43 Rue de Monceau 75008 Paris,08e Arrondissement,48.877834,2.310832
+2026-12-26T08:04:57+00:00,2026-12-26T08:02:50+00:00,FR*V75*EPX17*22*1,En maintenance,out_of_service,28 Avenue de Niel 75017 Paris,17e Arrondissement,48.88103,2.2956283
+2026-12-26T08:04:57+00:00,2026-12-26T08:01:08+00:00,FR*V75*EPX16*22*5,Disponible,available,60 Avenue Victor Hugo 75016 Paris,16e Arrondissement,48.870342,2.286851
+2026-12-26T08:04:57+00:00,2026-12-26T08:01:34+00:00,FR*V75*EPX17*23*1,Disponible,available,28 Avenue de la Porte de Villiers 75017 Paris,17e Arrondissement,48.885426,2.2849722
+2026-12-26T08:04:57+00:00,2026-12-26T08:02:24+00:00,FR*V75*EPX10*09*4,Disponible,available,55 boulevard de la Villette 75010 Paris,10e Arrondissement,48.87565,2.372715
+2026-12-26T08:04:57+00:00,2026-12-26T08:03:21+00:00,FR*V75*EPX11*17*3,En maintenance,out_of_service,110 Boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.864063,2.3713984
+2026-12-26T08:04:57+00:00,2026-12-26T08:02:44+00:00,FR*V75*EPX16*12*2,Disponible,available,68 Avenue Mozart 75016 Paris,16e Arrondissement,48.8534,2.2685
+2026-12-26T08:04:57+00:00,2026-12-26T08:03:16+00:00,FR*V75*EPX09*08*4,Occupé (en charge),occupied,31 boulevard Rochechouart 75009 Paris,09e Arrondissement,48.882973,2.345487
+2026-12-26T08:04:57+00:00,2026-12-26T08:02:20+00:00,FR*V75*EPX11*16*4,Occupé (en charge),occupied,1 Rue Roubo 75011 Paris,11e Arrondissement,48.849968,2.387246
+2026-12-26T08:04:57+00:00,2026-12-26T08:00:28+00:00,FR*V75*EPX15*31*3,Occupé (en charge),occupied,44 Rue Sébastien Mercier 75015 Paris,15e Arrondissement,48.84391,2.279693
+2026-12-26T08:04:57+00:00,2026-12-26T08:00:42+00:00,FR*V75*EPX09*12*5,Disponible,available,2 Rue Paul Escudier 75009 Paris,09e Arrondissement,48.880642,2.3317475
+2026-12-26T08:04:57+00:00,2026-12-26T08:02:57+00:00,FR*V75*EPX15*29*4,Disponible,available,78 Avenue de Suffren 75015 Paris,15e Arrondissement,48.851833,2.2997985
+2026-12-26T08:04:57+00:00,2026-12-26T08:00:41+00:00,FR*V75*EPX14*04*6,Disponible,available,10 Rue Castagnou 75014 Paris,14e Arrondissement,48.83273,2.32608
