@@ -7026,3 +7026,4 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-26T20:07:39+00:00,2026-12-26T20:01:34+00:00,FR*V75*EPX01*02*4,Disponible,available,62 Jean-Jacques Rousseau 75001 Paris,Paris centre,48.86409,2.3437343
 2026-12-26T20:07:39+00:00,2026-12-26T20:03:18+00:00,FR*V75*EPX15*34*5,Disponible,available,67 Rue Mademoiselle 75015 Paris,15e Arrondissement,48.84348,2.2994812
 2026-12-26T20:07:39+00:00,2026-12-26T20:06:55+00:00,FR*V75*EPX17*21*1,Occupé (en charge),occupied,42 Rue Brunel 75017 Paris,17e Arrondissement,48.878845,2.2878556
+2026-12-26T20:07:59+00:00,2026-12-26T15:34:33+00:00,FR*V75*EPX07*10*5,Occupé (en charge),occupied,26 Avenue Duquesne 75007 Paris,07e Arrondissement,48.851128,2.3106372
