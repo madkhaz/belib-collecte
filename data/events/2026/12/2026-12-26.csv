@@ -8380,3 +8380,19 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-26T23:44:14+00:00,2026-12-26T23:39:17+00:00,FR*V75*EPX02*03*4,Disponible,available,43 Rue Vivienne 75002 Paris,Paris centre,48.870564,2.3408933
 2026-12-26T23:44:14+00:00,2026-12-26T23:41:57+00:00,FR*V75*EPX17*02*6,Occupé (en charge),occupied,12 Place du Général Koënig 75017 Paris,17e Arrondissement,48.88112,2.284095
 2026-12-26T23:44:14+00:00,2026-12-26T23:43:59+00:00,FR*V75*EPX17*18*4,Disponible,available,77 Avenue de Wagram 75017 Paris,17e Arrondissement,48.88003,2.2995074
+2026-12-26T23:49:06+00:00,2026-12-26T23:45:36+00:00,FR*V75*EPX16*23*4,Occupé (en charge),occupied,18 Avenue Victor Hugo 75016 Paris,16e Arrondissement,48.87244,2.2915578
+2026-12-26T23:49:06+00:00,2026-12-26T23:45:11+00:00,FR*V75*EPX13*07*5,Occupé (en charge),occupied,16 Rue Bobillot 75013 Paris,13e Arrondissement,48.82958,2.3537664
+2026-12-26T23:49:06+00:00,2026-12-26T23:45:53+00:00,FR*V75*EPX09*05*5,Disponible,available,5 Rue de la Chaussée d'Antin 75009 Paris,09e Arrondissement,48.871643,2.3338861
+2026-12-26T23:49:06+00:00,2026-12-26T23:47:07+00:00,FR*V75*EPX14*06*4,En maintenance,out_of_service,23 Rue du Départ 75014 Paris,14e Arrondissement,48.842175,2.323305
+2026-12-26T23:49:06+00:00,2026-12-26T23:45:52+00:00,FR*V75*EPX09*11*4,Occupé (en charge),occupied,12 Rue Milton 75009 Paris,09e Arrondissement,48.87772,2.3409176
+2026-12-26T23:49:06+00:00,2026-12-26T23:46:53+00:00,FR*V75*EPX13*06*3,En maintenance,out_of_service,12 Rue Darmesteter 75013 Paris,13e Arrondissement,48.82315,2.3753989
+2026-12-26T23:49:06+00:00,2026-12-26T23:46:10+00:00,FR*V75*EPX11*06*2,En maintenance,out_of_service,63 Boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.86023,2.3719914
+2026-12-26T23:49:06+00:00,2026-12-26T23:46:15+00:00,FR*V75*EPX07*13*6,Occupé (en charge),occupied,152 Rue de Grenelle 75007 Paris,07e Arrondissement,48.85806,2.310588
+2026-12-26T23:49:06+00:00,2026-12-26T23:46:31+00:00,FR*V75*EPX18*07*4,Disponible,available,1 Rue Jean-François Lépine 75018 Paris,18e Arrondissement,48.8861,2.3591
+2026-12-26T23:49:06+00:00,2026-12-26T23:46:01+00:00,FR*V75*EPX16*27*2,Occupé (en charge),occupied,180 Avenue Victor Hugo 75016 Paris,16e Arrondissement,48.865818,2.2762194
+2026-12-26T23:49:06+00:00,2026-12-26T23:46:39+00:00,FR*V75*EPX11*07*1,Occupé (en charge),occupied,2 Rue du Commandant Lamy 75011 Paris,11e Arrondissement,48.85579,2.374203
+2026-12-26T23:49:06+00:00,2026-12-26T23:45:37+00:00,FR*V75*EPX17*02*4,Disponible,available,12 Place du Général Koënig 75017 Paris,17e Arrondissement,48.88112,2.284095
+2026-12-26T23:49:06+00:00,2026-12-26T23:44:13+00:00,FR*V75*EPX19*15*6,Disponible,available,10 Avenue de la Porte d'Aubervilliers 75019 Paris,19e Arrondissement,48.899334,2.371162
+2026-12-26T23:49:06+00:00,2026-12-26T23:45:53+00:00,FR*V75*EPX08*16*5,Occupé (en charge),occupied,12 Avenue de Messine 75008 Paris,08e Arrondissement,48.87593,2.314194
+2026-12-26T23:49:06+00:00,2026-12-26T23:46:04+00:00,FR*V75*EPX12*20*2,Occupé (en charge),occupied,88 Rue de Bercy 75012 Paris,12e Arrondissement,48.838615,2.3818836
+2026-12-26T23:49:06+00:00,2026-12-26T23:45:28+00:00,FR*V75*EPX11*07*2,Occupé (en charge),occupied,2 Rue du Commandant Lamy 75011 Paris,11e Arrondissement,48.85579,2.374203
