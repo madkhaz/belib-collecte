@@ -90,3 +90,9 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-26T00:59:44+00:00,2026-12-26T00:54:43+00:00,FR*V75*E9007*04*1,En maintenance,out_of_service,35 Rue du Bac 75007 Paris,07e Arrondissement,48.857124,2.327753
 2026-12-26T00:59:44+00:00,2026-12-26T00:57:06+00:00,FR*V75*EPX13*16*6,Disponible,available,147 Rue de Tolbiac 75013 Paris,13e Arrondissement,48.826084,2.358049
 2026-12-26T00:59:44+00:00,2026-12-26T00:58:27+00:00,FR*V75*EPX17*17*4,Disponible,available,50 Boulevard Pereire 75017 Paris,17e Arrondissement,48.887695,2.3050365
+2026-12-26T01:03:23+00:00,2026-12-26T00:59:36+00:00,FR*V75*EPX13*18*3,Occupé (en charge),occupied,143 boulevard Vincent Auriol 75013 Paris,13e Arrondissement,48.832825,2.36241
+2026-12-26T01:03:23+00:00,2026-12-26T01:00:26+00:00,FR*V75*EPX13*12*3,Disponible,available,12 Rue Gouthière 75013 Paris,13e Arrondissement,48.820423,2.3512075
+2026-12-26T01:03:23+00:00,2026-12-26T01:02:10+00:00,FR*V75*EPX20*04*3,Occupé (en charge),occupied,5 bis Rue du Capitaine Ferber 75020 Paris,20e Arrondissement,48.86536,2.405207
+2026-12-26T01:03:23+00:00,2026-12-26T00:58:49+00:00,FR*V75*EPX06*05*2,Occupé (en charge),occupied,5 Rue Jacques Callot 75006 Paris,06e Arrondissement,48.855206,2.337108
+2026-12-26T01:03:23+00:00,2026-12-26T01:03:04+00:00,FR*V75*EPX16*07*4,Disponible,available,2 square Tolstoï 75016 Paris,16e Arrondissement,48.8531,2.261698
+2026-12-26T01:03:23+00:00,2026-12-26T01:01:47+00:00,FR*V75*EPX12*20*5,Disponible,available,88 Rue de Bercy 75012 Paris,12e Arrondissement,48.838615,2.3818836
