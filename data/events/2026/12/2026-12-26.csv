@@ -304,3 +304,6 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-26T04:19:53+00:00,2026-12-26T03:58:38+00:00,FR*V75*E9007*03*1,Inconnu,unknown,9 Avenue de Villars 75007 Paris,07e Arrondissement,48.852665,2.31368
 2026-12-26T04:19:53+00:00,2026-12-26T04:15:35+00:00,FR*V75*EPX03*02*3,Occupé (en charge),occupied,17 Place de la République 75003 Paris,Paris centre,48.86745,2.3630073
 2026-12-26T04:19:53+00:00,2026-12-26T04:18:31+00:00,FR*V75*EPX16*42*2*1,Disponible,available,5-7 Boulevard Murat 75016 Paris,16e Arrondissement,48.847607,2.2590032
+2026-12-26T04:24:45+00:00,2026-12-26T04:21:08+00:00,FR*V75*EPX08*49*1*1,Disponible,available,11 rue d'Artois 75008 Paris,08e Arrondissement,48.87301,2.3077497
+2026-12-26T04:24:45+00:00,2026-12-26T04:21:14+00:00,FR*V75*EPX05*12*2,Disponible,available,18 Rue Linnée 75005 Paris,05e Arrondissement,48.845257,2.3548336
+2026-12-26T04:24:45+00:00,2026-12-26T04:23:06+00:00,FR*V75*EPX03*02*3,Disponible,available,17 Place de la République 75003 Paris,Paris centre,48.86745,2.3630073
