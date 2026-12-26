@@ -85,3 +85,8 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-26T00:54:51+00:00,2026-12-26T00:48:49+00:00,FR*V75*EPX08*09*3,Disponible,available,7 Rue Francois 1er 75008 Paris,08e Arrondissement,48.865772,2.308419
 2026-12-26T00:54:51+00:00,2026-12-26T00:50:06+00:00,FR*V75*EPX16*05*6,Occupé (en charge),occupied,112 Avenue de Versailles 75016 Paris,16e Arrondissement,48.843792,2.2698932
 2026-12-26T00:54:51+00:00,2026-12-26T00:51:29+00:00,FR*V75*EPX15*34*5,Occupé (en charge),occupied,67 Rue Mademoiselle 75015 Paris,15e Arrondissement,48.84348,2.2994812
+2026-12-26T00:59:44+00:00,2026-12-26T00:57:17+00:00,FR*V75*EPX12*05*4,Occupé (en charge),occupied,73 Boulevard Diderot 75012 Paris,12e Arrondissement,48.84733,2.3856323
+2026-12-26T00:59:44+00:00,2026-12-26T00:57:25+00:00,FR*V75*EPX13*21*5,Occupé (en charge),occupied,58 Avenue D'Ivry 75013 Paris,13e Arrondissement,48.824066,2.364308
+2026-12-26T00:59:44+00:00,2026-12-26T00:54:43+00:00,FR*V75*E9007*04*1,En maintenance,out_of_service,35 Rue du Bac 75007 Paris,07e Arrondissement,48.857124,2.327753
+2026-12-26T00:59:44+00:00,2026-12-26T00:57:06+00:00,FR*V75*EPX13*16*6,Disponible,available,147 Rue de Tolbiac 75013 Paris,13e Arrondissement,48.826084,2.358049
+2026-12-26T00:59:44+00:00,2026-12-26T00:58:27+00:00,FR*V75*EPX17*17*4,Disponible,available,50 Boulevard Pereire 75017 Paris,17e Arrondissement,48.887695,2.3050365
