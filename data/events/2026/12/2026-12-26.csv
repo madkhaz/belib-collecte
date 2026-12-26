@@ -22,3 +22,14 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-26T00:10:40+00:00,2026-12-26T00:07:39+00:00,FR*V75*EPX18*02*2,Occupé (en charge),occupied,48 Rue Henri Huchard 75018 Paris,18e Arrondissement,48.89919,2.330375
 2026-12-26T00:10:40+00:00,2026-12-26T00:06:46+00:00,FR*V75*EPX07*08*1,Disponible,available,45 Avenue de la Bourdonnais 75007 Paris,07e Arrondissement,48.85807,2.299582
 2026-12-26T00:10:40+00:00,2026-12-26T00:07:23+00:00,FR*V75*EPX08*08*4,Occupé (en charge),occupied,9 Boulevard des Batignolles 75008 Paris,08e Arrondissement,48.883015,2.325922
+2026-12-26T00:15:32+00:00,2026-12-26T00:10:22+00:00,FR*V75*EPX16*21*5,Occupé (en charge),occupied,55 Rue d'Auteuil 75016 Paris,16e Arrondissement,48.8478,2.2636
+2026-12-26T00:15:32+00:00,2026-12-26T00:11:40+00:00,FR*V75*EPX13*07*5,Occupé (en charge),occupied,16 Rue Bobillot 75013 Paris,13e Arrondissement,48.82958,2.3537664
+2026-12-26T00:15:32+00:00,2026-12-26T00:13:19+00:00,FR*V75*EPX16*39*2*1,Occupé (en charge),occupied,89 Av.Kléber 75016 Paris,16e Arrondissement,48.86408,2.2883
+2026-12-26T00:15:32+00:00,2026-12-26T00:12:48+00:00,FR*V75*EPX06*48*3*1,Disponible,available,4 Rue de Montfaucon 75006 Paris,06e Arrondissement,48.852833,2.335829
+2026-12-26T00:15:32+00:00,2026-12-26T00:13:14+00:00,FR*V75*EPX06*02*6,En maintenance,out_of_service,8 Rue Danton 75006 Paris,06e Arrondissement,48.85262,2.342107
+2026-12-26T00:15:32+00:00,2026-12-26T00:10:39+00:00,FR*V75*EPX09*07*3,Disponible,available,8 boulevard de la Madeleine 75009 Paris,09e Arrondissement,48.86972,2.326691
+2026-12-26T00:15:32+00:00,2026-12-26T00:13:56+00:00,FR*V75*EPX08*17*1,Occupé (en charge),occupied,2 Avenue Matignon 75008 Paris,08e Arrondissement,48.87006,2.312597
+2026-12-26T00:15:32+00:00,2026-12-26T00:11:04+00:00,FR*V75*EPX15*07*1,Occupé (en charge),occupied,65 Avenue Emile Zola 75015 Paris,15e Arrondissement,48.846703,2.2844167
+2026-12-26T00:15:32+00:00,2026-12-26T00:13:50+00:00,FR*V75*EPX19*16*4,Occupé (en charge),occupied,1 Rue Manin 75019 Paris,19e Arrondissement,48.8766,2.3790176
+2026-12-26T00:15:32+00:00,2026-12-26T00:14:22+00:00,FR*V75*EPX17*02*3,Occupé (en charge),occupied,12 Place du Général Koënig 75017 Paris,17e Arrondissement,48.88112,2.284095
+2026-12-26T00:15:32+00:00,2026-12-26T00:10:31+00:00,FR*V75*EPX08*11*1,Disponible,available,37 Rue la Boétie 75008 Paris,08e Arrondissement,48.8737,2.314663
