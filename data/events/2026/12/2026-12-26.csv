@@ -8106,3 +8106,8 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-26T22:45:08+00:00,2026-12-26T22:42:54+00:00,FR*V75*EPX17*12*1,Disponible,available,40 Avenue de la Grande Armée 75017 Paris,17e Arrondissement,48.876,2.2884
 2026-12-26T22:45:08+00:00,2026-12-26T22:43:23+00:00,FR*V75*E9016*04*3,En maintenance,out_of_service,4 Avenue Marcel Doret 75016 Paris,16e Arrondissement,48.837055,2.259932
 2026-12-26T22:45:08+00:00,2026-12-26T22:43:46+00:00,FR*V75*EPX18*12*2,Disponible,available,120 Rue Ordener 75018 Paris,18e Arrondissement,48.893276,2.3395
+2026-12-26T22:45:22+00:00,2026-12-26T22:44:43+00:00,FR*V75*EPX06*08*1,Disponible,available,2 Rue Péguy 75006 Paris,06e Arrondissement,48.843006,2.3280363
+2026-12-26T22:45:22+00:00,2026-12-26T22:45:10+00:00,FR*V75*EPX19*02*6,Occupé (en charge),occupied,61 Avenue de Flandre 75019 Paris,19e Arrondissement,48.888195,2.37308
+2026-12-26T22:45:22+00:00,2026-12-26T22:45:04+00:00,FR*V75*EPX05*10*1,Disponible,available,7 Rue Paul Painlevé 75005 Paris,05e Arrondissement,48.849903,2.3444285
+2026-12-26T22:45:22+00:00,2026-12-26T22:45:03+00:00,FR*V75*EPX06*48*2*1,Disponible,available,4 Rue de Montfaucon 75006 Paris,06e Arrondissement,48.852833,2.335829
+2026-12-26T22:45:22+00:00,2026-12-26T22:45:12+00:00,FR*V75*E9016*04*3,Disponible,available,4 Avenue Marcel Doret 75016 Paris,16e Arrondissement,48.837055,2.259932
