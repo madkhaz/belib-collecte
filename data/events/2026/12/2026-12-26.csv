@@ -8307,3 +8307,16 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-26T23:24:44+00:00,2026-12-26T23:24:09+00:00,FR*V75*EPX11*06*2,Disponible,available,63 Boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.86023,2.3719914
 2026-12-26T23:24:44+00:00,2026-12-26T23:24:35+00:00,FR*V75*EPX12*04*4,Occupé (en charge),occupied,251 Rue de Charenton 75012 Paris,12e Arrondissement,48.83641,2.3922555
 2026-12-26T23:24:44+00:00,2026-12-26T23:24:21+00:00,FR*V75*EPX15*15*2,Disponible,available,79 Rue de Lourmel 75015 Paris,15e Arrondissement,48.845108,2.287503
+2026-12-26T23:29:37+00:00,2026-12-26T23:25:18+00:00,FR*V75*EPX07*16*1,Occupé (en charge),occupied,10 Rue jean Nicot 75007 Paris,07e Arrondissement,48.86113,2.3069868
+2026-12-26T23:29:37+00:00,2026-12-26T23:26:03+00:00,FR*V75*EPX17*20*6,Disponible,available,28 Avenue Carnot 75017 Paris,17e Arrondissement,48.87683,2.2928
+2026-12-26T23:29:37+00:00,2026-12-26T23:26:31+00:00,FR*V75*EPX08*05*1,Occupé (en charge),occupied,42 Avenue de Friedland 75008 Paris,08e Arrondissement,48.874165,2.2976358
+2026-12-26T23:29:37+00:00,2026-12-26T23:24:55+00:00,FR*V75*EPX14*03*2,Occupé (en charge),occupied,56 Rue des Plantes 75014 Paris,14e Arrondissement,48.82837,2.3216963
+2026-12-26T23:29:37+00:00,2026-12-26T23:26:10+00:00,FR*V75*EPX09*07*1,Disponible,available,8 boulevard de la Madeleine 75009 Paris,09e Arrondissement,48.86972,2.326691
+2026-12-26T23:29:37+00:00,2026-12-26T23:26:34+00:00,FR*V75*EPX06*02*4,Disponible,available,8 Rue Danton 75006 Paris,06e Arrondissement,48.85262,2.342107
+2026-12-26T23:29:37+00:00,2026-12-26T23:24:55+00:00,FR*V75*EPX13*19*4,Disponible,available,157 Rue Jeanne D'Arc 75013 Paris,13e Arrondissement,48.83656,2.3592348
+2026-12-26T23:29:37+00:00,2026-12-26T23:25:30+00:00,FR*V75*EPX12*08*5,Occupé (en charge),occupied,2 Rue Fabre d'Églantine 75012 Paris,12e Arrondissement,48.845577,2.3953738
+2026-12-26T23:29:37+00:00,2026-12-26T23:26:40+00:00,FR*V75*E9012*05*3,Disponible,available,53 Rue Baron le Roy 75012 Paris,12e Arrondissement,48.833603,2.389173
+2026-12-26T23:29:37+00:00,2026-12-26T23:24:50+00:00,FR*V75*E9001*02*2,Disponible,available,1 Rue de L'Amiral De Coligny 75001 Paris,Paris centre,48.86003,2.34046
+2026-12-26T23:29:37+00:00,2026-12-26T23:26:06+00:00,FR*V75*EPX16*19*1,Disponible,available,1 Avenue Marceau 75016 Paris,16e Arrondissement,48.8655,2.2996
+2026-12-26T23:29:37+00:00,2026-12-26T23:26:40+00:00,FR*V75*EPX12*19*1,Disponible,available,7 rue Abel 75012 PARIS,12e Arrondissement,48.846645,2.3747718
+2026-12-26T23:29:37+00:00,2026-12-26T23:26:35+00:00,FR*V75*EPX16*30*7,Disponible,available,137 Rue de la Pompe 75016 Paris,16e Arrondissement,48.867313,2.280347
