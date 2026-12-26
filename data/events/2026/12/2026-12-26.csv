@@ -731,3 +731,19 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-26T07:50:20+00:00,2026-12-26T07:46:49+00:00,FR*V75*EPX15*06*2,Occupé (en charge),occupied,11 Rue Gerbert 75015 Paris,15e Arrondissement,48.839577,2.2986453
 2026-12-26T07:50:20+00:00,2026-12-26T07:47:16+00:00,FR*V75*EPX14*05*6,Disponible,available,1 Rue Boulard 75014 Paris,14e Arrondissement,48.834854,2.3297832
 2026-12-26T07:50:20+00:00,2026-12-26T07:47:41+00:00,FR*V75*EPX07*11*2,Disponible,available,13 Rue Ernest Psichari 75007 Paris,07e Arrondissement,48.85617,2.308076
+2026-12-26T07:55:12+00:00,2026-12-26T07:53:22+00:00,FR*V75*EPX16*33*4,Disponible,available,55 Rue Cortambert 75016 Paris,16e Arrondissement,48.860096,2.2781284
+2026-12-26T07:55:12+00:00,2026-12-26T07:53:40+00:00,FR*V75*EPX03*06*5,Disponible,available,98 Rue de Turenne 75003 Paris,Paris centre,48.86235,2.3648512
+2026-12-26T07:55:12+00:00,2026-12-26T07:50:30+00:00,FR*V75*EPX11*19*1,Occupé (en charge),occupied,86-88 Avenue Philippe Auguste 75011 Paris,11e Arrondissement,48.85526,2.3919823
+2026-12-26T07:55:12+00:00,2026-12-26T07:51:05+00:00,FR*V75*EPX14*11*6,Occupé (en charge),occupied,34 Avenue Jean Moulin 75014 Paris,14e Arrondissement,48.82668,2.3237355
+2026-12-26T07:55:12+00:00,2026-12-26T07:53:35+00:00,FR*V75*EPX20*15*4,En maintenance,out_of_service,356 Rue des Pyrénées 75020 Paris,20e Arrondissement,48.87387,2.3864658
+2026-12-26T07:55:12+00:00,2026-12-26T07:53:39+00:00,FR*V75*EPX11*17*3,Disponible,available,110 Boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.864063,2.3713984
+2026-12-26T07:55:12+00:00,2026-12-26T07:51:24+00:00,FR*V75*EPX11*12*5,En maintenance,out_of_service,125 Bis Avenue Parmentier 75011 Paris,11e Arrondissement,48.86908,2.371679
+2026-12-26T07:55:12+00:00,2026-12-26T07:52:12+00:00,FR*V75*EPX13*17*5,Disponible,available,41 Rue de Tolbiac 75013 Paris,13e Arrondissement,48.827972,2.372195
+2026-12-26T07:55:12+00:00,2026-12-26T07:53:56+00:00,FR*V75*EPX17*04*6,Disponible,available,6 Avenue de la Porte Pouchet 75017 Paris,17e Arrondissement,48.897976,2.323452
+2026-12-26T07:55:12+00:00,2026-12-26T07:50:21+00:00,FR*V75*EPX16*16*1,Disponible,available,1 Avenue Georges Mandel 75016 Paris,16e Arrondissement,48.863,2.2858
+2026-12-26T07:55:12+00:00,2026-12-26T07:52:19+00:00,FR*V75*EPX14*07*4,Occupé (en charge),occupied,41 Rue Didot 75014 Paris,14e Arrondissement,48.831856,2.3202972
+2026-12-26T07:55:12+00:00,2026-12-26T07:53:06+00:00,FR*V75*EPX12*04*3,Occupé (en charge),occupied,251 Rue de Charenton 75012 Paris,12e Arrondissement,48.83641,2.3922555
+2026-12-26T07:55:12+00:00,2026-12-26T07:53:57+00:00,FR*V75*EPX11*07*1,Disponible,available,2 Rue du Commandant Lamy 75011 Paris,11e Arrondissement,48.85579,2.374203
+2026-12-26T07:55:12+00:00,2026-12-26T07:52:31+00:00,FR*V75*EPX05*11*3,Occupé (en charge),occupied,112 Rue Monge 75005 Paris,05e Arrondissement,48.839275,2.3507414
+2026-12-26T07:55:12+00:00,2026-12-26T07:52:11+00:00,FR*V75*EPX07*11*2,Occupé (en charge),occupied,13 Rue Ernest Psichari 75007 Paris,07e Arrondissement,48.85617,2.308076
+2026-12-26T07:55:12+00:00,2026-12-26T07:52:58+00:00,FR*V75*EPX14*07*3,Occupé (en charge),occupied,41 Rue Didot 75014 Paris,14e Arrondissement,48.831856,2.3202972
