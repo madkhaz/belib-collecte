@@ -287,3 +287,11 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-26T04:05:09+00:00,2026-12-26T04:02:03+00:00,FR*V75*E9007*05*1,Disponible,available,22 Rue Fabert 75007 Paris,07e Arrondissement,48.860657,2.311441
 2026-12-26T04:05:09+00:00,2026-12-26T04:01:25+00:00,FR*V75*EPX17*12*1,Disponible,available,40 Avenue de la Grande Armée 75017 Paris,17e Arrondissement,48.876,2.2884
 2026-12-26T04:05:09+00:00,2026-12-26T04:04:20+00:00,FR*V75*E9015*01*1,Occupé (en charge),occupied,18 Avenue Emile Zola 75015 Paris,15e Arrondissement,48.846214,2.279884
+2026-12-26T04:15:00+00:00,2026-12-26T04:06:35+00:00,FR*V75*EPX17*22*1,Disponible,available,28 Avenue de Niel 75017 Paris,17e Arrondissement,48.88103,2.2956283
+2026-12-26T04:15:00+00:00,2026-12-26T04:10:37+00:00,FR*V75*EPX20*10*1,Disponible,available,2 Rue des Couronnes 75020 Paris,20e Arrondissement,48.8692,2.3809
+2026-12-26T04:15:00+00:00,2026-12-26T04:07:58+00:00,FR*V75*EPX15*36*1,Occupé (en charge),occupied,41 Boulevard Pasteur 75015 Paris,15e Arrondissement,48.842644,2.313266
+2026-12-26T04:15:00+00:00,2026-12-26T03:15:31+00:00,FR*V75*E9007*04*1,Inconnu,unknown,35 Rue du Bac 75007 Paris,07e Arrondissement,48.857124,2.327753
+2026-12-26T04:15:00+00:00,2026-12-26T04:11:47+00:00,FR*V75*EPX13*01*5,Disponible,available,77 Rue Nationale 75013 Paris,13e Arrondissement,48.826855,2.3665764
+2026-12-26T04:15:00+00:00,2026-12-26T04:12:02+00:00,FR*V75*EPX03*02*4,Occupé (en charge),occupied,17 Place de la République 75003 Paris,Paris centre,48.86745,2.3630073
+2026-12-26T04:15:00+00:00,2026-12-26T04:05:34+00:00,FR*V75*EPX12*02*3,En maintenance,out_of_service,2 Rue du Charolais 75012 Paris,12e Arrondissement,48.83919,2.387853
+2026-12-26T04:15:00+00:00,2026-12-26T04:08:10+00:00,FR*V75*EPX14*04*5,Occupé (en charge),occupied,10 Rue Castagnou 75014 Paris,14e Arrondissement,48.83273,2.32608
