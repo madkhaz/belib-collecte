@@ -1336,3 +1336,13 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-26T09:49:08+00:00,2026-12-26T09:47:37+00:00,FR*V75*EPX09*05*2,Disponible,available,5 Rue de la Chaussée d'Antin 75009 Paris,09e Arrondissement,48.871643,2.3338861
 2026-12-26T09:49:08+00:00,2026-12-26T09:45:41+00:00,FR*V75*EPX03*01*2,Disponible,available,204 Rue Saint-Martin 75003 Paris,Paris centre,48.86334,2.3526978
 2026-12-26T09:49:08+00:00,2026-12-26T09:48:20+00:00,FR*V75*EPX05*13*4,Disponible,available,25 Rue Henri Barbusse 75005 Paris,05e Arrondissement,48.8415,2.338973
+2026-12-26T09:54:01+00:00,2026-12-26T09:49:05+00:00,FR*V75*EPX13*25*1,Occupé (en charge),occupied,9 Rue Rungis 75013 Paris,13e Arrondissement,48.8218,2.3456943
+2026-12-26T09:54:01+00:00,2026-12-26T09:50:39+00:00,FR*V75*EPX17*11*2,Occupé (en charge),occupied,210 Rue de Courcelles 75017 Paris,17e Arrondissement,48.8867,2.2955
+2026-12-26T09:54:01+00:00,2026-12-26T09:49:26+00:00,FR*V75*EPX17*07*5,Occupé (en charge),occupied,11 Rue Marguerite Long 75017 Paris,17e Arrondissement,48.8914,2.304
+2026-12-26T09:54:01+00:00,2026-12-26T09:51:03+00:00,FR*V75*EPX09*11*6,Disponible,available,12 Rue Milton 75009 Paris,09e Arrondissement,48.87772,2.3409176
+2026-12-26T09:54:01+00:00,2026-12-26T09:50:24+00:00,FR*V75*EPX04*05*1,Disponible,available,36 Quai de Béthune 75004 Paris,Paris centre,48.851254,2.3564553
+2026-12-26T09:54:01+00:00,2026-12-26T09:51:14+00:00,FR*V75*EPX02*03*1,Disponible,available,43 Rue Vivienne 75002 Paris,Paris centre,48.870564,2.3408933
+2026-12-26T09:54:01+00:00,2026-12-26T09:48:58+00:00,FR*V75*EPX08*20*5,Disponible,available,40 Rue de Courcelles 75008 Paris,08e Arrondissement,48.876186,2.3082976
+2026-12-26T09:54:01+00:00,2026-12-26T09:49:15+00:00,FR*V75*EPX15*07*4,Occupé (en charge),occupied,65 Avenue Emile Zola 75015 Paris,15e Arrondissement,48.846703,2.2844167
+2026-12-26T09:54:01+00:00,2026-12-26T09:50:51+00:00,FR*V75*EPX18*07*4,Disponible,available,1 Rue Jean-François Lépine 75018 Paris,18e Arrondissement,48.8861,2.3591
+2026-12-26T09:54:01+00:00,2026-12-26T09:51:29+00:00,FR*V75*EPX16*24*3,Occupé (en charge),occupied,51 Avenue Raymond Poincaré 75016 Paris,16e Arrondissement,48.86697,2.2858796
