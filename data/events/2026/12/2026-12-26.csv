@@ -2222,3 +2222,20 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-26T11:37:13+00:00,2026-12-26T11:31:58+00:00,FR*V75*EPX12*11*2,Occupé (en charge),occupied,3 Rue Henard 75012 Paris,12e Arrondissement,48.84154,2.389211
 2026-12-26T11:37:13+00:00,2026-12-26T11:33:34+00:00,FR*V75*E9015*01*1,Occupé (en charge),occupied,18 Avenue Emile Zola 75015 Paris,15e Arrondissement,48.846214,2.279884
 2026-12-26T11:37:13+00:00,2026-12-26T11:35:24+00:00,FR*V75*EPX16*02*3,Disponible,available,20 Avenue Raphaël 75016 Paris,16e Arrondissement,48.85926,2.267881
+2026-12-26T11:37:30+00:00,2026-12-26T11:36:07+00:00,FR*V75*E9015*01*2,Occupé (en charge),occupied,18 Avenue Emile Zola 75015 Paris,15e Arrondissement,48.846214,2.279884
+2026-12-26T11:37:30+00:00,2026-12-26T11:36:08+00:00,FR*V75*EPX15*21*5,Occupé (en charge),occupied,1 Rue Jean Sicard 75015 Paris,15e Arrondissement,48.8287,2.2989
+2026-12-26T11:37:30+00:00,2026-12-26T11:36:48+00:00,FR*V75*EPX13*14*2,Disponible,available,2 Rue Marie-Andrée Lagroua Weil-Halle 75013 Paris,13e Arrondissement,48.82764,2.3810866
+2026-12-26T11:37:30+00:00,2026-12-26T11:36:43+00:00,FR*V75*EPX07*08*4,Occupé (en charge),occupied,45 Avenue de la Bourdonnais 75007 Paris,07e Arrondissement,48.85807,2.299582
+2026-12-26T11:37:30+00:00,2026-12-26T11:37:07+00:00,FR*V75*EPX13*16*3,Occupé (en charge),occupied,147 Rue de Tolbiac 75013 Paris,13e Arrondissement,48.826084,2.358049
+2026-12-26T11:37:30+00:00,2026-12-26T11:36:26+00:00,FR*V75*EPX02*07*1,Occupé (en charge),occupied,1 Rue d'Uzès 75002 Paris,Paris centre,48.870422,2.3454537
+2026-12-26T11:37:30+00:00,2026-12-26T11:36:48+00:00,FR*V75*EPX08*07*1,Occupé (en charge),occupied,73 Rue de Rome 75008 Paris,08e Arrondissement,48.881832,2.32056
+2026-12-26T11:37:30+00:00,2026-12-26T11:37:09+00:00,FR*V75*EPX08*05*2,Occupé (en charge),occupied,42 Avenue de Friedland 75008 Paris,08e Arrondissement,48.874165,2.2976358
+2026-12-26T11:37:30+00:00,2026-12-26T11:36:38+00:00,FR*V75*EPX07*08*2,Occupé (en charge),occupied,45 Avenue de la Bourdonnais 75007 Paris,07e Arrondissement,48.85807,2.299582
+2026-12-26T11:37:30+00:00,2026-12-26T11:35:57+00:00,FR*V75*EPX16*02*1,Occupé (en charge),occupied,20 Avenue Raphaël 75016 Paris,16e Arrondissement,48.85926,2.267881
+2026-12-26T11:37:30+00:00,2026-12-26T11:36:57+00:00,FR*V75*EPX13*20*2,Occupé (en charge),occupied,10 Rue du Docteur Leray 75013 Paris,13e Arrondissement,48.82325,2.354296
+2026-12-26T11:37:30+00:00,2026-12-26T11:36:42+00:00,FR*V75*EPX15*05*1,En maintenance,out_of_service,192 Rue de la Croix Nivert 75015 Paris,15e Arrondissement,48.838886,2.2892983
+2026-12-26T11:37:30+00:00,2026-12-26T11:36:15+00:00,FR*V75*EPX11*02*7,Disponible,available,162 Rue de la Roquette 75011 Paris,11e Arrondissement,48.858604,2.384125
+2026-12-26T11:37:30+00:00,2026-12-26T11:36:17+00:00,FR*V75*E9007*06*1,Disponible,available,2 Rue Pérignon 75007 Paris,07e Arrondissement,48.84793,2.309952
+2026-12-26T11:37:30+00:00,2026-12-26T11:35:56+00:00,FR*V75*EPX13*18*1,Disponible,available,143 boulevard Vincent Auriol 75013 Paris,13e Arrondissement,48.832825,2.36241
+2026-12-26T11:37:30+00:00,2026-12-26T11:36:47+00:00,FR*V75*EPX12*04*5,Disponible,available,251 Rue de Charenton 75012 Paris,12e Arrondissement,48.83641,2.3922555
+2026-12-26T11:37:30+00:00,2026-12-26T11:35:54+00:00,FR*V75*EPX19*13*6,Occupé (en charge),occupied,159 Rue Manin 75019 Paris,19e Arrondissement,48.886097,2.3936
