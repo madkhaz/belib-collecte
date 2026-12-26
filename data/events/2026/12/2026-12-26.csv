@@ -8303,3 +8303,7 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-26T23:24:21+00:00,2026-12-26T23:19:47+00:00,FR*V75*EPX08*02*1,Occupé (en charge),occupied,19 Rue du Chateaubriand 75008 Paris,08e Arrondissement,48.873478,2.3008885
 2026-12-26T23:24:21+00:00,2026-12-26T23:19:04+00:00,FR*V75*EPX17*18*3,Disponible,available,77 Avenue de Wagram 75017 Paris,17e Arrondissement,48.88003,2.2995074
 2026-12-26T23:24:21+00:00,2026-12-26T23:19:17+00:00,FR*V75*EPX20*16*2,Disponible,available,16 Rue du Télégraphe 75020 Paris,20e Arrondissement,48.87233,2.39951
+2026-12-26T23:24:44+00:00,2026-12-26T23:24:22+00:00,FR*V75*EPX01*05*1,Occupé (en charge),occupied,4 Rue des Croix des Petits Champs 75001 Paris,Paris centre,48.862465,2.3393006
+2026-12-26T23:24:44+00:00,2026-12-26T23:24:09+00:00,FR*V75*EPX11*06*2,Disponible,available,63 Boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.86023,2.3719914
+2026-12-26T23:24:44+00:00,2026-12-26T23:24:35+00:00,FR*V75*EPX12*04*4,Occupé (en charge),occupied,251 Rue de Charenton 75012 Paris,12e Arrondissement,48.83641,2.3922555
+2026-12-26T23:24:44+00:00,2026-12-26T23:24:21+00:00,FR*V75*EPX15*15*2,Disponible,available,79 Rue de Lourmel 75015 Paris,15e Arrondissement,48.845108,2.287503
