@@ -6338,3 +6338,8 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-26T18:49:11+00:00,2026-12-26T18:44:50+00:00,FR*V75*EPX18*11*3,Occupé (en charge),occupied,1bis Rue Ravignan 75018 Paris,18e Arrondissement,48.88508,2.3375535
 2026-12-26T18:49:11+00:00,2026-12-26T18:46:07+00:00,FR*V75*EPX17*18*4,Disponible,available,77 Avenue de Wagram 75017 Paris,17e Arrondissement,48.88003,2.2995074
 2026-12-26T18:49:11+00:00,2026-12-26T18:47:31+00:00,FR*V75*EPX13*11*3,Disponible,available,24 Rue des Frigos 75013 Paris,13e Arrondissement,48.83171,2.379246
+2026-12-26T18:49:27+00:00,2026-12-26T18:48:06+00:00,FR*V75*EPX13*01*2,Occupé (en charge),occupied,77 Rue Nationale 75013 Paris,13e Arrondissement,48.826855,2.3665764
+2026-12-26T18:49:27+00:00,2026-12-26T18:48:01+00:00,FR*V75*EPX07*52*2*1,Disponible,available,81 Avenue Bosquet 75007 Paris,07e Arrondissement,48.85526,2.3055363
+2026-12-26T18:49:27+00:00,2026-12-26T18:48:00+00:00,FR*V75*EPX10*03*7,Disponible,available,11 Avenue Richerand 75010 Paris,10e Arrondissement,48.87237,2.366288
+2026-12-26T18:49:27+00:00,2026-12-26T18:48:34+00:00,FR*V75*E9009*01*1,Disponible,available,31 Boulevard de Clichy 75009 Paris,09e Arrondissement,48.88264,2.335728
+2026-12-26T18:49:27+00:00,2026-12-26T18:48:08+00:00,FR*V75*EPX13*02*7,Occupé (en charge),occupied,131 Rue de Chevaleret 75013 Paris,13e Arrondissement,48.83186,2.372548
