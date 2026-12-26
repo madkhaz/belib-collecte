@@ -871,3 +871,24 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-26T08:23:56+00:00,2026-12-26T08:03:08+00:00,FR*V75*E9016*07*3,Inconnu,unknown,12 Boulevard Emile Augier 75016 Paris,16e Arrondissement,48.859184,2.273944
 2026-12-26T08:23:56+00:00,2026-12-26T08:22:49+00:00,FR*V75*EPX15*16*3,Occupé (en charge),occupied,171 Rue de la Convention 75015 Paris,15e Arrondissement,48.838314,2.2943442
 2026-12-26T08:23:56+00:00,2026-12-26T08:18:24+00:00,FR*V75*E9007*04*2,Occupé (en charge),occupied,35 Rue du Bac 75007 Paris,07e Arrondissement,48.857124,2.327753
+2026-12-26T08:28:48+00:00,2026-12-26T08:27:01+00:00,FR*V75*EPX15*11*1,Disponible,available,75 Rue de la Convention 75015 Paris,15e Arrondissement,48.842567,2.2848904
+2026-12-26T08:28:48+00:00,2026-12-26T08:23:55+00:00,FR*V75*EPX17*22*1,Disponible,available,28 Avenue de Niel 75017 Paris,17e Arrondissement,48.88103,2.2956283
+2026-12-26T08:28:48+00:00,2026-12-26T08:27:55+00:00,FR*V75*EPX19*09*6,Disponible,available,16 Rue de Botzaris 75019 Paris,19e Arrondissement,48.8769,2.3812
+2026-12-26T08:28:48+00:00,2026-12-26T08:24:26+00:00,FR*V75*EPX04*02*1,Occupé (en charge),occupied,80 Rue François Miron 75004 Paris,Paris centre,48.855366,2.3591938
+2026-12-26T08:28:48+00:00,2026-12-26T08:27:27+00:00,FR*V75*EPX15*29*1,En maintenance,out_of_service,78 Avenue de Suffren 75015 Paris,15e Arrondissement,48.851833,2.2997985
+2026-12-26T08:28:48+00:00,2026-12-26T08:23:13+00:00,FR*V75*EPX17*08*1,Disponible,available,126 Rue Legendre 75017 Paris,17e Arrondissement,48.8888,2.3222
+2026-12-26T08:28:48+00:00,2026-12-26T08:26:05+00:00,FR*V75*EPX13*19*4,Disponible,available,157 Rue Jeanne D'Arc 75013 Paris,13e Arrondissement,48.83656,2.3592348
+2026-12-26T08:28:48+00:00,2026-12-26T08:27:32+00:00,FR*V75*EPX02*05*5,Disponible,available,36 Rue Etienne Marcel 75002 Paris,Paris centre,48.86502,2.344388
+2026-12-26T08:28:48+00:00,2026-12-26T08:24:17+00:00,FR*V75*EPX06*05*1,Disponible,available,5 Rue Jacques Callot 75006 Paris,06e Arrondissement,48.855206,2.337108
+2026-12-26T08:28:48+00:00,2026-12-26T08:24:28+00:00,FR*V75*EPX17*25*3,Occupé (en charge),occupied,170 boulevard Pereire 75017 Paris,17e Arrondissement,48.882423,2.2922037
+2026-12-26T08:28:48+00:00,2026-12-26T08:25:38+00:00,FR*V75*EPX11*16*5,Disponible,available,1 Rue Roubo 75011 Paris,11e Arrondissement,48.849968,2.387246
+2026-12-26T08:28:48+00:00,2026-12-26T08:27:28+00:00,FR*V75*EPX07*14*1,Occupé (en charge),occupied,2 Rue de Martignac 75007 Paris,07e Arrondissement,48.859367,2.3195393
+2026-12-26T08:28:48+00:00,2026-12-26T08:23:24+00:00,FR*V75*EPX07*13*4,Disponible,available,152 Rue de Grenelle 75007 Paris,07e Arrondissement,48.85806,2.310588
+2026-12-26T08:28:48+00:00,2026-12-26T08:23:52+00:00,FR*V75*EPX15*34*3,Disponible,available,67 Rue Mademoiselle 75015 Paris,15e Arrondissement,48.84348,2.2994812
+2026-12-26T08:28:48+00:00,2026-12-26T08:23:24+00:00,FR*V75*E9002*02*1,Disponible,available,44 Rue Étienne Marcel 75002 Paris,Paris centre,48.86531,2.343436
+2026-12-26T08:28:48+00:00,2026-12-26T08:23:11+00:00,FR*V75*EPX07*16*2,Occupé (en charge),occupied,10 Rue jean Nicot 75007 Paris,07e Arrondissement,48.86113,2.3069868
+2026-12-26T08:28:48+00:00,2026-12-26T08:27:19+00:00,FR*V75*EPX08*15*1,Occupé (en charge),occupied,24 Rue de Liège 75008 Paris,08e Arrondissement,48.879597,2.3263307
+2026-12-26T08:28:48+00:00,2026-12-26T08:23:59+00:00,FR*V75*EPX15*27*2,En maintenance,out_of_service,4 Rue Beaugrenelle 75015 Paris,15e Arrondissement,48.8479,2.2847
+2026-12-26T08:28:48+00:00,2026-12-26T08:25:22+00:00,FR*V75*EPX07*14*6,Disponible,available,2 Rue de Martignac 75007 Paris,07e Arrondissement,48.859367,2.3195393
+2026-12-26T08:28:48+00:00,2026-12-26T08:24:05+00:00,FR*V75*EPX08*10*5,Disponible,available,69 Rue de Courcelles 75008 Paris,08e Arrondissement,48.87835,2.3044934
+2026-12-26T08:28:48+00:00,2026-12-26T08:24:04+00:00,FR*V75*EPX08*15*6,Disponible,available,24 Rue de Liège 75008 Paris,08e Arrondissement,48.879597,2.3263307
