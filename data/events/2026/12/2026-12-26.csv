@@ -133,3 +133,8 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-26T01:32:35+00:00,2026-12-26T01:30:40+00:00,FR*V75*E9019*02*3,Occupé (en charge),occupied,54 Boulevard Sérurier 75019 Paris,19e Arrondissement,48.88042,2.398476
 2026-12-26T01:32:35+00:00,2026-12-26T01:28:48+00:00,FR*V75*EPX17*21*2,Occupé (en charge),occupied,42 Rue Brunel 75017 Paris,17e Arrondissement,48.878845,2.2878556
 2026-12-26T01:32:35+00:00,2026-12-26T01:31:01+00:00,FR*V75*EPX17*13*1,Disponible,available,181 quater Avenue de Clichy 75017 Paris,17e Arrondissement,48.8935,2.3148
+2026-12-26T01:37:28+00:00,2026-12-26T01:36:57+00:00,FR*V75*EPX04*09*5,Occupé (en charge),occupied,2 Rue Neuve Saint-Pierre 75004 Paris,Paris centre,48.853573,2.363958
+2026-12-26T01:37:28+00:00,2026-12-26T01:34:03+00:00,FR*V75*EPX16*17*4,En maintenance,out_of_service,77 Boulevard Exelmans 75016 Paris,16e Arrondissement,48.8433,2.2595
+2026-12-26T01:37:28+00:00,2026-12-26T01:34:36+00:00,FR*V75*EPX11*01*4,Occupé (en charge),occupied,155 Avenue Ledru Rollin 75011 Paris,11e Arrondissement,48.855328,2.378338
+2026-12-26T01:37:28+00:00,2026-12-26T01:34:00+00:00,FR*V75*EPX13*02*1,Occupé (en charge),occupied,131 Rue de Chevaleret 75013 Paris,13e Arrondissement,48.83186,2.372548
+2026-12-26T01:37:28+00:00,2026-12-26T01:33:26+00:00,FR*V75*EPX12*19*2,Disponible,available,7 rue Abel 75012 PARIS,12e Arrondissement,48.846645,2.3747718
