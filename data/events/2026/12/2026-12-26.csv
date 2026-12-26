@@ -104,3 +104,4 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-26T01:08:15+00:00,2026-12-26T01:05:30+00:00,FR*V75*E9007*04*1,Disponible,available,35 Rue du Bac 75007 Paris,07e Arrondissement,48.857124,2.327753
 2026-12-26T01:08:15+00:00,2026-12-26T01:04:56+00:00,FR*V75*EPX20*15*1,Disponible,available,356 Rue des Pyrénées 75020 Paris,20e Arrondissement,48.87387,2.3864658
 2026-12-26T01:08:15+00:00,2026-12-26T01:05:24+00:00,FR*V75*EPX09*05*3,Disponible,available,5 Rue de la Chaussée d'Antin 75009 Paris,09e Arrondissement,48.871643,2.3338861
+2026-12-26T01:13:07+00:00,2026-12-26T01:08:11+00:00,FR*V75*E9007*04*3,En maintenance,out_of_service,35 Rue du Bac 75007 Paris,07e Arrondissement,48.857124,2.327753
