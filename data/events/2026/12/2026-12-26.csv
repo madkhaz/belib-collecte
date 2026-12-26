@@ -211,3 +211,10 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-26T02:48:40+00:00,2026-12-26T02:43:01+00:00,FR*V75*EPX16*34*1,Disponible,available,39 Avenue Paul Doumer 75016 Paris,16e Arrondissement,48.860744,2.2825365
 2026-12-26T02:53:32+00:00,2026-12-26T02:50:14+00:00,FR*V75*EPX02*02*3,En maintenance,out_of_service,7 Rue d'Alexandrie 75002 Paris,Paris centre,48.868008,2.3508835
 2026-12-26T02:53:32+00:00,2026-12-26T02:48:25+00:00,FR*V75*EPX17*16*3,Occupé (en charge),occupied,47 Rue Navier 75017 Paris,17e Arrondissement,48.895756,2.3242009
+2026-12-26T02:58:24+00:00,2026-12-26T02:55:43+00:00,FR*V75*EPX02*02*3,Occupé (en charge),occupied,7 Rue d'Alexandrie 75002 Paris,Paris centre,48.868008,2.3508835
+2026-12-26T02:58:24+00:00,2026-12-26T02:55:51+00:00,FR*V75*EPX20*10*1,En maintenance,out_of_service,2 Rue des Couronnes 75020 Paris,20e Arrondissement,48.8692,2.3809
+2026-12-26T02:58:24+00:00,2026-12-26T02:56:35+00:00,FR*V75*EPX09*03*3,Disponible,available,28 Rue d'Aumale 75009 Paris,09e Arrondissement,48.878643,2.3347774
+2026-12-26T02:58:24+00:00,2026-12-26T02:57:00+00:00,FR*V75*EPX02*08*5,Occupé (en charge),occupied,19 Rue Dalayrac 75002 Paris,Paris centre,48.86818,2.335097
+2026-12-26T02:58:24+00:00,2026-12-26T02:54:33+00:00,FR*V75*EPX11*15*5,Disponible,available,104 Avenue Ledru Rollin 75011 Paris,11e Arrondissement,48.85189,2.376434
+2026-12-26T02:58:24+00:00,2026-12-26T02:57:30+00:00,FR*V75*EPX09*06*1,En maintenance,out_of_service,13 Rue du conservatoire 75009 Paris,09e Arrondissement,48.87359,2.3466527
+2026-12-26T02:58:24+00:00,2026-12-26T02:53:21+00:00,FR*V75*EPX12*20*4,Disponible,available,88 Rue de Bercy 75012 Paris,12e Arrondissement,48.838615,2.3818836
