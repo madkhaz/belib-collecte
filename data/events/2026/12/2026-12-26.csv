@@ -1284,3 +1284,6 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-26T09:39:07+00:00,2026-12-26T09:36:34+00:00,FR*V75*EPX12*19*2,Occupé (en charge),occupied,7 rue Abel 75012 PARIS,12e Arrondissement,48.846645,2.3747718
 2026-12-26T09:39:07+00:00,2026-12-26T09:36:50+00:00,FR*V75*EPX13*01*4,Disponible,available,77 Rue Nationale 75013 Paris,13e Arrondissement,48.826855,2.3665764
 2026-12-26T09:39:07+00:00,2026-12-26T09:37:46+00:00,FR*V75*EPX11*10*4,Occupé (en charge),occupied,36 Rue Saint-Maur 75011 Paris,11e Arrondissement,48.861534,2.3809278
+2026-12-26T09:39:23+00:00,2026-12-26T09:38:12+00:00,FR*V75*EPX05*04*5,Occupé (en charge),occupied,99 Rue Monge 75005 Paris,05e Arrondissement,48.84116,2.352454
+2026-12-26T09:39:23+00:00,2026-12-26T09:38:02+00:00,FR*V75*EPX15*28*2,Disponible,available,108 Rue Balard 75015 Paris,15e Arrondissement,48.8373,2.2787
+2026-12-26T09:39:23+00:00,2026-12-26T09:37:57+00:00,FR*V75*EPX15*05*5,Disponible,available,192 Rue de la Croix Nivert 75015 Paris,15e Arrondissement,48.838886,2.2892983
