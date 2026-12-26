@@ -158,3 +158,9 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-26T02:03:35+00:00,2026-12-26T02:01:37+00:00,FR*V75*EPX20*10*1,En maintenance,out_of_service,2 Rue des Couronnes 75020 Paris,20e Arrondissement,48.8692,2.3809
 2026-12-26T02:03:35+00:00,2026-12-26T02:02:34+00:00,FR*V75*EPX11*18*2,Disponible,available,105 avenue de la République 75011 Paris,11e Arrondissement,48.86322,2.3862243
 2026-12-26T02:03:35+00:00,2026-12-26T02:02:06+00:00,FR*V75*EPX14*04*5,En maintenance,out_of_service,10 Rue Castagnou 75014 Paris,14e Arrondissement,48.83273,2.32608
+2026-12-26T02:08:28+00:00,2026-12-26T02:04:28+00:00,FR*V75*EPX02*02*3,Disponible,available,7 Rue d'Alexandrie 75002 Paris,Paris centre,48.868008,2.3508835
+2026-12-26T02:08:28+00:00,2026-12-26T02:04:41+00:00,FR*V75*EPX06*02*6,Disponible,available,8 Rue Danton 75006 Paris,06e Arrondissement,48.85262,2.342107
+2026-12-26T02:08:28+00:00,2026-12-26T02:07:09+00:00,FR*V75*EPX11*17*3,Disponible,available,110 Boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.864063,2.3713984
+2026-12-26T02:08:28+00:00,2026-12-26T02:03:47+00:00,FR*V75*EPX20*10*1,Disponible,available,2 Rue des Couronnes 75020 Paris,20e Arrondissement,48.8692,2.3809
+2026-12-26T02:08:28+00:00,2026-12-26T02:08:25+00:00,FR*V75*EPX02*06*3,Occupé (en charge),occupied,24 Rue de la Paix 75002 Paris,Paris centre,48.869926,2.3320835
+2026-12-26T02:08:28+00:00,2026-12-26T02:07:24+00:00,FR*V75*EPX14*04*5,Occupé (en charge),occupied,10 Rue Castagnou 75014 Paris,14e Arrondissement,48.83273,2.32608
