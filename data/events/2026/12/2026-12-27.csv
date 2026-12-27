@@ -4011,3 +4011,15 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-27T14:36:43+00:00,2026-12-27T14:35:02+00:00,FR*V75*E9015*01*1,En maintenance,out_of_service,18 Avenue Emile Zola 75015 Paris,15e Arrondissement,48.846214,2.279884
 2026-12-27T14:36:43+00:00,2026-12-27T14:35:03+00:00,FR*V75*EPX08*15*6,Disponible,available,24 Rue de Liège 75008 Paris,08e Arrondissement,48.879597,2.3263307
 2026-12-27T14:36:43+00:00,2026-12-27T14:15:09+00:00,FR*V75*E9007*04*2,Inconnu,unknown,35 Rue du Bac 75007 Paris,07e Arrondissement,48.857124,2.327753
+2026-12-27T14:37:02+00:00,2026-12-27T12:25:46+00:00,FR*V75*EPX06*02*3,Occupé (en charge),occupied,8 Rue Danton 75006 Paris,06e Arrondissement,48.85262,2.342107
+2026-12-27T14:37:02+00:00,2026-12-27T13:56:33+00:00,FR*V75*EPX08*13*5,Disponible,available,38 Rue François 1er 75008 Paris,08e Arrondissement,48.86821,2.3046348
+2026-12-27T14:37:02+00:00,2026-12-27T14:35:16+00:00,FR*V75*EPX08*49*2*1,Disponible,available,11 rue d'Artois 75008 Paris,08e Arrondissement,48.87301,2.3077497
+2026-12-27T14:37:02+00:00,2026-12-27T14:35:47+00:00,FR*V75*EPX14*06*1,Disponible,available,23 Rue du Départ 75014 Paris,14e Arrondissement,48.842175,2.323305
+2026-12-27T14:37:02+00:00,2026-12-27T14:30:11+00:00,FR*V75*EPX19*06*1,Disponible,available,8 Rue Adolphe Mille 75019 Paris,19e Arrondissement,48.8886,2.3888
+2026-12-27T14:37:02+00:00,2026-12-27T03:30:10+00:00,FR*V75*EPX20*05*6,Disponible,available,158 Boulevard de Charonne 75020 Paris,20e Arrondissement,48.856915,2.3941433
+2026-12-27T14:37:02+00:00,2026-12-27T14:14:33+00:00,FR*V75*E9005*03*3,Occupé (en charge),occupied,34 Rue Saint-Jacques 75005 Paris,05e Arrondissement,48.850613,2.3453429
+2026-12-27T14:37:02+00:00,2026-12-27T12:42:04+00:00,FR*V75*E9014*03*2,Disponible,available,9 Boulevard Edgar Quinet 75014 Paris,14e Arrondissement,48.841198,2.323891
+2026-12-27T14:37:02+00:00,2026-12-27T14:34:51+00:00,FR*V75*EPX06*47*1*1,Occupé (en charge),occupied,39 rue Notre-Dame des Champs 75006 Paris,06e Arrondissement,48.844933,2.3292086
+2026-12-27T14:37:02+00:00,2026-12-27T03:30:10+00:00,FR*V75*EPX12*04*3,Occupé (en charge),occupied,251 Rue de Charenton 75012 Paris,12e Arrondissement,48.83641,2.3922555
+2026-12-27T14:37:02+00:00,2026-12-27T03:30:10+00:00,FR*V75*EPX20*13*6,Disponible,available,5 Rue Frédéric Loliée 75020 Paris,20e Arrondissement,48.8495,2.4062
+2026-12-27T14:37:02+00:00,2026-12-27T14:29:16+00:00,FR*V75*EPX15*13*1,Disponible,available,29 Rue Cotentin 75015 Paris,15e Arrondissement,48.838547,2.312675
