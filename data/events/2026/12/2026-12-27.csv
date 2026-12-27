@@ -887,3 +887,14 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-27T07:16:16+00:00,2026-12-27T07:12:52+00:00,FR*V75*EPX15*24*2,Occupé (en charge),occupied,139 Boulevard de Grenelle 75015 Paris,15e Arrondissement,48.8483,2.301
 2026-12-27T07:16:16+00:00,2026-12-27T07:13:19+00:00,FR*V75*EPX20*08*3,Disponible,available,24 Rue Monte Cristo 75020 Paris,20e Arrondissement,48.855225,2.3984911
 2026-12-27T07:16:16+00:00,2026-12-27T07:14:09+00:00,FR*V75*EPX15*14*5,Disponible,available,95 Rue des Morillons 75015 Paris,15e Arrondissement,48.831997,2.3048475
+2026-12-27T07:21:08+00:00,2026-12-27T07:16:29+00:00,FR*V75*EPX06*03*2,Disponible,available,2 Rue Mayet 75006 Paris,06e Arrondissement,48.84737,2.3182092
+2026-12-27T07:21:08+00:00,2026-12-27T07:19:52+00:00,FR*V75*EPX20*05*1,Disponible,available,158 Boulevard de Charonne 75020 Paris,20e Arrondissement,48.856915,2.3941433
+2026-12-27T07:21:08+00:00,2026-12-27T07:17:07+00:00,FR*V75*EPX20*01*4,Disponible,available,25 Rue de la Plaine 75020 Paris,20e Arrondissement,48.85006,2.4019644
+2026-12-27T07:21:08+00:00,2026-12-27T07:19:12+00:00,FR*V75*EPX14*06*4,Disponible,available,23 Rue du Départ 75014 Paris,14e Arrondissement,48.842175,2.323305
+2026-12-27T07:21:08+00:00,2026-12-27T07:19:48+00:00,FR*V75*E9012*08*1,Disponible,available,10 Rue Villiot 75012 Paris,12e Arrondissement,48.841206,2.3748827
+2026-12-27T07:21:08+00:00,2026-12-27T07:16:42+00:00,FR*V75*EPX15*21*6,Disponible,available,1 Rue Jean Sicard 75015 Paris,15e Arrondissement,48.8287,2.2989
+2026-12-27T07:21:08+00:00,2026-12-27T07:17:33+00:00,FR*V75*E9020*05*1,Disponible,available,104 Rue Louis Lumière 75020 Paris,20e Arrondissement,48.863766,2.41177
+2026-12-27T07:21:08+00:00,2026-12-27T07:18:47+00:00,FR*V75*EPX11*16*4,Disponible,available,1 Rue Roubo 75011 Paris,11e Arrondissement,48.849968,2.387246
+2026-12-27T07:21:08+00:00,2026-12-27T07:18:56+00:00,FR*V75*EPX05*05*7,Occupé (en charge),occupied,2 bis Rue Valette 75005 Paris,05e Arrondissement,48.848,2.3469365
+2026-12-27T07:21:08+00:00,2026-12-27T07:15:07+00:00,FR*V75*EPX15*29*5,Disponible,available,78 Avenue de Suffren 75015 Paris,15e Arrondissement,48.851833,2.2997985
+2026-12-27T07:21:08+00:00,2026-12-27T07:16:12+00:00,FR*V75*EPX15*04*4,En maintenance,out_of_service,19 Rue Leblanc 75015 Paris,15e Arrondissement,48.83984,2.273328
