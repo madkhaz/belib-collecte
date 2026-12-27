@@ -259,3 +259,11 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-27T01:17:24+00:00,2026-12-27T01:13:06+00:00,FR*V75*EPX15*27*2,Occupé (en charge),occupied,4 Rue Beaugrenelle 75015 Paris,15e Arrondissement,48.8479,2.2847
 2026-12-27T01:17:24+00:00,2026-12-27T01:15:05+00:00,FR*V75*EPX17*22*4,Disponible,available,28 Avenue de Niel 75017 Paris,17e Arrondissement,48.88103,2.2956283
 2026-12-27T01:17:24+00:00,2026-12-27T01:15:51+00:00,FR*V75*EPX16*16*2,Disponible,available,1 Avenue Georges Mandel 75016 Paris,16e Arrondissement,48.863,2.2858
+2026-12-27T01:22:16+00:00,2026-12-27T01:20:21+00:00,FR*V75*EPX02*02*3,En maintenance,out_of_service,7 Rue d'Alexandrie 75002 Paris,Paris centre,48.868008,2.3508835
+2026-12-27T01:22:16+00:00,2026-12-27T01:19:50+00:00,FR*V75*EPX06*02*6,Disponible,available,8 Rue Danton 75006 Paris,06e Arrondissement,48.85262,2.342107
+2026-12-27T01:22:16+00:00,2026-12-27T01:17:39+00:00,FR*V75*EPX16*04*1,Disponible,available,42 Rue Jean de la Fontaine 75016 Paris,16e Arrondissement,48.850998,2.2719011
+2026-12-27T01:22:16+00:00,2026-12-27T01:18:39+00:00,FR*V75*EPX15*18*5,Disponible,available,10 Rue de la Fédération 75015 Paris,15e Arrondissement,48.85482,2.2904053
+2026-12-27T01:22:16+00:00,2026-12-27T01:19:22+00:00,FR*V75*EPX20*03*1,Occupé (en charge),occupied,14 Rue Sorbier 75020 Paris,20e Arrondissement,48.86732,2.3906963
+2026-12-27T01:22:16+00:00,2026-12-27T01:20:36+00:00,FR*V75*EPX08*14*4,Occupé (en charge),occupied,44 Avenue George V 75008 Paris,08e Arrondissement,48.87057,2.301121
+2026-12-27T01:22:16+00:00,2026-12-27T01:20:09+00:00,FR*V75*EPX15*27*2,En maintenance,out_of_service,4 Rue Beaugrenelle 75015 Paris,15e Arrondissement,48.8479,2.2847
+2026-12-27T01:22:16+00:00,2026-12-27T01:18:57+00:00,FR*V75*EPX14*14*2,Disponible,available,8 Avenue de la Porte de Montrouge 75014 Paris,14e Arrondissement,48.82306,2.322823
