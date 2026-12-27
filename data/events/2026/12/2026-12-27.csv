@@ -363,3 +363,7 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-27T02:12:57+00:00,2026-12-27T02:09:02+00:00,FR*V75*EPX20*13*5,Occupé (en charge),occupied,5 Rue Frédéric Loliée 75020 Paris,20e Arrondissement,48.8495,2.4062
 2026-12-27T02:12:57+00:00,2026-12-27T02:09:38+00:00,FR*V75*EPX20*12*1,Occupé (en charge),occupied,52 Boulevard de Charonne 75020 Paris,20e Arrondissement,48.8519,2.3982
 2026-12-27T02:12:57+00:00,2026-12-27T02:10:33+00:00,FR*V75*EPX12*10*6,Disponible,available,1 Avenue Émile Laurent 75012 Paris,12e Arrondissement,48.84071,2.409631
+2026-12-27T02:17:49+00:00,2026-12-27T02:13:15+00:00,FR*V75*EPX08*14*5,Disponible,available,44 Avenue George V 75008 Paris,08e Arrondissement,48.87057,2.301121
+2026-12-27T02:17:49+00:00,2026-12-27T02:13:20+00:00,FR*V75*EPX04*01*3,Disponible,available,23 Quai aux Fleurs 75004 Paris,Paris centre,48.854847,2.3505278
+2026-12-27T02:17:49+00:00,2026-12-27T02:14:34+00:00,FR*V75*EPX14*06*4,Occupé (en charge),occupied,23 Rue du Départ 75014 Paris,14e Arrondissement,48.842175,2.323305
+2026-12-27T02:17:49+00:00,2026-12-27T02:13:41+00:00,FR*V75*EPX12*14*4,Disponible,available,7 boulevard de Picpus 75012 Paris,12e Arrondissement,48.840687,2.400428
