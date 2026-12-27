@@ -7792,3 +7792,5 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-27T22:28:26+00:00,2026-12-27T22:23:48+00:00,FR*V75*EPX11*06*6,Occupé (en charge),occupied,63 Boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.86023,2.3719914
 2026-12-27T22:28:26+00:00,2026-12-27T22:26:56+00:00,FR*V75*EPX17*23*2,Occupé (en charge),occupied,28 Avenue de la Porte de Villiers 75017 Paris,17e Arrondissement,48.885426,2.2849722
 2026-12-27T22:28:26+00:00,2026-12-27T22:25:42+00:00,FR*V75*EPX17*02*6,Disponible,available,12 Place du Général Koënig 75017 Paris,17e Arrondissement,48.88112,2.284095
+2026-12-27T22:28:43+00:00,2026-12-27T19:24:30+00:00,FR*V75*EPX12*06*2,Occupé (en charge),occupied,94 Avenue de Saint-Mandé 75012 Paris,12e Arrondissement,48.8444,2.407044
+2026-12-27T22:28:43+00:00,2026-12-27T18:44:35+00:00,FR*V75*EPX16*24*2,Occupé (en charge),occupied,51 Avenue Raymond Poincaré 75016 Paris,16e Arrondissement,48.86697,2.2858796
