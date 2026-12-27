@@ -622,3 +622,11 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-27T05:25:13+00:00,2026-12-27T05:23:43+00:00,FR*V75*EPX20*07*2,Disponible,available,142 Rue de Bagnolet 75020 Paris,20e Arrondissement,48.86143,2.4056437
 2026-12-27T05:25:13+00:00,2026-12-27T05:24:12+00:00,FR*V75*EPX13*02*7,Disponible,available,131 Rue de Chevaleret 75013 Paris,13e Arrondissement,48.83186,2.372548
 2026-12-27T05:25:13+00:00,2026-12-27T05:22:10+00:00,FR*V75*EPX07*13*5,Disponible,available,152 Rue de Grenelle 75007 Paris,07e Arrondissement,48.85806,2.310588
+2026-12-27T05:30:06+00:00,2026-12-27T05:29:15+00:00,FR*V75*EPX16*25*2,Disponible,available,2 Rue Pétrarque 75016 Paris,16e Arrondissement,48.861294,2.28423
+2026-12-27T05:30:06+00:00,2026-12-27T05:27:01+00:00,FR*V75*EPX17*06*1,Disponible,available,1 Rue Navier 75017 Paris,18e Arrondissement,48.8955,2.3283
+2026-12-27T05:30:06+00:00,2026-12-27T05:29:24+00:00,FR*V75*EPX09*11*2,En maintenance,out_of_service,12 Rue Milton 75009 Paris,09e Arrondissement,48.87772,2.3409176
+2026-12-27T05:30:06+00:00,2026-12-27T05:29:34+00:00,FR*V75*EPX08*07*1,Occupé (en charge),occupied,73 Rue de Rome 75008 Paris,08e Arrondissement,48.881832,2.32056
+2026-12-27T05:30:06+00:00,2026-12-27T05:27:23+00:00,FR*V75*EPX16*39*4*1,Disponible,available,89 Av.Kléber 75016 Paris,16e Arrondissement,48.86408,2.2883
+2026-12-27T05:30:06+00:00,2026-12-27T05:27:40+00:00,FR*V75*EPX13*20*3,Occupé (en charge),occupied,10 Rue du Docteur Leray 75013 Paris,13e Arrondissement,48.82325,2.354296
+2026-12-27T05:30:06+00:00,2026-12-27T05:09:42+00:00,FR*V75*EPX20*11*1,En maintenance,out_of_service,117 Rue de Lagny 75020 Paris,20e Arrondissement,48.8492,2.4133
+2026-12-27T05:30:06+00:00,2026-12-27T05:28:52+00:00,FR*V75*EPX14*04*6,Disponible,available,10 Rue Castagnou 75014 Paris,14e Arrondissement,48.83273,2.32608
