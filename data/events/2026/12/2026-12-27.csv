@@ -667,3 +667,11 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-27T05:49:35+00:00,2026-12-27T05:46:17+00:00,FR*V75*EPX13*06*3,Disponible,available,12 Rue Darmesteter 75013 Paris,13e Arrondissement,48.82315,2.3753989
 2026-12-27T05:49:35+00:00,2026-12-27T05:48:11+00:00,FR*V75*EPX15*02*1,Disponible,available,56 Rue Lacordaire 75015 Paris,15e Arrondissement,48.841404,2.28136
 2026-12-27T05:49:35+00:00,2026-12-27T05:43:53+00:00,FR*V75*EPX15*27*1,Occupé (en charge),occupied,4 Rue Beaugrenelle 75015 Paris,15e Arrondissement,48.8479,2.2847
+2026-12-27T05:57:44+00:00,2026-12-27T05:56:46+00:00,FR*V75*EPX06*03*2,Occupé (en charge),occupied,2 Rue Mayet 75006 Paris,06e Arrondissement,48.84737,2.3182092
+2026-12-27T05:57:44+00:00,2026-12-27T05:50:33+00:00,FR*V75*EPX04*09*5,En maintenance,out_of_service,2 Rue Neuve Saint-Pierre 75004 Paris,Paris centre,48.853573,2.363958
+2026-12-27T05:57:44+00:00,2026-12-27T05:51:16+00:00,FR*V75*EPX13*27*4,Disponible,available,189 Rue Tolbiac 75013 Paris,13e Arrondissement,48.82583,2.35127
+2026-12-27T05:57:44+00:00,2026-12-27T05:54:47+00:00,FR*V75*EPX06*02*6,Disponible,available,8 Rue Danton 75006 Paris,06e Arrondissement,48.85262,2.342107
+2026-12-27T05:57:44+00:00,2026-12-27T05:51:26+00:00,FR*V75*EPX13*02*2,Disponible,available,131 Rue de Chevaleret 75013 Paris,13e Arrondissement,48.83186,2.372548
+2026-12-27T05:57:44+00:00,2026-12-27T05:53:59+00:00,FR*V75*EPX11*12*6,Disponible,available,125 Bis Avenue Parmentier 75011 Paris,11e Arrondissement,48.86908,2.371679
+2026-12-27T05:57:44+00:00,2026-12-27T05:52:15+00:00,FR*V75*EPX09*03*3,En maintenance,out_of_service,28 Rue d'Aumale 75009 Paris,09e Arrondissement,48.878643,2.3347774
+2026-12-27T05:57:44+00:00,2026-12-27T05:52:41+00:00,FR*V75*EPX07*06*3,Occupé (en charge),occupied,5 Rue de Bellechasse 75007 Paris,07e Arrondissement,48.85988,2.3245049
