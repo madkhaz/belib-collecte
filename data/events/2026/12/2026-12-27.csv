@@ -898,3 +898,26 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-27T07:21:08+00:00,2026-12-27T07:18:56+00:00,FR*V75*EPX05*05*7,Occupé (en charge),occupied,2 bis Rue Valette 75005 Paris,05e Arrondissement,48.848,2.3469365
 2026-12-27T07:21:08+00:00,2026-12-27T07:15:07+00:00,FR*V75*EPX15*29*5,Disponible,available,78 Avenue de Suffren 75015 Paris,15e Arrondissement,48.851833,2.2997985
 2026-12-27T07:21:08+00:00,2026-12-27T07:16:12+00:00,FR*V75*EPX15*04*4,En maintenance,out_of_service,19 Rue Leblanc 75015 Paris,15e Arrondissement,48.83984,2.273328
+2026-12-27T07:26:00+00:00,2026-12-27T07:22:30+00:00,FR*V75*EPX04*06*5,Occupé (en charge),occupied,8 Quai du Marché Neuf 75004 Paris,Paris centre,48.8542,2.345341
+2026-12-27T07:26:00+00:00,2026-12-27T07:21:45+00:00,FR*V75*EPX15*27*5,Occupé (en charge),occupied,4 Rue Beaugrenelle 75015 Paris,15e Arrondissement,48.8479,2.2847
+2026-12-27T07:26:00+00:00,2026-12-27T07:08:15+00:00,FR*V75*EPX20*11*5,En maintenance,out_of_service,117 Rue de Lagny 75020 Paris,20e Arrondissement,48.8492,2.4133
+2026-12-27T07:26:00+00:00,2026-12-27T07:23:12+00:00,FR*V75*EPX16*05*2,Disponible,available,112 Avenue de Versailles 75016 Paris,16e Arrondissement,48.843792,2.2698932
+2026-12-27T07:26:00+00:00,2026-12-27T07:24:05+00:00,FR*V75*EPX13*02*2,En maintenance,out_of_service,131 Rue de Chevaleret 75013 Paris,13e Arrondissement,48.83186,2.372548
+2026-12-27T07:26:00+00:00,2026-12-27T07:08:57+00:00,FR*V75*EPX20*11*4,En maintenance,out_of_service,117 Rue de Lagny 75020 Paris,20e Arrondissement,48.8492,2.4133
+2026-12-27T07:26:00+00:00,2026-12-27T07:08:32+00:00,FR*V75*EPX20*11*2,En maintenance,out_of_service,117 Rue de Lagny 75020 Paris,20e Arrondissement,48.8492,2.4133
+2026-12-27T07:26:00+00:00,2026-12-27T07:25:17+00:00,FR*V75*EPX17*18*5,Occupé (en charge),occupied,77 Avenue de Wagram 75017 Paris,17e Arrondissement,48.88003,2.2995074
+2026-12-27T07:26:00+00:00,2026-12-27T07:22:44+00:00,FR*V75*EPX17*13*4,Disponible,available,181 quater Avenue de Clichy 75017 Paris,17e Arrondissement,48.8935,2.3148
+2026-12-27T07:26:00+00:00,2026-12-27T07:24:53+00:00,FR*V75*EPX11*06*2,En maintenance,out_of_service,63 Boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.86023,2.3719914
+2026-12-27T07:26:00+00:00,2026-12-27T07:22:10+00:00,FR*V75*EPX05*01*4,Occupé (en charge),occupied,21 Quai de la Tournelle 75005 Paris,05e Arrondissement,48.850033,2.354431
+2026-12-27T07:26:00+00:00,2026-12-27T07:24:56+00:00,FR*V75*EPX13*18*6,Occupé (en charge),occupied,143 boulevard Vincent Auriol 75013 Paris,13e Arrondissement,48.832825,2.36241
+2026-12-27T07:26:00+00:00,2026-12-27T07:22:10+00:00,FR*V75*EPX12*11*5,Disponible,available,3 Rue Henard 75012 Paris,12e Arrondissement,48.84154,2.389211
+2026-12-27T07:26:00+00:00,2026-12-27T07:23:20+00:00,FR*V75*EPX12*06*5,Disponible,available,94 Avenue de Saint-Mandé 75012 Paris,12e Arrondissement,48.8444,2.407044
+2026-12-27T07:26:00+00:00,2026-12-27T07:20:48+00:00,FR*V75*EPX20*10*2,Disponible,available,2 Rue des Couronnes 75020 Paris,20e Arrondissement,48.8692,2.3809
+2026-12-27T07:26:00+00:00,2026-12-27T07:22:50+00:00,FR*V75*EPX16*24*3,Disponible,available,51 Avenue Raymond Poincaré 75016 Paris,16e Arrondissement,48.86697,2.2858796
+2026-12-27T07:26:00+00:00,2026-12-27T07:21:57+00:00,FR*V75*EPX17*13*1,Occupé (en charge),occupied,181 quater Avenue de Clichy 75017 Paris,17e Arrondissement,48.8935,2.3148
+2026-12-27T07:26:00+00:00,2026-12-27T07:20:25+00:00,FR*V75*EPX15*31*6,Disponible,available,44 Rue Sébastien Mercier 75015 Paris,15e Arrondissement,48.84391,2.279693
+2026-12-27T07:26:00+00:00,2026-12-27T07:08:17+00:00,FR*V75*EPX20*11*3,En maintenance,out_of_service,117 Rue de Lagny 75020 Paris,20e Arrondissement,48.8492,2.4133
+2026-12-27T07:26:00+00:00,2026-12-27T07:07:08+00:00,FR*V75*EPX20*11*1,En maintenance,out_of_service,117 Rue de Lagny 75020 Paris,20e Arrondissement,48.8492,2.4133
+2026-12-27T07:26:00+00:00,2026-12-27T07:20:26+00:00,FR*V75*EPX19*11*3,Occupé (en charge),occupied,82 Rue de Crimée 75019 Paris,19e Arrondissement,48.8824,2.3866
+2026-12-27T07:26:00+00:00,2026-12-27T07:24:27+00:00,FR*V75*EPX17*22*5,Disponible,available,28 Avenue de Niel 75017 Paris,17e Arrondissement,48.88103,2.2956283
+2026-12-27T07:26:00+00:00,2026-12-27T07:24:30+00:00,FR*V75*EPX16*08*5,Disponible,available,14 Avenue Théophile Gauthier 75016 Paris,16e Arrondissement,48.850754,2.2739246
