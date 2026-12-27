@@ -707,3 +707,16 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-27T06:17:13+00:00,2026-12-27T06:13:42+00:00,FR*V75*EPX11*01*4,Disponible,available,155 Avenue Ledru Rollin 75011 Paris,11e Arrondissement,48.855328,2.378338
 2026-12-27T06:17:13+00:00,2026-12-27T06:12:12+00:00,FR*V75*EPX16*42*4*1,Occupé (en charge),occupied,5-7 Boulevard Murat 75016 Paris,16e Arrondissement,48.847607,2.2590032
 2026-12-27T06:17:13+00:00,2026-12-27T06:13:30+00:00,FR*V75*EPX17*23*4,Disponible,available,28 Avenue de la Porte de Villiers 75017 Paris,17e Arrondissement,48.885426,2.2849722
+2026-12-27T06:22:05+00:00,2026-12-27T06:20:40+00:00,FR*V75*EPX19*09*5,Disponible,available,16 Rue de Botzaris 75019 Paris,19e Arrondissement,48.8769,2.3812
+2026-12-27T06:22:05+00:00,2026-12-27T06:19:49+00:00,FR*V75*EPX13*12*3,Disponible,available,12 Rue Gouthière 75013 Paris,13e Arrondissement,48.820423,2.3512075
+2026-12-27T06:22:05+00:00,2026-12-27T06:19:20+00:00,FR*V75*EPX15*18*4,Disponible,available,10 Rue de la Fédération 75015 Paris,15e Arrondissement,48.85482,2.2904053
+2026-12-27T06:22:05+00:00,2026-12-27T06:19:19+00:00,FR*V75*EPX12*15*4,En maintenance,out_of_service,26 Rue Claude Decaen 75012 Paris,12e Arrondissement,48.83519,2.4002905
+2026-12-27T06:22:05+00:00,2026-12-27T06:21:34+00:00,FR*V75*EPX15*18*3,Occupé (en charge),occupied,10 Rue de la Fédération 75015 Paris,15e Arrondissement,48.85482,2.2904053
+2026-12-27T06:22:05+00:00,2026-12-27T06:21:42+00:00,FR*V75*EPX12*11*6,Occupé (en charge),occupied,3 Rue Henard 75012 Paris,12e Arrondissement,48.84154,2.389211
+2026-12-27T06:22:05+00:00,2026-12-27T06:21:09+00:00,FR*V75*EPX13*06*3,En maintenance,out_of_service,12 Rue Darmesteter 75013 Paris,13e Arrondissement,48.82315,2.3753989
+2026-12-27T06:22:05+00:00,2026-12-27T06:18:34+00:00,FR*V75*EPX20*16*3,Disponible,available,16 Rue du Télégraphe 75020 Paris,20e Arrondissement,48.87233,2.39951
+2026-12-27T06:22:05+00:00,2026-12-27T06:19:33+00:00,FR*V75*EPX12*15*5,Disponible,available,26 Rue Claude Decaen 75012 Paris,12e Arrondissement,48.83519,2.4002905
+2026-12-27T06:22:05+00:00,2026-12-27T06:18:02+00:00,FR*V75*EPX12*10*6,Occupé (en charge),occupied,1 Avenue Émile Laurent 75012 Paris,12e Arrondissement,48.84071,2.409631
+2026-12-27T06:22:05+00:00,2026-12-27T06:21:03+00:00,FR*V75*EPX15*34*5,Disponible,available,67 Rue Mademoiselle 75015 Paris,15e Arrondissement,48.84348,2.2994812
+2026-12-27T06:22:05+00:00,2026-12-27T06:18:04+00:00,FR*V75*EPX17*19*2,Disponible,available,19 Rue Brémontier 75017 Paris,17e Arrondissement,48.884953,2.3035011
+2026-12-27T06:22:05+00:00,2026-12-27T06:21:31+00:00,FR*V75*EPX17*02*6,Disponible,available,12 Place du Général Koënig 75017 Paris,17e Arrondissement,48.88112,2.284095
