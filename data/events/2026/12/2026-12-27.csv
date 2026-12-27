@@ -613,3 +613,12 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-27T05:20:21+00:00,2026-12-27T05:16:44+00:00,FR*V75*E9012*08*1,Occupé (en charge),occupied,10 Rue Villiot 75012 Paris,12e Arrondissement,48.841206,2.3748827
 2026-12-27T05:20:21+00:00,2026-12-27T05:14:08+00:00,FR*V75*EPX10*05*5,En maintenance,out_of_service,31 Rue Beaurepaire 75010 Paris,10e Arrondissement,48.87119,2.364206
 2026-12-27T05:20:21+00:00,2026-12-27T05:19:20+00:00,FR*V75*EPX20*06*5,Disponible,available,44 Rue des Couronnes 75020 Paris,20e Arrondissement,48.869877,2.3833184
+2026-12-27T05:25:13+00:00,2026-12-27T05:23:18+00:00,FR*V75*EPX20*09*6,Disponible,available,6 Rue Guébriant 75020 Paris,20e Arrondissement,48.8731,2.4092
+2026-12-27T05:25:13+00:00,2026-12-27T05:24:13+00:00,FR*V75*EPX12*06*1,Disponible,available,94 Avenue de Saint-Mandé 75012 Paris,12e Arrondissement,48.8444,2.407044
+2026-12-27T05:25:13+00:00,2026-12-27T05:23:36+00:00,FR*V75*EPX20*15*4,Disponible,available,356 Rue des Pyrénées 75020 Paris,20e Arrondissement,48.87387,2.3864658
+2026-12-27T05:25:13+00:00,2026-12-27T05:20:35+00:00,FR*V75*EPX13*13*6,Disponible,available,24 Rue Vulpian 75013 Paris,13e Arrondissement,48.83105,2.3460584
+2026-12-27T05:25:13+00:00,2026-12-27T05:22:00+00:00,FR*V75*EPX02*03*1,Occupé (en charge),occupied,43 Rue Vivienne 75002 Paris,Paris centre,48.870564,2.3408933
+2026-12-27T05:25:13+00:00,2026-12-27T05:21:01+00:00,FR*V75*EPX08*14*4,Disponible,available,44 Avenue George V 75008 Paris,08e Arrondissement,48.87057,2.301121
+2026-12-27T05:25:13+00:00,2026-12-27T05:23:43+00:00,FR*V75*EPX20*07*2,Disponible,available,142 Rue de Bagnolet 75020 Paris,20e Arrondissement,48.86143,2.4056437
+2026-12-27T05:25:13+00:00,2026-12-27T05:24:12+00:00,FR*V75*EPX13*02*7,Disponible,available,131 Rue de Chevaleret 75013 Paris,13e Arrondissement,48.83186,2.372548
+2026-12-27T05:25:13+00:00,2026-12-27T05:22:10+00:00,FR*V75*EPX07*13*5,Disponible,available,152 Rue de Grenelle 75007 Paris,07e Arrondissement,48.85806,2.310588
