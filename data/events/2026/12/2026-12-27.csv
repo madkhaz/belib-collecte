@@ -443,3 +443,5 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-27T03:04:27+00:00,2026-12-27T03:01:49+00:00,FR*V75*EPX17*05*2,Disponible,available,66 Rue de la Jonquière 75017 Paris,17e Arrondissement,48.894165,2.3211582
 2026-12-27T03:04:27+00:00,2026-12-27T03:01:12+00:00,FR*V75*EPX12*04*3,Occupé (en charge),occupied,251 Rue de Charenton 75012 Paris,12e Arrondissement,48.83641,2.3922555
 2026-12-27T03:04:27+00:00,2026-12-27T02:58:50+00:00,FR*V75*EPX20*11*1,Disponible,available,117 Rue de Lagny 75020 Paris,20e Arrondissement,48.8492,2.4133
+2026-12-27T03:09:19+00:00,2026-12-27T03:04:17+00:00,FR*V75*EPX15*36*5,Occupé (en charge),occupied,41 Boulevard Pasteur 75015 Paris,15e Arrondissement,48.842644,2.313266
+2026-12-27T03:09:19+00:00,2026-12-27T03:06:44+00:00,FR*V75*EPX13*02*2,En maintenance,out_of_service,131 Rue de Chevaleret 75013 Paris,13e Arrondissement,48.83186,2.372548
