@@ -7990,3 +7990,11 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-27T23:22:38+00:00,2026-12-27T23:19:24+00:00,FR*V75*EPX09*08*1,En maintenance,out_of_service,31 boulevard Rochechouart 75009 Paris,09e Arrondissement,48.882973,2.345487
 2026-12-27T23:22:38+00:00,2026-12-27T23:15:54+00:00,FR*V75*EPX05*01*3,Disponible,available,21 Quai de la Tournelle 75005 Paris,05e Arrondissement,48.850033,2.354431
 2026-12-27T23:22:38+00:00,2026-12-27T23:19:23+00:00,FR*V75*EPX08*08*4,Disponible,available,9 Boulevard des Batignolles 75008 Paris,08e Arrondissement,48.883015,2.325922
+2026-12-27T23:27:30+00:00,2026-12-27T23:23:51+00:00,FR*V75*EPX19*06*6,Disponible,available,8 Rue Adolphe Mille 75019 Paris,19e Arrondissement,48.8886,2.3888
+2026-12-27T23:27:30+00:00,2026-12-27T23:22:40+00:00,FR*V75*E9004*02*1,Disponible,available,44 Quai Henri IV 75004 Paris,Paris centre,48.85023,2.3615763
+2026-12-27T23:27:30+00:00,2026-12-27T23:22:47+00:00,FR*V75*EPX15*18*2,Disponible,available,10 Rue de la Fédération 75015 Paris,15e Arrondissement,48.85482,2.2904053
+2026-12-27T23:27:30+00:00,2026-12-27T23:23:14+00:00,FR*V75*EPX18*18*1,Occupé (en charge),occupied,65 Rue Ordener 75018 Paris,18e Arrondissement,48.891403,2.3505678
+2026-12-27T23:27:30+00:00,2026-12-27T23:24:16+00:00,FR*V75*EPX11*18*3,Disponible,available,105 avenue de la République 75011 Paris,11e Arrondissement,48.86322,2.3862243
+2026-12-27T23:27:30+00:00,2026-12-27T23:24:53+00:00,FR*V75*EPX11*06*2,Occupé (en charge),occupied,63 Boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.86023,2.3719914
+2026-12-27T23:27:30+00:00,2026-12-27T23:24:57+00:00,FR*V75*EPX08*09*6,Occupé (en charge),occupied,7 Rue Francois 1er 75008 Paris,08e Arrondissement,48.865772,2.308419
+2026-12-27T23:27:30+00:00,2026-12-27T23:22:54+00:00,FR*V75*EPX13*11*2,Disponible,available,24 Rue des Frigos 75013 Paris,13e Arrondissement,48.83171,2.379246
