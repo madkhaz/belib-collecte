@@ -876,3 +876,14 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-27T07:11:24+00:00,2026-12-27T07:07:48+00:00,FR*V75*EPX08*16*5,Disponible,available,12 Avenue de Messine 75008 Paris,08e Arrondissement,48.87593,2.314194
 2026-12-27T07:11:24+00:00,2026-12-27T07:08:35+00:00,FR*V75*EPX15*34*5,Occupé (en charge),occupied,67 Rue Mademoiselle 75015 Paris,15e Arrondissement,48.84348,2.2994812
 2026-12-27T07:11:24+00:00,2026-12-27T07:09:51+00:00,FR*V75*EPX14*05*6,Disponible,available,1 Rue Boulard 75014 Paris,14e Arrondissement,48.834854,2.3297832
+2026-12-27T07:16:16+00:00,2026-12-27T07:13:19+00:00,FR*V75*EPX14*04*4,Disponible,available,10 Rue Castagnou 75014 Paris,14e Arrondissement,48.83273,2.32608
+2026-12-27T07:16:16+00:00,2026-12-27T07:13:51+00:00,FR*V75*EPX02*05*1,Occupé (en charge),occupied,36 Rue Etienne Marcel 75002 Paris,Paris centre,48.86502,2.344388
+2026-12-27T07:16:16+00:00,2026-12-27T07:12:27+00:00,FR*V75*E9005*01*1,Disponible,available,17 Place du Panthéon 75005 Paris,05e Arrondissement,48.845715,2.345032
+2026-12-27T07:16:16+00:00,2026-12-27T07:12:25+00:00,FR*V75*EPX19*06*1,Disponible,available,8 Rue Adolphe Mille 75019 Paris,19e Arrondissement,48.8886,2.3888
+2026-12-27T07:16:16+00:00,2026-12-27T07:14:26+00:00,FR*V75*EPX03*02*1,En maintenance,out_of_service,17 Place de la République 75003 Paris,Paris centre,48.86745,2.3630073
+2026-12-27T07:16:16+00:00,2026-12-27T07:11:25+00:00,FR*V75*EPX16*32*4,Disponible,available,5 Rue du Lieutenant-Colonel Déport 75016 Paris,16e Arrondissement,48.83897,2.255749
+2026-12-27T07:16:16+00:00,2026-12-27T07:11:16+00:00,FR*V75*EPX20*15*4,Disponible,available,356 Rue des Pyrénées 75020 Paris,20e Arrondissement,48.87387,2.3864658
+2026-12-27T07:16:16+00:00,2026-12-27T07:13:21+00:00,FR*V75*EPX06*02*6,Disponible,available,8 Rue Danton 75006 Paris,06e Arrondissement,48.85262,2.342107
+2026-12-27T07:16:16+00:00,2026-12-27T07:12:52+00:00,FR*V75*EPX15*24*2,Occupé (en charge),occupied,139 Boulevard de Grenelle 75015 Paris,15e Arrondissement,48.8483,2.301
+2026-12-27T07:16:16+00:00,2026-12-27T07:13:19+00:00,FR*V75*EPX20*08*3,Disponible,available,24 Rue Monte Cristo 75020 Paris,20e Arrondissement,48.855225,2.3984911
+2026-12-27T07:16:16+00:00,2026-12-27T07:14:09+00:00,FR*V75*EPX15*14*5,Disponible,available,95 Rue des Morillons 75015 Paris,15e Arrondissement,48.831997,2.3048475
