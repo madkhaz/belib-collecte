@@ -1267,3 +1267,16 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-27T08:58:39+00:00,2026-12-27T08:56:25+00:00,FR*V75*EPX16*18*6,Occupé (en charge),occupied,157 Boulevard Murat 75016 Paris,16e Arrondissement,48.8379,2.2628
 2026-12-27T08:58:39+00:00,2026-12-27T08:53:38+00:00,FR*V75*EPX15*17*5,Disponible,available,112 Avenue de Suffren 75015 Paris,15e Arrondissement,48.848923,2.3045475
 2026-12-27T08:58:39+00:00,2026-12-27T08:57:09+00:00,FR*V75*EPX15*17*6,Occupé (en charge),occupied,112 Avenue de Suffren 75015 Paris,15e Arrondissement,48.848923,2.3045475
+2026-12-27T09:03:32+00:00,2026-12-27T08:59:01+00:00,FR*V75*EPX01*05*4,Disponible,available,4 Rue des Croix des Petits Champs 75001 Paris,Paris centre,48.862465,2.3393006
+2026-12-27T09:03:32+00:00,2026-12-27T09:00:31+00:00,FR*V75*EPX05*07*2,Occupé (en charge),occupied,1 Rue Dante 75005 Paris,05e Arrondissement,48.851387,2.3472476
+2026-12-27T09:03:32+00:00,2026-12-27T09:00:57+00:00,FR*V75*EPX17*02*2,Disponible,available,12 Place du Général Koënig 75017 Paris,17e Arrondissement,48.88112,2.284095
+2026-12-27T09:03:32+00:00,2026-12-27T09:01:46+00:00,FR*V75*EPX17*20*1,Occupé (en charge),occupied,28 Avenue Carnot 75017 Paris,17e Arrondissement,48.87683,2.2928
+2026-12-27T09:03:32+00:00,2026-12-27T09:02:42+00:00,FR*V75*EPX07*17*3,Disponible,available,188 boulevard Saint -Germain 75007 Paris,07e Arrondissement,48.85461,2.329982
+2026-12-27T09:03:32+00:00,2026-12-27T09:00:45+00:00,FR*V75*EPX05*08*5,Disponible,available,66 Rue Gay-Lussac 75005 Paris,05e Arrondissement,48.842007,2.3430684
+2026-12-27T09:03:32+00:00,2026-12-27T08:58:54+00:00,FR*V75*EPX14*08*1,Occupé (en charge),occupied,2 Boulevard Edgar Quinet 75014 Paris,14e Arrondissement,48.83951,2.3301675
+2026-12-27T09:03:32+00:00,2026-12-27T08:59:17+00:00,FR*V75*EPX11*10*3,Occupé (en charge),occupied,36 Rue Saint-Maur 75011 Paris,11e Arrondissement,48.861534,2.3809278
+2026-12-27T09:03:32+00:00,2026-12-27T08:11:26+00:00,FR*V75*E9016*03*1,Inconnu,unknown,101 Avenue Henri Martin 75016 Paris,16e Arrondissement,48.8636,2.27153
+2026-12-27T09:03:32+00:00,2026-12-27T09:02:24+00:00,FR*V75*EPX16*01*3,Occupé (en charge),occupied,16 Rue Molitor 75016 Paris,16e Arrondissement,48.845284,2.2640333
+2026-12-27T09:03:32+00:00,2026-12-27T09:01:07+00:00,FR*V75*EPX14*10*1,Occupé (en charge),occupied,66 Rue Henri Barbusse 75014 Paris,14e Arrondissement,48.83912,2.337229
+2026-12-27T09:03:32+00:00,2026-12-27T08:59:02+00:00,FR*V75*EPX07*12*6,Occupé (en charge),occupied,6 place du Président Mithouard 75007 Paris,07e Arrondissement,48.851284,2.312916
+2026-12-27T09:03:32+00:00,2026-12-27T08:59:33+00:00,FR*V75*EPX12*19*2,Disponible,available,7 rue Abel 75012 PARIS,12e Arrondissement,48.846645,2.3747718
