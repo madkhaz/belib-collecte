@@ -7287,3 +7287,29 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-27T21:00:05+00:00,2026-12-27T20:59:22+00:00,FR*V75*EPX13*02*1,Disponible,available,131 Rue de Chevaleret 75013 Paris,13e Arrondissement,48.83186,2.372548
 2026-12-27T21:00:05+00:00,2026-12-27T20:54:08+00:00,FR*V75*EPX08*15*6,Occupé (en charge),occupied,24 Rue de Liège 75008 Paris,08e Arrondissement,48.879597,2.3263307
 2026-12-27T21:00:05+00:00,2026-12-27T20:58:10+00:00,FR*V75*E9013*05*3,Disponible,available,145 Rue de Tolbiac 75013 Paris,13e Arrondissement,48.82604,2.358146
+2026-12-27T21:04:58+00:00,2026-12-27T21:04:29+00:00,FR*V75*EPX19*09*5,Disponible,available,16 Rue de Botzaris 75019 Paris,19e Arrondissement,48.8769,2.3812
+2026-12-27T21:04:58+00:00,2026-12-27T21:00:00+00:00,FR*V75*EPX05*07*3,Occupé (en charge),occupied,1 Rue Dante 75005 Paris,05e Arrondissement,48.851387,2.3472476
+2026-12-27T21:04:58+00:00,2026-12-27T21:01:29+00:00,FR*V75*EPX13*16*4,Occupé (en charge),occupied,147 Rue de Tolbiac 75013 Paris,13e Arrondissement,48.826084,2.358049
+2026-12-27T21:04:58+00:00,2026-12-27T21:02:57+00:00,FR*V75*EPX08*49*2*1,Occupé (en charge),occupied,11 rue d'Artois 75008 Paris,08e Arrondissement,48.87301,2.3077497
+2026-12-27T21:04:58+00:00,2026-12-27T21:03:19+00:00,FR*V75*EPX19*03*6,Disponible,available,1 Rue Jacques Duchesne 75019 Paris,19e Arrondissement,48.898933,2.3740363
+2026-12-27T21:04:58+00:00,2026-12-27T21:03:29+00:00,FR*V75*EPX12*16*4,Disponible,available,7 Rue de Pommard 75012 Paris,12e Arrondissement,48.835518,2.3850355
+2026-12-27T21:04:58+00:00,2026-12-27T21:01:49+00:00,FR*V75*EPX08*12*2,Disponible,available,10 Rue de Berri 75008 Paris,08e Arrondissement,48.872448,2.3041663
+2026-12-27T21:04:58+00:00,2026-12-27T21:01:22+00:00,FR*V75*EPX15*10*3,Disponible,available,26 Place Etienne Pernet 75015 Paris,15e Arrondissement,48.842594,2.2920513
+2026-12-27T21:04:58+00:00,2026-12-27T21:00:44+00:00,FR*V75*EPX05*04*1,Occupé (en charge),occupied,99 Rue Monge 75005 Paris,05e Arrondissement,48.84116,2.352454
+2026-12-27T21:04:58+00:00,2026-12-27T21:02:46+00:00,FR*V75*EPX17*05*2,En maintenance,out_of_service,66 Rue de la Jonquière 75017 Paris,17e Arrondissement,48.894165,2.3211582
+2026-12-27T21:04:58+00:00,2026-12-27T21:03:33+00:00,FR*V75*EPX09*03*3,Occupé (en charge),occupied,28 Rue d'Aumale 75009 Paris,09e Arrondissement,48.878643,2.3347774
+2026-12-27T21:04:58+00:00,2026-12-27T20:59:34+00:00,FR*V75*EPX08*12*6,Disponible,available,10 Rue de Berri 75008 Paris,08e Arrondissement,48.872448,2.3041663
+2026-12-27T21:04:58+00:00,2026-12-27T21:00:38+00:00,FR*V75*EPX10*09*2,Disponible,available,55 boulevard de la Villette 75010 Paris,10e Arrondissement,48.87565,2.372715
+2026-12-27T21:04:58+00:00,2026-12-27T21:02:05+00:00,FR*V75*EPX19*01*3,Occupé (en charge),occupied,76 Rue Botzaris 75019 Paris,19e Arrondissement,48.879482,2.388647
+2026-12-27T21:04:58+00:00,2026-12-27T21:03:15+00:00,FR*V75*E9017*01*3,Occupé (en charge),occupied,2 Avenue de la Porte de Villiers 75017 Paris,17e Arrondissement,48.88328,2.286938
+2026-12-27T21:04:58+00:00,2026-12-27T21:04:05+00:00,FR*V75*EPX15*10*4,Occupé (en charge),occupied,26 Place Etienne Pernet 75015 Paris,15e Arrondissement,48.842594,2.2920513
+2026-12-27T21:04:58+00:00,2026-12-27T21:00:15+00:00,FR*V75*EPX11*55*4*1,Disponible,available,8 boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.85447,2.37017
+2026-12-27T21:04:58+00:00,2026-12-27T21:01:25+00:00,FR*V75*EPX19*05*1,Occupé (en charge),occupied,126 Rue d'Aubervilliers 75019 Paris,19e Arrondissement,48.8917,2.3691
+2026-12-27T21:04:58+00:00,2026-12-27T21:01:54+00:00,FR*V75*EPX11*16*4,Occupé (en charge),occupied,1 Rue Roubo 75011 Paris,11e Arrondissement,48.849968,2.387246
+2026-12-27T21:04:58+00:00,2026-12-27T21:00:09+00:00,FR*V75*EPX08*09*2,Disponible,available,7 Rue Francois 1er 75008 Paris,08e Arrondissement,48.865772,2.308419
+2026-12-27T21:04:58+00:00,2026-12-27T21:01:01+00:00,FR*V75*EPX08*02*1,Disponible,available,19 Rue du Chateaubriand 75008 Paris,08e Arrondissement,48.873478,2.3008885
+2026-12-27T21:04:58+00:00,2026-12-27T21:04:05+00:00,FR*V75*EPX06*05*4,Occupé (en charge),occupied,5 Rue Jacques Callot 75006 Paris,06e Arrondissement,48.855206,2.337108
+2026-12-27T21:04:58+00:00,2026-12-27T21:01:42+00:00,FR*V75*EPX15*01*4,Disponible,available,1 Rue du Colonel Pierre Avia 75015 Paris,15e Arrondissement,48.8326,2.2788854
+2026-12-27T21:04:58+00:00,2026-12-27T21:03:58+00:00,FR*V75*EPX08*12*4,Disponible,available,10 Rue de Berri 75008 Paris,08e Arrondissement,48.872448,2.3041663
+2026-12-27T21:04:58+00:00,2026-12-27T20:59:43+00:00,FR*V75*EPX11*19*2,Occupé (en charge),occupied,86-88 Avenue Philippe Auguste 75011 Paris,11e Arrondissement,48.85526,2.3919823
+2026-12-27T21:04:58+00:00,2026-12-27T21:03:19+00:00,FR*V75*EPX17*18*4,Occupé (en charge),occupied,77 Avenue de Wagram 75017 Paris,17e Arrondissement,48.88003,2.2995074
