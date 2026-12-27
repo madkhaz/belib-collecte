@@ -534,3 +534,12 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-27T04:29:38+00:00,2026-12-27T04:27:53+00:00,FR*V75*EPX04*09*5,Occupé (en charge),occupied,2 Rue Neuve Saint-Pierre 75004 Paris,Paris centre,48.853573,2.363958
 2026-12-27T04:29:38+00:00,2026-12-27T04:28:46+00:00,FR*V75*EPX06*02*6,En maintenance,out_of_service,8 Rue Danton 75006 Paris,06e Arrondissement,48.85262,2.342107
 2026-12-27T04:29:38+00:00,2026-12-27T04:25:00+00:00,FR*V75*EPX08*15*4,Disponible,available,24 Rue de Liège 75008 Paris,08e Arrondissement,48.879597,2.3263307
+2026-12-27T04:34:30+00:00,2026-12-27T04:32:27+00:00,FR*V75*EPX19*13*1,Occupé (en charge),occupied,159 Rue Manin 75019 Paris,19e Arrondissement,48.886097,2.3936
+2026-12-27T04:34:30+00:00,2026-12-27T04:31:26+00:00,FR*V75*E9017*04*3,Disponible,available,12 Boulevard de Courcelles 75017 Paris,17e Arrondissement,48.88117,2.313751
+2026-12-27T04:34:30+00:00,2026-12-27T04:31:26+00:00,FR*V75*E9017*04*1,Disponible,available,12 Boulevard de Courcelles 75017 Paris,17e Arrondissement,48.88117,2.313751
+2026-12-27T04:34:30+00:00,2026-12-27T04:30:31+00:00,FR*V75*EPX13*21*1,Disponible,available,58 Avenue D'Ivry 75013 Paris,13e Arrondissement,48.824066,2.364308
+2026-12-27T04:34:30+00:00,2026-12-27T04:32:41+00:00,FR*V75*EPX13*02*2,Disponible,available,131 Rue de Chevaleret 75013 Paris,13e Arrondissement,48.83186,2.372548
+2026-12-27T04:34:30+00:00,2026-12-27T04:33:48+00:00,FR*V75*EPX17*05*2,Disponible,available,66 Rue de la Jonquière 75017 Paris,17e Arrondissement,48.894165,2.3211582
+2026-12-27T04:34:30+00:00,2026-12-27T04:31:26+00:00,FR*V75*E9017*04*2,Occupé (en charge),occupied,12 Boulevard de Courcelles 75017 Paris,17e Arrondissement,48.88117,2.313751
+2026-12-27T04:34:30+00:00,2026-12-27T04:31:24+00:00,FR*V75*EPX18*13*1,Disponible,available,62 Rue Ramey 75018 Paris,18e Arrondissement,48.891644,2.344978
+2026-12-27T04:34:30+00:00,2026-12-27T04:30:34+00:00,FR*V75*EPX09*04*3,Disponible,available,35 Rue Victor Massé 75009 Paris,09e Arrondissement,48.88109,2.336666
