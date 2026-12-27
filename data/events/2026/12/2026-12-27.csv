@@ -405,3 +405,13 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-27T02:44:59+00:00,2026-12-27T02:44:03+00:00,FR*V75*EPX09*08*1,En maintenance,out_of_service,31 boulevard Rochechouart 75009 Paris,09e Arrondissement,48.882973,2.345487
 2026-12-27T02:44:59+00:00,2026-12-27T02:39:55+00:00,FR*V75*EPX20*11*3,Disponible,available,117 Rue de Lagny 75020 Paris,20e Arrondissement,48.8492,2.4133
 2026-12-27T02:44:59+00:00,2026-12-27T02:43:23+00:00,FR*V75*E9005*03*2,Occupé (en charge),occupied,34 Rue Saint-Jacques 75005 Paris,05e Arrondissement,48.850613,2.3453429
+2026-12-27T02:49:51+00:00,2026-12-27T02:49:06+00:00,FR*V75*E9017*04*3,Disponible,available,12 Boulevard de Courcelles 75017 Paris,17e Arrondissement,48.88117,2.313751
+2026-12-27T02:49:51+00:00,2026-12-27T02:49:06+00:00,FR*V75*E9017*04*1,Disponible,available,12 Boulevard de Courcelles 75017 Paris,17e Arrondissement,48.88117,2.313751
+2026-12-27T02:49:51+00:00,2026-12-27T02:48:14+00:00,FR*V75*EPX16*17*3,Disponible,available,77 Boulevard Exelmans 75016 Paris,16e Arrondissement,48.8433,2.2595
+2026-12-27T02:49:51+00:00,2026-12-27T02:44:22+00:00,FR*V75*EPX11*17*3,En maintenance,out_of_service,110 Boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.864063,2.3713984
+2026-12-27T02:49:51+00:00,2026-12-27T02:45:46+00:00,FR*V75*EPX16*29*4,Occupé (en charge),occupied,8 Rue Rémusat 75016 Paris,16e Arrondissement,48.847847,2.272306
+2026-12-27T02:49:51+00:00,2026-12-27T02:46:12+00:00,FR*V75*EPX17*05*2,En maintenance,out_of_service,66 Rue de la Jonquière 75017 Paris,17e Arrondissement,48.894165,2.3211582
+2026-12-27T02:49:51+00:00,2026-12-27T02:45:11+00:00,FR*V75*EPX15*22*3,Occupé (en charge),occupied,2 Rue Houdart de Lamotte 75015 Paris,15e Arrondissement,48.8407,2.2876
+2026-12-27T02:49:51+00:00,2026-12-27T02:49:06+00:00,FR*V75*E9017*04*2,Occupé (en charge),occupied,12 Boulevard de Courcelles 75017 Paris,17e Arrondissement,48.88117,2.313751
+2026-12-27T02:49:51+00:00,2026-12-27T02:46:44+00:00,FR*V75*EPX09*08*1,Disponible,available,31 boulevard Rochechouart 75009 Paris,09e Arrondissement,48.882973,2.345487
+2026-12-27T02:49:51+00:00,2026-12-27T02:45:16+00:00,FR*V75*E9005*03*2,Disponible,available,34 Rue Saint-Jacques 75005 Paris,05e Arrondissement,48.850613,2.3453429
