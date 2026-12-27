@@ -386,3 +386,13 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-27T02:35:14+00:00,2026-12-27T02:33:46+00:00,FR*V75*EPX16*12*3,Occupé (en charge),occupied,68 Avenue Mozart 75016 Paris,16e Arrondissement,48.8534,2.2685
 2026-12-27T02:35:14+00:00,2026-12-27T02:33:56+00:00,FR*V75*EPX12*16*1,Disponible,available,7 Rue de Pommard 75012 Paris,12e Arrondissement,48.835518,2.3850355
 2026-12-27T02:35:14+00:00,2026-12-27T02:32:25+00:00,FR*V75*EPX15*01*4,Disponible,available,1 Rue du Colonel Pierre Avia 75015 Paris,15e Arrondissement,48.8326,2.2788854
+2026-12-27T02:40:06+00:00,2026-12-27T01:10:39+00:00,FR*V75*EPX20*11*6,En maintenance,out_of_service,117 Rue de Lagny 75020 Paris,20e Arrondissement,48.8492,2.4133
+2026-12-27T02:40:06+00:00,2026-12-27T02:37:32+00:00,FR*V75*EPX11*17*3,Disponible,available,110 Boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.864063,2.3713984
+2026-12-27T02:40:06+00:00,2026-12-27T02:38:11+00:00,FR*V75*EPX06*02*6,En maintenance,out_of_service,8 Rue Danton 75006 Paris,06e Arrondissement,48.85262,2.342107
+2026-12-27T02:40:06+00:00,2026-12-27T02:37:39+00:00,FR*V75*EPX17*19*1,Occupé (en charge),occupied,19 Rue Brémontier 75017 Paris,17e Arrondissement,48.884953,2.3035011
+2026-12-27T02:40:06+00:00,2026-12-27T02:36:38+00:00,FR*V75*EPX16*29*4,Occupé (en charge),occupied,8 Rue Rémusat 75016 Paris,16e Arrondissement,48.847847,2.272306
+2026-12-27T02:40:06+00:00,2026-12-27T02:38:48+00:00,FR*V75*EPX17*05*2,Disponible,available,66 Rue de la Jonquière 75017 Paris,17e Arrondissement,48.894165,2.3211582
+2026-12-27T02:40:06+00:00,2026-12-27T02:36:35+00:00,FR*V75*EPX20*03*2,Disponible,available,14 Rue Sorbier 75020 Paris,20e Arrondissement,48.86732,2.3906963
+2026-12-27T02:40:06+00:00,2026-12-27T01:10:11+00:00,FR*V75*EPX20*11*3,En maintenance,out_of_service,117 Rue de Lagny 75020 Paris,20e Arrondissement,48.8492,2.4133
+2026-12-27T02:40:06+00:00,2026-12-27T02:34:26+00:00,FR*V75*EPX11*18*4,Disponible,available,105 avenue de la République 75011 Paris,11e Arrondissement,48.86322,2.3862243
+2026-12-27T02:40:06+00:00,2026-12-27T02:36:45+00:00,FR*V75*EPX17*06*4,Disponible,available,1 Rue Navier 75017 Paris,18e Arrondissement,48.8955,2.3283
