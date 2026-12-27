@@ -16,3 +16,14 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-27T00:03:43+00:00,2026-12-26T23:58:40+00:00,FR*V75*E9013*05*3,Disponible,available,145 Rue de Tolbiac 75013 Paris,13e Arrondissement,48.82604,2.358146
 2026-12-27T00:03:43+00:00,2026-12-27T00:02:22+00:00,FR*V75*EPX19*02*7,Disponible,available,61 Avenue de Flandre 75019 Paris,19e Arrondissement,48.888195,2.37308
 2026-12-27T00:03:43+00:00,2026-12-27T00:02:30+00:00,FR*V75*EPX08*11*1,Disponible,available,37 Rue la Boétie 75008 Paris,08e Arrondissement,48.8737,2.314663
+2026-12-27T00:08:51+00:00,2026-12-27T00:05:28+00:00,FR*V75*EPX12*06*1,Occupé (en charge),occupied,94 Avenue de Saint-Mandé 75012 Paris,12e Arrondissement,48.8444,2.407044
+2026-12-27T00:08:51+00:00,2026-12-27T00:06:17+00:00,FR*V75*EPX02*03*3,Disponible,available,43 Rue Vivienne 75002 Paris,Paris centre,48.870564,2.3408933
+2026-12-27T00:08:51+00:00,2026-12-27T00:03:30+00:00,FR*V75*EPX13*12*1,Occupé (en charge),occupied,12 Rue Gouthière 75013 Paris,13e Arrondissement,48.820423,2.3512075
+2026-12-27T00:08:51+00:00,2026-12-27T00:06:26+00:00,FR*V75*EPX07*05*4,Disponible,available,2 Rue Duroc 75007 Paris,07e Arrondissement,48.84828,2.315725
+2026-12-27T00:08:51+00:00,2026-12-27T00:04:54+00:00,FR*V75*E9013*01*3,Disponible,available,3 Avenue Claude Régaud 75013 Paris,13e Arrondissement,48.822433,2.372971
+2026-12-27T00:08:51+00:00,2026-12-27T00:05:07+00:00,FR*V75*EPX06*07*5,Disponible,available,38 Rue du Four 75006 Paris,06e Arrondissement,48.85245,2.3314662
+2026-12-27T00:08:51+00:00,2026-12-27T00:03:37+00:00,FR*V75*EPX06*07*4,Occupé (en charge),occupied,38 Rue du Four 75006 Paris,06e Arrondissement,48.85245,2.3314662
+2026-12-27T00:08:51+00:00,2026-12-27T00:03:21+00:00,FR*V75*EPX11*10*3,Disponible,available,36 Rue Saint-Maur 75011 Paris,11e Arrondissement,48.861534,2.3809278
+2026-12-27T00:08:51+00:00,2026-12-27T00:04:58+00:00,FR*V75*EPX12*14*7,Occupé (en charge),occupied,7 boulevard de Picpus 75012 Paris,12e Arrondissement,48.840687,2.400428
+2026-12-27T00:08:51+00:00,2026-12-27T00:05:46+00:00,FR*V75*EPX13*27*2,Disponible,available,189 Rue Tolbiac 75013 Paris,13e Arrondissement,48.82583,2.35127
+2026-12-27T00:08:51+00:00,2026-12-27T00:04:27+00:00,FR*V75*EPX16*28*4,Occupé (en charge),occupied,23 Boulevard Delessert 75016 Paris,16e Arrondissement,48.85857,2.2851212
