@@ -7115,3 +7115,12 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-27T20:30:36+00:00,2026-12-27T20:27:51+00:00,FR*V75*EPX09*05*3,Occupé (en charge),occupied,5 Rue de la Chaussée d'Antin 75009 Paris,09e Arrondissement,48.871643,2.3338861
 2026-12-27T20:30:36+00:00,2026-12-27T20:25:26+00:00,FR*V75*EPX13*17*3,Occupé (en charge),occupied,41 Rue de Tolbiac 75013 Paris,13e Arrondissement,48.827972,2.372195
 2026-12-27T20:30:36+00:00,2026-12-27T20:28:41+00:00,FR*V75*EPX14*06*5,Occupé (en charge),occupied,23 Rue du Départ 75014 Paris,14e Arrondissement,48.842175,2.323305
+2026-12-27T20:30:52+00:00,2026-12-27T20:30:36+00:00,FR*V75*EPX16*10*5,Disponible,available,53 Avenue de Versailles 75016 Paris,16e Arrondissement,48.847862,2.2745266
+2026-12-27T20:30:52+00:00,2026-12-27T20:30:17+00:00,FR*V75*EPX20*17*5,Occupé (en charge),occupied,105 Rue Pelleport 75020 Paris,20e Arrondissement,48.870655,2.3991733
+2026-12-27T20:30:52+00:00,2026-12-27T20:30:32+00:00,FR*V75*E9009*01*3,Disponible,available,31 Boulevard de Clichy 75009 Paris,09e Arrondissement,48.88264,2.335728
+2026-12-27T20:30:52+00:00,2026-12-27T20:30:37+00:00,FR*V75*EPX15*20*3,Occupé (en charge),occupied,43 Rue du Docteur Finlay 75015 Paris,15e Arrondissement,48.8512,2.2913
+2026-12-27T20:30:52+00:00,2026-12-27T20:30:32+00:00,FR*V75*EPX16*34*4,Occupé (en charge),occupied,39 Avenue Paul Doumer 75016 Paris,16e Arrondissement,48.860744,2.2825365
+2026-12-27T20:30:52+00:00,2026-12-27T20:30:35+00:00,FR*V75*EPX04*04*6,Disponible,available,9 Boulevard Bourdon 75004 Paris,Paris centre,48.848423,2.366004
+2026-12-27T20:30:52+00:00,2026-12-27T20:30:37+00:00,FR*V75*EPX06*03*1,Occupé (en charge),occupied,2 Rue Mayet 75006 Paris,06e Arrondissement,48.84737,2.3182092
+2026-12-27T20:30:52+00:00,2026-12-27T20:30:01+00:00,FR*V75*EPX15*21*1,Occupé (en charge),occupied,1 Rue Jean Sicard 75015 Paris,15e Arrondissement,48.8287,2.2989
+2026-12-27T20:30:52+00:00,2026-12-27T20:30:40+00:00,FR*V75*EPX19*13*5,Occupé (en charge),occupied,159 Rue Manin 75019 Paris,19e Arrondissement,48.886097,2.3936
