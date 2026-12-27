@@ -2479,3 +2479,12 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-27T11:46:25+00:00,2026-12-27T11:41:53+00:00,FR*V75*E9015*01*1,Occupé (en charge),occupied,18 Avenue Emile Zola 75015 Paris,15e Arrondissement,48.846214,2.279884
 2026-12-27T11:46:25+00:00,2026-12-27T11:41:36+00:00,FR*V75*EPX14*06*5,Occupé (en charge),occupied,23 Rue du Départ 75014 Paris,14e Arrondissement,48.842175,2.323305
 2026-12-27T11:46:25+00:00,2026-12-27T11:44:28+00:00,FR*V75*EPX18*12*2,Occupé (en charge),occupied,120 Rue Ordener 75018 Paris,18e Arrondissement,48.893276,2.3395
+2026-12-27T11:46:41+00:00,2026-12-27T11:45:10+00:00,FR*V75*EPX05*07*2,Occupé (en charge),occupied,1 Rue Dante 75005 Paris,05e Arrondissement,48.851387,2.3472476
+2026-12-27T11:46:41+00:00,2026-12-27T11:45:01+00:00,FR*V75*EPX17*03*5,Disponible,available,22 Place Charles Fillion 75017 Paris,17e Arrondissement,48.888447,2.3160603
+2026-12-27T11:46:41+00:00,2026-12-27T11:46:09+00:00,FR*V75*EPX13*17*6,Occupé (en charge),occupied,41 Rue de Tolbiac 75013 Paris,13e Arrondissement,48.827972,2.372195
+2026-12-27T11:46:41+00:00,2026-12-27T11:45:27+00:00,FR*V75*EPX20*16*2,Disponible,available,16 Rue du Télégraphe 75020 Paris,20e Arrondissement,48.87233,2.39951
+2026-12-27T11:46:41+00:00,2026-12-27T11:45:28+00:00,FR*V75*EPX14*14*1,Disponible,available,8 Avenue de la Porte de Montrouge 75014 Paris,14e Arrondissement,48.82306,2.322823
+2026-12-27T11:46:41+00:00,2026-12-27T11:45:37+00:00,FR*V75*EPX17*11*6,Disponible,available,210 Rue de Courcelles 75017 Paris,17e Arrondissement,48.8867,2.2955
+2026-12-27T11:46:41+00:00,2026-12-27T11:45:37+00:00,FR*V75*EPX09*13*4,Occupé (en charge),occupied,76 Rue de la Victoire 75009 PARIS,09e Arrondissement,48.875435,2.332551
+2026-12-27T11:46:41+00:00,2026-12-27T11:46:15+00:00,FR*V75*EPX12*17*3,Disponible,available,122 ter Rue de Picpus 75012 Paris,12e Arrondissement,48.837315,2.4022446
+2026-12-27T11:46:41+00:00,2026-12-27T11:45:28+00:00,FR*V75*EPX15*08*3,Disponible,available,109 Avenue Félix Faure 75015 Paris,15e Arrondissement,48.83892,2.282485
