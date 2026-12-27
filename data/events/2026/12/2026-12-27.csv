@@ -739,3 +739,17 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-27T06:31:50+00:00,2026-12-27T06:30:49+00:00,FR*V75*EPX14*08*4,En maintenance,out_of_service,2 Boulevard Edgar Quinet 75014 Paris,14e Arrondissement,48.83951,2.3301675
 2026-12-27T06:31:50+00:00,2026-12-27T06:26:17+00:00,FR*V75*EPX17*25*4,Disponible,available,170 boulevard Pereire 75017 Paris,17e Arrondissement,48.882423,2.2922037
 2026-12-27T06:31:50+00:00,2026-12-27T06:26:50+00:00,FR*V75*EPX20*01*3,Disponible,available,25 Rue de la Plaine 75020 Paris,20e Arrondissement,48.85006,2.4019644
+2026-12-27T06:36:42+00:00,2026-12-27T06:33:36+00:00,FR*V75*EPX05*45*4*1,Disponible,available,14 rue Censier 75005 Paris,05e Arrondissement,48.84107,2.3543854
+2026-12-27T06:36:42+00:00,2026-12-27T06:18:01+00:00,FR*V75*E9017*04*3,Inconnu,unknown,12 Boulevard de Courcelles 75017 Paris,17e Arrondissement,48.88117,2.313751
+2026-12-27T06:36:42+00:00,2026-12-27T06:31:23+00:00,FR*V75*EPX20*15*4,En maintenance,out_of_service,356 Rue des Pyrénées 75020 Paris,20e Arrondissement,48.87387,2.3864658
+2026-12-27T06:36:42+00:00,2026-12-27T06:33:48+00:00,FR*V75*EPX17*03*5,Disponible,available,22 Place Charles Fillion 75017 Paris,17e Arrondissement,48.888447,2.3160603
+2026-12-27T06:36:42+00:00,2026-12-27T06:18:01+00:00,FR*V75*E9017*04*1,Inconnu,unknown,12 Boulevard de Courcelles 75017 Paris,17e Arrondissement,48.88117,2.313751
+2026-12-27T06:36:42+00:00,2026-12-27T06:34:40+00:00,FR*V75*EPX06*02*6,En maintenance,out_of_service,8 Rue Danton 75006 Paris,06e Arrondissement,48.85262,2.342107
+2026-12-27T06:36:42+00:00,2026-12-27T06:32:23+00:00,FR*V75*EPX12*14*5,Disponible,available,7 boulevard de Picpus 75012 Paris,12e Arrondissement,48.840687,2.400428
+2026-12-27T06:36:42+00:00,2026-12-27T06:31:41+00:00,FR*V75*EPX13*02*2,En maintenance,out_of_service,131 Rue de Chevaleret 75013 Paris,13e Arrondissement,48.83186,2.372548
+2026-12-27T06:36:42+00:00,2026-12-27T06:33:35+00:00,FR*V75*EPX12*14*3,Disponible,available,7 boulevard de Picpus 75012 Paris,12e Arrondissement,48.840687,2.400428
+2026-12-27T06:36:42+00:00,2026-12-27T06:34:04+00:00,FR*V75*EPX06*07*2,Disponible,available,38 Rue du Four 75006 Paris,06e Arrondissement,48.85245,2.3314662
+2026-12-27T06:36:42+00:00,2026-12-27T06:18:01+00:00,FR*V75*E9017*04*2,Inconnu,unknown,12 Boulevard de Courcelles 75017 Paris,17e Arrondissement,48.88117,2.313751
+2026-12-27T06:36:42+00:00,2026-12-27T06:34:59+00:00,FR*V75*EPX15*10*6,Occupé (en charge),occupied,26 Place Etienne Pernet 75015 Paris,15e Arrondissement,48.842594,2.2920513
+2026-12-27T06:36:42+00:00,2026-12-27T06:32:59+00:00,FR*V75*EPX15*21*1,Disponible,available,1 Rue Jean Sicard 75015 Paris,15e Arrondissement,48.8287,2.2989
+2026-12-27T06:36:42+00:00,2026-12-27T06:32:12+00:00,FR*V75*EPX16*28*3,Disponible,available,23 Boulevard Delessert 75016 Paris,16e Arrondissement,48.85857,2.2851212
