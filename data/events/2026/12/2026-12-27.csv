@@ -854,3 +854,25 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-27T07:06:31+00:00,2026-12-27T07:04:25+00:00,FR*V75*EPX15*31*4,Disponible,available,44 Rue Sébastien Mercier 75015 Paris,15e Arrondissement,48.84391,2.279693
 2026-12-27T07:06:31+00:00,2026-12-27T07:05:55+00:00,FR*V75*EPX08*16*5,En maintenance,out_of_service,12 Avenue de Messine 75008 Paris,08e Arrondissement,48.87593,2.314194
 2026-12-27T07:06:31+00:00,2026-12-27T07:01:20+00:00,FR*V75*EPX15*16*3,Disponible,available,171 Rue de la Convention 75015 Paris,15e Arrondissement,48.838314,2.2943442
+2026-12-27T07:11:24+00:00,2026-12-27T07:09:52+00:00,FR*V75*E9005*01*1,En maintenance,out_of_service,17 Place du Panthéon 75005 Paris,05e Arrondissement,48.845715,2.345032
+2026-12-27T07:11:24+00:00,2026-12-27T07:07:19+00:00,FR*V75*EPX19*02*4,Occupé (en charge),occupied,61 Avenue de Flandre 75019 Paris,19e Arrondissement,48.888195,2.37308
+2026-12-27T07:11:24+00:00,2026-12-27T07:06:46+00:00,FR*V75*EPX15*18*3,Disponible,available,10 Rue de la Fédération 75015 Paris,15e Arrondissement,48.85482,2.2904053
+2026-12-27T07:11:24+00:00,2026-12-27T07:08:15+00:00,FR*V75*EPX20*11*5,Disponible,available,117 Rue de Lagny 75020 Paris,20e Arrondissement,48.8492,2.4133
+2026-12-27T07:11:24+00:00,2026-12-27T07:08:52+00:00,FR*V75*EPX13*04*3,Disponible,available,52 Boulevard Arago 75013 Paris,13e Arrondissement,48.835163,2.3446052
+2026-12-27T07:11:24+00:00,2026-12-27T07:06:26+00:00,FR*V75*EPX20*11*6,Disponible,available,117 Rue de Lagny 75020 Paris,20e Arrondissement,48.8492,2.4133
+2026-12-27T07:11:24+00:00,2026-12-27T07:10:01+00:00,FR*V75*EPX17*19*5,Occupé (en charge),occupied,19 Rue Brémontier 75017 Paris,17e Arrondissement,48.884953,2.3035011
+2026-12-27T07:11:24+00:00,2026-12-27T07:08:32+00:00,FR*V75*EPX20*11*2,Disponible,available,117 Rue de Lagny 75020 Paris,20e Arrondissement,48.8492,2.4133
+2026-12-27T07:11:24+00:00,2026-12-27T07:08:57+00:00,FR*V75*EPX20*11*4,Disponible,available,117 Rue de Lagny 75020 Paris,20e Arrondissement,48.8492,2.4133
+2026-12-27T07:11:24+00:00,2026-12-27T07:09:23+00:00,FR*V75*EPX13*02*2,Disponible,available,131 Rue de Chevaleret 75013 Paris,13e Arrondissement,48.83186,2.372548
+2026-12-27T07:11:24+00:00,2026-12-27T07:07:10+00:00,FR*V75*EPX17*25*6,Disponible,available,170 boulevard Pereire 75017 Paris,17e Arrondissement,48.882423,2.2922037
+2026-12-27T07:11:24+00:00,2026-12-27T07:07:15+00:00,FR*V75*EPX06*05*2,Disponible,available,5 Rue Jacques Callot 75006 Paris,06e Arrondissement,48.855206,2.337108
+2026-12-27T07:11:24+00:00,2026-12-27T07:08:31+00:00,FR*V75*EPX16*02*2,Disponible,available,20 Avenue Raphaël 75016 Paris,16e Arrondissement,48.85926,2.267881
+2026-12-27T07:11:24+00:00,2026-12-27T07:09:11+00:00,FR*V75*EPX04*04*6,Disponible,available,9 Boulevard Bourdon 75004 Paris,Paris centre,48.848423,2.366004
+2026-12-27T07:11:24+00:00,2026-12-27T06:50:09+00:00,FR*V75*EPX19*04*5,Inconnu,unknown,60 Boulevard Sérurier 75019 Paris,19e Arrondissement,48.88101,2.3978
+2026-12-27T07:11:24+00:00,2026-12-27T07:08:36+00:00,FR*V75*EPX15*29*4,Occupé (en charge),occupied,78 Avenue de Suffren 75015 Paris,15e Arrondissement,48.851833,2.2997985
+2026-12-27T07:11:24+00:00,2026-12-27T07:09:35+00:00,FR*V75*EPX13*19*3,Disponible,available,157 Rue Jeanne D'Arc 75013 Paris,13e Arrondissement,48.83656,2.3592348
+2026-12-27T07:11:24+00:00,2026-12-27T07:08:17+00:00,FR*V75*EPX20*11*3,Disponible,available,117 Rue de Lagny 75020 Paris,20e Arrondissement,48.8492,2.4133
+2026-12-27T07:11:24+00:00,2026-12-27T07:07:08+00:00,FR*V75*EPX20*11*1,Disponible,available,117 Rue de Lagny 75020 Paris,20e Arrondissement,48.8492,2.4133
+2026-12-27T07:11:24+00:00,2026-12-27T07:07:48+00:00,FR*V75*EPX08*16*5,Disponible,available,12 Avenue de Messine 75008 Paris,08e Arrondissement,48.87593,2.314194
+2026-12-27T07:11:24+00:00,2026-12-27T07:08:35+00:00,FR*V75*EPX15*34*5,Occupé (en charge),occupied,67 Rue Mademoiselle 75015 Paris,15e Arrondissement,48.84348,2.2994812
+2026-12-27T07:11:24+00:00,2026-12-27T07:09:51+00:00,FR*V75*EPX14*05*6,Disponible,available,1 Rue Boulard 75014 Paris,14e Arrondissement,48.834854,2.3297832
