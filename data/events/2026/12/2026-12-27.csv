@@ -426,3 +426,11 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-27T02:54:43+00:00,2026-12-27T02:00:44+00:00,FR*V75*E9016*03*1,Inconnu,unknown,101 Avenue Henri Martin 75016 Paris,16e Arrondissement,48.8636,2.27153
 2026-12-27T02:54:43+00:00,2026-12-27T02:51:20+00:00,FR*V75*EPX08*13*6,Disponible,available,38 Rue François 1er 75008 Paris,08e Arrondissement,48.86821,2.3046348
 2026-12-27T02:54:43+00:00,2026-12-27T02:50:05+00:00,FR*V75*E9013*03*1,Disponible,available,21 Rue Berbier du Mets 75013 Paris,13e Arrondissement,48.8355,2.34965
+2026-12-27T02:59:35+00:00,2026-12-27T02:58:34+00:00,FR*V75*EPX10*07*2,Occupé (en charge),occupied,24 Rue du Château Landon 75010 Paris,10e Arrondissement,48.881493,2.362957
+2026-12-27T02:59:35+00:00,2026-12-27T02:56:40+00:00,FR*V75*EPX17*11*3,Occupé (en charge),occupied,210 Rue de Courcelles 75017 Paris,17e Arrondissement,48.8867,2.2955
+2026-12-27T02:59:35+00:00,2026-12-27T02:55:31+00:00,FR*V75*EPX14*06*1,Disponible,available,23 Rue du Départ 75014 Paris,14e Arrondissement,48.842175,2.323305
+2026-12-27T02:59:35+00:00,2026-12-27T02:54:57+00:00,FR*V75*EPX16*12*3,Occupé (en charge),occupied,68 Avenue Mozart 75016 Paris,16e Arrondissement,48.8534,2.2685
+2026-12-27T02:59:35+00:00,2026-12-27T02:53:43+00:00,FR*V75*EPX20*11*5,En maintenance,out_of_service,117 Rue de Lagny 75020 Paris,20e Arrondissement,48.8492,2.4133
+2026-12-27T02:59:35+00:00,2026-12-27T02:56:45+00:00,FR*V75*EPX13*02*2,Disponible,available,131 Rue de Chevaleret 75013 Paris,13e Arrondissement,48.83186,2.372548
+2026-12-27T02:59:35+00:00,2026-12-27T02:54:01+00:00,FR*V75*EPX20*11*2,En maintenance,out_of_service,117 Rue de Lagny 75020 Paris,20e Arrondissement,48.8492,2.4133
+2026-12-27T02:59:35+00:00,2026-12-27T02:53:48+00:00,FR*V75*EPX20*11*1,En maintenance,out_of_service,117 Rue de Lagny 75020 Paris,20e Arrondissement,48.8492,2.4133
