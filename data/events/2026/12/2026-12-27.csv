@@ -526,3 +526,8 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-27T04:19:54+00:00,2026-12-27T04:04:02+00:00,FR*V75*E9016*01*3,Occupé (en charge),occupied,77 Avenue de la Grande Armée 75016 Paris,16e Arrondissement,48.876163,2.286403
 2026-12-27T04:19:54+00:00,2026-12-27T04:08:34+00:00,FR*V75*EPX03*01*1,Disponible,available,204 Rue Saint-Martin 75003 Paris,Paris centre,48.86334,2.3526978
 2026-12-27T04:19:54+00:00,2026-12-27T04:07:34+00:00,FR*V75*EPX16*19*3,Disponible,available,1 Avenue Marceau 75016 Paris,16e Arrondissement,48.8655,2.2996
+2026-12-27T04:24:46+00:00,2026-12-27T04:24:20+00:00,FR*V75*EPX08*02*2,Disponible,available,19 Rue du Chateaubriand 75008 Paris,08e Arrondissement,48.873478,2.3008885
+2026-12-27T04:24:46+00:00,2026-12-27T04:21:56+00:00,FR*V75*EPX13*02*2,En maintenance,out_of_service,131 Rue de Chevaleret 75013 Paris,13e Arrondissement,48.83186,2.372548
+2026-12-27T04:24:46+00:00,2026-12-27T04:22:14+00:00,FR*V75*EPX13*10*1,Disponible,available,21 Rue Fernand Braudel 75013 Paris,13e Arrondissement,48.83623,2.3724644
+2026-12-27T04:24:46+00:00,2026-12-27T04:21:34+00:00,FR*V75*EPX19*06*4,Disponible,available,8 Rue Adolphe Mille 75019 Paris,19e Arrondissement,48.8886,2.3888
+2026-12-27T04:24:46+00:00,2026-12-27T04:20:14+00:00,FR*V75*EPX08*16*5,Disponible,available,12 Avenue de Messine 75008 Paris,08e Arrondissement,48.87593,2.314194
