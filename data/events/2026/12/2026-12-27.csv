@@ -572,3 +572,12 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-27T04:53:59+00:00,2026-12-27T04:32:46+00:00,FR*V75*E9017*04*2,Inconnu,unknown,12 Boulevard de Courcelles 75017 Paris,17e Arrondissement,48.88117,2.313751
 2026-12-27T04:53:59+00:00,2026-12-27T04:52:49+00:00,FR*V75*EPX05*11*3,Occupé (en charge),occupied,112 Rue Monge 75005 Paris,05e Arrondissement,48.839275,2.3507414
 2026-12-27T04:53:59+00:00,2026-12-27T04:50:59+00:00,FR*V75*EPX11*06*4,Disponible,available,63 Boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.86023,2.3719914
+2026-12-27T04:58:51+00:00,2026-12-27T04:53:54+00:00,FR*V75*EPX03*02*1,Occupé (en charge),occupied,17 Place de la République 75003 Paris,Paris centre,48.86745,2.3630073
+2026-12-27T04:58:51+00:00,2026-12-27T04:37:12+00:00,FR*V75*EPX20*11*5,En maintenance,out_of_service,117 Rue de Lagny 75020 Paris,20e Arrondissement,48.8492,2.4133
+2026-12-27T04:58:51+00:00,2026-12-27T04:54:09+00:00,FR*V75*EPX13*10*4,Disponible,available,21 Rue Fernand Braudel 75013 Paris,13e Arrondissement,48.83623,2.3724644
+2026-12-27T04:58:51+00:00,2026-12-27T04:36:37+00:00,FR*V75*EPX20*11*4,En maintenance,out_of_service,117 Rue de Lagny 75020 Paris,20e Arrondissement,48.8492,2.4133
+2026-12-27T04:58:51+00:00,2026-12-27T04:36:25+00:00,FR*V75*EPX20*11*2,En maintenance,out_of_service,117 Rue de Lagny 75020 Paris,20e Arrondissement,48.8492,2.4133
+2026-12-27T04:58:51+00:00,2026-12-27T04:56:08+00:00,FR*V75*EPX13*02*2,En maintenance,out_of_service,131 Rue de Chevaleret 75013 Paris,13e Arrondissement,48.83186,2.372548
+2026-12-27T04:58:51+00:00,2026-12-27T04:55:52+00:00,FR*V75*E9007*04*1,Disponible,available,35 Rue du Bac 75007 Paris,07e Arrondissement,48.857124,2.327753
+2026-12-27T04:58:51+00:00,2026-12-27T04:36:41+00:00,FR*V75*EPX20*11*3,En maintenance,out_of_service,117 Rue de Lagny 75020 Paris,20e Arrondissement,48.8492,2.4133
+2026-12-27T04:58:51+00:00,2026-12-27T04:36:20+00:00,FR*V75*EPX20*11*1,En maintenance,out_of_service,117 Rue de Lagny 75020 Paris,20e Arrondissement,48.8492,2.4133
