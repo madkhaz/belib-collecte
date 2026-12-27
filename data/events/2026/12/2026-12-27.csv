@@ -118,3 +118,13 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-27T00:33:14+00:00,2026-12-27T00:31:57+00:00,FR*V75*EPX02*03*2,Disponible,available,43 Rue Vivienne 75002 Paris,Paris centre,48.870564,2.3408933
 2026-12-27T00:33:14+00:00,2026-12-27T00:31:32+00:00,FR*V75*E9011*02*2,Occupé (en charge),occupied,40 Boulevard du Temple 75011 Paris,Paris centre,48.865097,2.36554
 2026-12-27T00:33:14+00:00,2026-12-27T00:31:53+00:00,FR*V75*EPX18*17*4,Disponible,available,15 Rue Pierre Mauroy 75018 Paris,18e Arrondissement,48.89594,2.3579938
+2026-12-27T00:38:07+00:00,2026-12-27T00:36:11+00:00,FR*V75*EPX06*03*2,Disponible,available,2 Rue Mayet 75006 Paris,06e Arrondissement,48.84737,2.3182092
+2026-12-27T00:38:07+00:00,2026-12-27T00:33:24+00:00,FR*V75*EPX15*28*3,Disponible,available,108 Rue Balard 75015 Paris,15e Arrondissement,48.8373,2.2787
+2026-12-27T00:38:07+00:00,2026-12-27T00:36:22+00:00,FR*V75*EPX09*03*3,Occupé (en charge),occupied,28 Rue d'Aumale 75009 Paris,09e Arrondissement,48.878643,2.3347774
+2026-12-27T00:38:07+00:00,2026-12-27T00:33:18+00:00,FR*V75*EPX12*13*4,Occupé (en charge),occupied,120 cours de Vincennes 75012 Paris,12e Arrondissement,48.846306,2.410751
+2026-12-27T00:38:07+00:00,2026-12-27T00:33:39+00:00,FR*V75*E9007*04*3,En maintenance,out_of_service,35 Rue du Bac 75007 Paris,07e Arrondissement,48.857124,2.327753
+2026-12-27T00:38:07+00:00,2026-12-27T00:36:31+00:00,FR*V75*EPX11*07*1,Disponible,available,2 Rue du Commandant Lamy 75011 Paris,11e Arrondissement,48.85579,2.374203
+2026-12-27T00:38:07+00:00,2026-12-27T00:34:29+00:00,FR*V75*EPX13*14*4,Disponible,available,2 Rue Marie-Andrée Lagroua Weil-Halle 75013 Paris,13e Arrondissement,48.82764,2.3810866
+2026-12-27T00:38:07+00:00,2026-12-27T00:35:20+00:00,FR*V75*EPX08*21*5,Disponible,available,19 Rue Tronchet 75008 Paris,08e Arrondissement,48.87236,2.326167
+2026-12-27T00:38:07+00:00,2026-12-27T00:33:29+00:00,FR*V75*E9011*02*2,Disponible,available,40 Boulevard du Temple 75011 Paris,Paris centre,48.865097,2.36554
+2026-12-27T00:38:07+00:00,2026-12-27T00:36:22+00:00,FR*V75*EPX17*10*4,Occupé (en charge),occupied,67 Rue Dulong 75017 Paris,17e Arrondissement,48.8863,2.3151
