@@ -314,3 +314,10 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-27T01:53:27+00:00,2026-12-27T01:48:39+00:00,FR*V75*EPX10*12*2,Occupé (en charge),occupied,91 Rue du Faubourg Saint-Denis 75010 Paris,10e Arrondissement,48.87407,2.3551424
 2026-12-27T01:53:27+00:00,2026-12-27T01:48:34+00:00,FR*V75*EPX11*15*1,Occupé (en charge),occupied,104 Avenue Ledru Rollin 75011 Paris,11e Arrondissement,48.85189,2.376434
 2026-12-27T01:53:27+00:00,2026-12-27T01:52:52+00:00,FR*V75*EPX12*05*3,Disponible,available,73 Boulevard Diderot 75012 Paris,12e Arrondissement,48.84733,2.3856323
+2026-12-27T01:58:20+00:00,2026-12-27T01:55:03+00:00,FR*V75*EPX17*07*4,Occupé (en charge),occupied,11 Rue Marguerite Long 75017 Paris,17e Arrondissement,48.8914,2.304
+2026-12-27T01:58:20+00:00,2026-12-27T01:53:41+00:00,FR*V75*EPX06*02*6,En maintenance,out_of_service,8 Rue Danton 75006 Paris,06e Arrondissement,48.85262,2.342107
+2026-12-27T01:58:20+00:00,2026-12-27T01:54:28+00:00,FR*V75*EPX16*17*4,Occupé (en charge),occupied,77 Boulevard Exelmans 75016 Paris,16e Arrondissement,48.8433,2.2595
+2026-12-27T01:58:20+00:00,2026-12-27T01:56:27+00:00,FR*V75*EPX20*05*4,Disponible,available,158 Boulevard de Charonne 75020 Paris,20e Arrondissement,48.856915,2.3941433
+2026-12-27T01:58:20+00:00,2026-12-27T01:53:11+00:00,FR*V75*EPX10*12*2,Disponible,available,91 Rue du Faubourg Saint-Denis 75010 Paris,10e Arrondissement,48.87407,2.3551424
+2026-12-27T01:58:20+00:00,2026-12-27T01:55:01+00:00,FR*V75*EPX19*06*3,Occupé (en charge),occupied,8 Rue Adolphe Mille 75019 Paris,19e Arrondissement,48.8886,2.3888
+2026-12-27T01:58:20+00:00,2026-12-27T01:55:03+00:00,FR*V75*EPX16*19*5,Disponible,available,1 Avenue Marceau 75016 Paris,16e Arrondissement,48.8655,2.2996
