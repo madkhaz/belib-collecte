@@ -6342,3 +6342,25 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-27T18:47:17+00:00,2026-12-27T18:45:52+00:00,FR*V75*EPX08*06*5,Occupé (en charge),occupied,46 Rue de Rome 75008 Paris,08e Arrondissement,48.87839,2.3225684
 2026-12-27T18:47:17+00:00,2026-12-27T18:45:59+00:00,FR*V75*EPX16*32*3,Occupé (en charge),occupied,5 Rue du Lieutenant-Colonel Déport 75016 Paris,16e Arrondissement,48.83897,2.255749
 2026-12-27T18:47:17+00:00,2026-12-27T18:43:03+00:00,FR*V75*EPX06*48*2*1,Occupé (en charge),occupied,4 Rue de Montfaucon 75006 Paris,06e Arrondissement,48.852833,2.335829
+2026-12-27T18:52:09+00:00,2026-12-27T18:47:16+00:00,FR*V75*EPX15*01*1,Disponible,available,1 Rue du Colonel Pierre Avia 75015 Paris,15e Arrondissement,48.8326,2.2788854
+2026-12-27T18:52:09+00:00,2026-12-27T18:48:16+00:00,FR*V75*EPX20*02*2,Occupé (en charge),occupied,265 Rue de Belleville 75020 Paris,20e Arrondissement,48.87559,2.399738
+2026-12-27T18:52:09+00:00,2026-12-27T18:48:06+00:00,FR*V75*EPX02*05*4,Disponible,available,36 Rue Etienne Marcel 75002 Paris,Paris centre,48.86502,2.344388
+2026-12-27T18:52:09+00:00,2026-12-27T18:47:03+00:00,FR*V75*EPX09*13*2,Disponible,available,76 Rue de la Victoire 75009 PARIS,09e Arrondissement,48.875435,2.332551
+2026-12-27T18:52:09+00:00,2026-12-27T18:48:36+00:00,FR*V75*EPX16*18*4,Occupé (en charge),occupied,157 Boulevard Murat 75016 Paris,16e Arrondissement,48.8379,2.2628
+2026-12-27T18:52:09+00:00,2026-12-27T18:48:52+00:00,FR*V75*EPX05*12*1,Occupé (en charge),occupied,18 Rue Linnée 75005 Paris,05e Arrondissement,48.845257,2.3548336
+2026-12-27T18:52:09+00:00,2026-12-27T18:49:27+00:00,FR*V75*EPX16*24*4,Disponible,available,51 Avenue Raymond Poincaré 75016 Paris,16e Arrondissement,48.86697,2.2858796
+2026-12-27T18:52:09+00:00,2026-12-27T18:48:17+00:00,FR*V75*EPX13*16*2,Disponible,available,147 Rue de Tolbiac 75013 Paris,13e Arrondissement,48.826084,2.358049
+2026-12-27T18:52:09+00:00,2026-12-27T18:48:20+00:00,FR*V75*EPX13*02*2,Disponible,available,131 Rue de Chevaleret 75013 Paris,13e Arrondissement,48.83186,2.372548
+2026-12-27T18:52:09+00:00,2026-12-27T18:49:51+00:00,FR*V75*EPX17*05*2,En maintenance,out_of_service,66 Rue de la Jonquière 75017 Paris,17e Arrondissement,48.894165,2.3211582
+2026-12-27T18:52:09+00:00,2026-12-27T18:48:31+00:00,FR*V75*EPX06*01*1,Occupé (en charge),occupied,9 Rue Lobineau 75006 Paris,06e Arrondissement,48.8516,2.3361368
+2026-12-27T18:52:09+00:00,2026-12-27T18:49:25+00:00,FR*V75*EPX12*20*6,Occupé (en charge),occupied,88 Rue de Bercy 75012 Paris,12e Arrondissement,48.838615,2.3818836
+2026-12-27T18:52:09+00:00,2026-12-27T18:49:42+00:00,FR*V75*EPX19*01*1,Disponible,available,76 Rue Botzaris 75019 Paris,19e Arrondissement,48.879482,2.388647
+2026-12-27T18:52:09+00:00,2026-12-27T18:49:08+00:00,FR*V75*EPX15*25*2,Occupé (en charge),occupied,2 Rue de Cronstadt 75015 Paris,15e Arrondissement,48.8349,2.3026
+2026-12-27T18:52:09+00:00,2026-12-27T18:47:53+00:00,FR*V75*EPX17*12*2,Occupé (en charge),occupied,40 Avenue de la Grande Armée 75017 Paris,17e Arrondissement,48.876,2.2884
+2026-12-27T18:52:09+00:00,2026-12-27T18:48:35+00:00,FR*V75*EPX17*10*5,Occupé (en charge),occupied,67 Rue Dulong 75017 Paris,17e Arrondissement,48.8863,2.3151
+2026-12-27T18:52:09+00:00,2026-12-27T18:49:45+00:00,FR*V75*EPX16*14*4,Occupé (en charge),occupied,42 bis Avenue Georges Mandel 75016 Paris,16e Arrondissement,48.864,2.2806
+2026-12-27T18:52:09+00:00,2026-12-27T18:47:18+00:00,FR*V75*EPX12*14*6,Occupé (en charge),occupied,7 boulevard de Picpus 75012 Paris,12e Arrondissement,48.840687,2.400428
+2026-12-27T18:52:09+00:00,2026-12-27T18:48:31+00:00,FR*V75*EPX17*20*3,Occupé (en charge),occupied,28 Avenue Carnot 75017 Paris,17e Arrondissement,48.87683,2.2928
+2026-12-27T18:52:09+00:00,2026-12-27T18:48:55+00:00,FR*V75*EPX11*06*4,Disponible,available,63 Boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.86023,2.3719914
+2026-12-27T18:52:09+00:00,2026-12-27T18:47:03+00:00,FR*V75*EPX13*22*3,Disponible,available,67 Avenue Edisson 75013 PARIS,13e Arrondissement,48.829895,2.3587494
+2026-12-27T18:52:09+00:00,2026-12-27T18:49:55+00:00,FR*V75*EPX13*01*4,Disponible,available,77 Rue Nationale 75013 Paris,13e Arrondissement,48.826855,2.3665764
