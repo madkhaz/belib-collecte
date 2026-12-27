@@ -415,3 +415,14 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-27T02:49:51+00:00,2026-12-27T02:49:06+00:00,FR*V75*E9017*04*2,Occupé (en charge),occupied,12 Boulevard de Courcelles 75017 Paris,17e Arrondissement,48.88117,2.313751
 2026-12-27T02:49:51+00:00,2026-12-27T02:46:44+00:00,FR*V75*EPX09*08*1,Disponible,available,31 boulevard Rochechouart 75009 Paris,09e Arrondissement,48.882973,2.345487
 2026-12-27T02:49:51+00:00,2026-12-27T02:45:16+00:00,FR*V75*E9005*03*2,Disponible,available,34 Rue Saint-Jacques 75005 Paris,05e Arrondissement,48.850613,2.3453429
+2026-12-27T02:54:43+00:00,2026-12-27T02:53:46+00:00,FR*V75*EPX15*27*6,Occupé (en charge),occupied,4 Rue Beaugrenelle 75015 Paris,15e Arrondissement,48.8479,2.2847
+2026-12-27T02:54:43+00:00,2026-12-27T02:53:15+00:00,FR*V75*EPX19*04*3,Disponible,available,60 Boulevard Sérurier 75019 Paris,19e Arrondissement,48.88101,2.3978
+2026-12-27T02:54:43+00:00,2026-12-27T02:52:01+00:00,FR*V75*EPX16*12*3,En maintenance,out_of_service,68 Avenue Mozart 75016 Paris,16e Arrondissement,48.8534,2.2685
+2026-12-27T02:54:43+00:00,2026-12-27T02:51:06+00:00,FR*V75*EPX20*03*4,Disponible,available,14 Rue Sorbier 75020 Paris,20e Arrondissement,48.86732,2.3906963
+2026-12-27T02:54:43+00:00,2026-12-27T02:40:40+00:00,FR*V75*EPX20*11*6,En maintenance,out_of_service,117 Rue de Lagny 75020 Paris,20e Arrondissement,48.8492,2.4133
+2026-12-27T02:54:43+00:00,2026-12-27T02:53:50+00:00,FR*V75*EPX06*02*6,Disponible,available,8 Rue Danton 75006 Paris,06e Arrondissement,48.85262,2.342107
+2026-12-27T02:54:43+00:00,2026-12-27T02:49:37+00:00,FR*V75*EPX18*04*4,Disponible,available,17 Rue Caulaincourt 75018 Paris,18e Arrondissement,48.887253,2.3330069
+2026-12-27T02:54:43+00:00,2026-12-27T02:53:57+00:00,FR*V75*EPX13*02*2,En maintenance,out_of_service,131 Rue de Chevaleret 75013 Paris,13e Arrondissement,48.83186,2.372548
+2026-12-27T02:54:43+00:00,2026-12-27T02:00:44+00:00,FR*V75*E9016*03*1,Inconnu,unknown,101 Avenue Henri Martin 75016 Paris,16e Arrondissement,48.8636,2.27153
+2026-12-27T02:54:43+00:00,2026-12-27T02:51:20+00:00,FR*V75*EPX08*13*6,Disponible,available,38 Rue François 1er 75008 Paris,08e Arrondissement,48.86821,2.3046348
+2026-12-27T02:54:43+00:00,2026-12-27T02:50:05+00:00,FR*V75*E9013*03*1,Disponible,available,21 Rue Berbier du Mets 75013 Paris,13e Arrondissement,48.8355,2.34965
