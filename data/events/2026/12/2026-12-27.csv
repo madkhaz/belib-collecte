@@ -7911,3 +7911,12 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-27T22:57:57+00:00,2026-12-27T22:54:05+00:00,FR*V75*EPX11*06*6,Occupé (en charge),occupied,63 Boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.86023,2.3719914
 2026-12-27T22:57:57+00:00,2026-12-27T22:57:09+00:00,FR*V75*EPX12*08*3,Occupé (en charge),occupied,2 Rue Fabre d'Églantine 75012 Paris,12e Arrondissement,48.845577,2.3953738
 2026-12-27T22:57:57+00:00,2026-12-27T22:53:57+00:00,FR*V75*EPX15*12*4,Disponible,available,44 Rue Paul Barruel 75015 Paris,15e Arrondissement,48.837364,2.3059905
+2026-12-27T23:02:49+00:00,2026-12-27T22:59:28+00:00,FR*V75*EPX18*03*4,Disponible,available,52 Rue Charles Hermite 75018 Paris,18e Arrondissement,48.89905,2.3649826
+2026-12-27T23:02:49+00:00,2026-12-27T23:00:33+00:00,FR*V75*EPX04*09*2,Disponible,available,2 Rue Neuve Saint-Pierre 75004 Paris,Paris centre,48.853573,2.363958
+2026-12-27T23:02:49+00:00,2026-12-27T23:01:08+00:00,FR*V75*EPX20*19*4,Occupé (en charge),occupied,137 Rue des Pyrénées 75020 Paris,20e Arrondissement,48.85844,2.402911
+2026-12-27T23:02:49+00:00,2026-12-27T22:58:36+00:00,FR*V75*E9007*04*1,En maintenance,out_of_service,35 Rue du Bac 75007 Paris,07e Arrondissement,48.857124,2.327753
+2026-12-27T23:02:49+00:00,2026-12-27T22:58:39+00:00,FR*V75*EPX16*10*1,Occupé (en charge),occupied,53 Avenue de Versailles 75016 Paris,16e Arrondissement,48.847862,2.2745266
+2026-12-27T23:02:49+00:00,2026-12-27T23:00:55+00:00,FR*V75*EPX03*02*4,Occupé (en charge),occupied,17 Place de la République 75003 Paris,Paris centre,48.86745,2.3630073
+2026-12-27T23:02:49+00:00,2026-12-27T23:01:19+00:00,FR*V75*EPX09*08*6,Disponible,available,31 boulevard Rochechouart 75009 Paris,09e Arrondissement,48.882973,2.345487
+2026-12-27T23:02:49+00:00,2026-12-27T23:00:10+00:00,FR*V75*EPX11*06*4,En maintenance,out_of_service,63 Boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.86023,2.3719914
+2026-12-27T23:02:49+00:00,2026-12-27T23:00:46+00:00,FR*V75*EPX11*06*6,En maintenance,out_of_service,63 Boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.86023,2.3719914
