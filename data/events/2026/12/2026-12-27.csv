@@ -45,3 +45,18 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-27T00:13:44+00:00,2026-12-27T00:11:13+00:00,FR*V75*EPX20*15*5,Disponible,available,356 Rue des Pyrénées 75020 Paris,20e Arrondissement,48.87387,2.3864658
 2026-12-27T00:13:44+00:00,2026-12-27T00:07:26+00:00,FR*V75*EPX17*18*4,Occupé (en charge),occupied,77 Avenue de Wagram 75017 Paris,17e Arrondissement,48.88003,2.2995074
 2026-12-27T00:13:44+00:00,2026-12-27T00:09:09+00:00,FR*V75*EPX17*21*1,Occupé (en charge),occupied,42 Rue Brunel 75017 Paris,17e Arrondissement,48.878845,2.2878556
+2026-12-27T00:18:36+00:00,2026-12-27T00:13:13+00:00,FR*V75*EPX05*08*3,Disponible,available,66 Rue Gay-Lussac 75005 Paris,05e Arrondissement,48.842007,2.3430684
+2026-12-27T00:18:36+00:00,2026-12-27T00:16:49+00:00,FR*V75*EPX06*11*6,Occupé (en charge),occupied,6 Rue Michelet 75006 Paris,06e Arrondissement,48.842564,2.3363895
+2026-12-27T00:18:36+00:00,2026-12-27T00:14:51+00:00,FR*V75*EPX02*02*3,En maintenance,out_of_service,7 Rue d'Alexandrie 75002 Paris,Paris centre,48.868008,2.3508835
+2026-12-27T00:18:36+00:00,2026-12-27T00:15:53+00:00,FR*V75*EPX14*08*5,Disponible,available,2 Boulevard Edgar Quinet 75014 Paris,14e Arrondissement,48.83951,2.3301675
+2026-12-27T00:18:36+00:00,2026-12-27T00:15:57+00:00,FR*V75*EPX19*06*4,Occupé (en charge),occupied,8 Rue Adolphe Mille 75019 Paris,19e Arrondissement,48.8886,2.3888
+2026-12-27T00:18:36+00:00,2026-12-27T00:17:28+00:00,FR*V75*EPX12*10*7,Occupé (en charge),occupied,1 Avenue Émile Laurent 75012 Paris,12e Arrondissement,48.84071,2.409631
+2026-12-27T00:18:36+00:00,2026-12-27T00:15:24+00:00,FR*V75*EPX19*02*5,Occupé (en charge),occupied,61 Avenue de Flandre 75019 Paris,19e Arrondissement,48.888195,2.37308
+2026-12-27T00:18:36+00:00,2026-12-27T00:13:34+00:00,FR*V75*EPX20*21*6,Disponible,available,5 rue Frédérick Lemaître 75020 Paris,20e Arrondissement,48.873646,2.3911798
+2026-12-27T00:18:36+00:00,2026-12-27T00:17:22+00:00,FR*V75*EPX08*15*4,Occupé (en charge),occupied,24 Rue de Liège 75008 Paris,08e Arrondissement,48.879597,2.3263307
+2026-12-27T00:18:36+00:00,2026-12-27T00:16:44+00:00,FR*V75*EPX15*24*1,Disponible,available,139 Boulevard de Grenelle 75015 Paris,15e Arrondissement,48.8483,2.301
+2026-12-27T00:18:36+00:00,2026-12-27T00:14:23+00:00,FR*V75*EPX16*17*1,Disponible,available,77 Boulevard Exelmans 75016 Paris,16e Arrondissement,48.8433,2.2595
+2026-12-27T00:18:36+00:00,2026-12-27T00:17:23+00:00,FR*V75*EPX15*04*4,Disponible,available,19 Rue Leblanc 75015 Paris,15e Arrondissement,48.83984,2.273328
+2026-12-27T00:18:36+00:00,2026-12-27T00:13:32+00:00,FR*V75*EPX13*02*6,Disponible,available,131 Rue de Chevaleret 75013 Paris,13e Arrondissement,48.83186,2.372548
+2026-12-27T00:18:36+00:00,2026-12-27T00:15:07+00:00,FR*V75*EPX17*21*1,Disponible,available,42 Rue Brunel 75017 Paris,17e Arrondissement,48.878845,2.2878556
+2026-12-27T00:18:36+00:00,2026-12-27T00:17:02+00:00,FR*V75*EPX11*10*4,Occupé (en charge),occupied,36 Rue Saint-Maur 75011 Paris,11e Arrondissement,48.861534,2.3809278
