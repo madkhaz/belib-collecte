@@ -1,0 +1,18 @@
+collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arrondissement,lat,lon
+2026-12-27T00:03:43+00:00,2026-12-27T00:00:22+00:00,FR*V75*EPX20*03*4,Disponible,available,14 Rue Sorbier 75020 Paris,20e Arrondissement,48.86732,2.3906963
+2026-12-27T00:03:43+00:00,2026-12-27T00:01:43+00:00,FR*V75*EPX02*02*3,En maintenance,out_of_service,7 Rue d'Alexandrie 75002 Paris,Paris centre,48.868008,2.3508835
+2026-12-27T00:03:43+00:00,2026-12-27T00:01:54+00:00,FR*V75*EPX15*15*1,Occupé (en charge),occupied,79 Rue de Lourmel 75015 Paris,15e Arrondissement,48.845108,2.287503
+2026-12-27T00:03:43+00:00,2026-12-27T00:02:44+00:00,FR*V75*EPX12*16*4,Occupé (en charge),occupied,7 Rue de Pommard 75012 Paris,12e Arrondissement,48.835518,2.3850355
+2026-12-27T00:03:43+00:00,2026-12-26T23:58:27+00:00,FR*V75*EPX08*53*3*1,Disponible,available,422 Rue Saint-Honoré 75008 Paris,08e Arrondissement,48.86832,2.323689
+2026-12-27T00:03:43+00:00,2026-12-27T00:02:23+00:00,FR*V75*EPX16*31*3,Disponible,available,59 Avenue Marceau 75016 Paris,16e Arrondissement,48.869892,2.2976446
+2026-12-27T00:03:43+00:00,2026-12-26T23:59:12+00:00,FR*V75*EPX17*05*2,En maintenance,out_of_service,66 Rue de la Jonquière 75017 Paris,17e Arrondissement,48.894165,2.3211582
+2026-12-27T00:03:43+00:00,2026-12-27T00:02:46+00:00,FR*V75*EPX20*11*4,Disponible,available,117 Rue de Lagny 75020 Paris,20e Arrondissement,48.8492,2.4133
+2026-12-27T00:03:43+00:00,2026-12-27T00:01:15+00:00,FR*V75*EPX09*03*3,Occupé (en charge),occupied,28 Rue d'Aumale 75009 Paris,09e Arrondissement,48.878643,2.3347774
+2026-12-27T00:03:43+00:00,2026-12-27T00:00:54+00:00,FR*V75*EPX06*03*1,Disponible,available,2 Rue Mayet 75006 Paris,06e Arrondissement,48.84737,2.3182092
+2026-12-27T00:03:43+00:00,2026-12-26T23:59:15+00:00,FR*V75*EPX06*06*1,Disponible,available,2 Rue de Fleurus 75006 Paris,06e Arrondissement,48.847107,2.332121
+2026-12-27T00:03:43+00:00,2026-12-26T23:58:58+00:00,FR*V75*EPX16*23*2,Occupé (en charge),occupied,18 Avenue Victor Hugo 75016 Paris,16e Arrondissement,48.87244,2.2915578
+2026-12-27T00:03:43+00:00,2026-12-27T00:00:44+00:00,FR*V75*EPX15*16*2,Disponible,available,171 Rue de la Convention 75015 Paris,15e Arrondissement,48.838314,2.2943442
+2026-12-27T00:03:43+00:00,2026-12-26T23:58:59+00:00,FR*V75*EPX16*19*3,Occupé (en charge),occupied,1 Avenue Marceau 75016 Paris,16e Arrondissement,48.8655,2.2996
+2026-12-27T00:03:43+00:00,2026-12-26T23:58:40+00:00,FR*V75*E9013*05*3,Disponible,available,145 Rue de Tolbiac 75013 Paris,13e Arrondissement,48.82604,2.358146
+2026-12-27T00:03:43+00:00,2026-12-27T00:02:22+00:00,FR*V75*EPX19*02*7,Disponible,available,61 Avenue de Flandre 75019 Paris,19e Arrondissement,48.888195,2.37308
+2026-12-27T00:03:43+00:00,2026-12-27T00:02:30+00:00,FR*V75*EPX08*11*1,Disponible,available,37 Rue la Boétie 75008 Paris,08e Arrondissement,48.8737,2.314663
