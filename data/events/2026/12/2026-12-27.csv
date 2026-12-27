@@ -487,3 +487,14 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-27T03:45:22+00:00,2026-12-27T03:41:44+00:00,FR*V75*E9012*08*3,Occupé (en charge),occupied,10 Rue Villiot 75012 Paris,12e Arrondissement,48.841206,2.3748827
 2026-12-27T03:45:22+00:00,2026-12-27T03:42:25+00:00,FR*V75*EPX17*05*2,Disponible,available,66 Rue de la Jonquière 75017 Paris,17e Arrondissement,48.894165,2.3211582
 2026-12-27T03:45:22+00:00,2026-12-27T03:44:32+00:00,FR*V75*EPX16*29*4,Occupé (en charge),occupied,8 Rue Rémusat 75016 Paris,16e Arrondissement,48.847847,2.272306
+2026-12-27T03:50:14+00:00,2026-12-27T03:45:24+00:00,FR*V75*EPX18*15*3,Disponible,available,220 Rue Marcadet 75018 Paris,18e Arrondissement,48.892082,2.3331354
+2026-12-27T03:50:14+00:00,2026-12-27T03:48:53+00:00,FR*V75*EPX15*28*1,Occupé (en charge),occupied,108 Rue Balard 75015 Paris,15e Arrondissement,48.8373,2.2787
+2026-12-27T03:50:14+00:00,2026-12-27T03:44:58+00:00,FR*V75*EPX03*02*1,Occupé (en charge),occupied,17 Place de la République 75003 Paris,Paris centre,48.86745,2.3630073
+2026-12-27T03:50:14+00:00,2026-12-27T03:49:28+00:00,FR*V75*EPX15*26*3,Disponible,available,143 Avenue Émile Zola 75015 Paris,15e Arrondissement,48.8472,2.2953
+2026-12-27T03:50:14+00:00,2026-12-27T03:49:56+00:00,FR*V75*EPX18*15*6,Occupé (en charge),occupied,220 Rue Marcadet 75018 Paris,18e Arrondissement,48.892082,2.3331354
+2026-12-27T03:50:14+00:00,2026-12-27T03:48:38+00:00,FR*V75*EPX06*02*6,En maintenance,out_of_service,8 Rue Danton 75006 Paris,06e Arrondissement,48.85262,2.342107
+2026-12-27T03:50:14+00:00,2026-12-27T03:45:33+00:00,FR*V75*EPX12*58*5*1,Disponible,available,80 rue de Reuilly 75012 Paris,12e Arrondissement,48.843143,2.3912842
+2026-12-27T03:50:14+00:00,2026-12-27T03:45:48+00:00,FR*V75*EPX13*02*2,En maintenance,out_of_service,131 Rue de Chevaleret 75013 Paris,13e Arrondissement,48.83186,2.372548
+2026-12-27T03:50:14+00:00,2026-12-27T03:49:05+00:00,FR*V75*EPX17*05*2,En maintenance,out_of_service,66 Rue de la Jonquière 75017 Paris,17e Arrondissement,48.894165,2.3211582
+2026-12-27T03:50:14+00:00,2026-12-27T03:46:40+00:00,FR*V75*EPX02*06*4,Disponible,available,24 Rue de la Paix 75002 Paris,Paris centre,48.869926,2.3320835
+2026-12-27T03:50:14+00:00,2026-12-27T03:46:43+00:00,FR*V75*EPX15*04*4,En maintenance,out_of_service,19 Rue Leblanc 75015 Paris,15e Arrondissement,48.83984,2.273328
