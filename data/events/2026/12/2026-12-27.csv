@@ -8056,3 +8056,7 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-27T23:46:59+00:00,2026-12-27T23:42:30+00:00,FR*V75*EPX17*18*5,Disponible,available,77 Avenue de Wagram 75017 Paris,17e Arrondissement,48.88003,2.2995074
 2026-12-27T23:46:59+00:00,2026-12-27T23:43:40+00:00,FR*V75*E9016*08*1,Disponible,available,15 Boulevard Murat 75016 Paris,16e Arrondissement,48.846653,2.258213
 2026-12-27T23:46:59+00:00,2026-12-27T23:45:51+00:00,FR*V75*EPX11*18*3,Disponible,available,105 avenue de la République 75011 Paris,11e Arrondissement,48.86322,2.3862243
+2026-12-27T23:52:08+00:00,2026-12-27T23:47:31+00:00,FR*V75*EPX01*04*2,Disponible,available,12 Rue des Pyramides 75001 Paris,Paris centre,48.86486,2.3329713
+2026-12-27T23:52:08+00:00,2026-12-27T23:51:08+00:00,FR*V75*EPX04*03*2,Occupé (en charge),occupied,13 Rue Malher 75004 Paris,Paris centre,48.85648,2.361378
+2026-12-27T23:52:08+00:00,2026-12-27T23:48:01+00:00,FR*V75*EPX15*12*5,Occupé (en charge),occupied,44 Rue Paul Barruel 75015 Paris,15e Arrondissement,48.837364,2.3059905
+2026-12-27T23:52:08+00:00,2026-12-27T23:51:54+00:00,FR*V75*EPX12*11*2,Disponible,available,3 Rue Henard 75012 Paris,12e Arrondissement,48.84154,2.389211
