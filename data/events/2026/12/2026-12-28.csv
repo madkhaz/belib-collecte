@@ -85,3 +85,9 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-28T00:46:01+00:00,2026-12-28T00:40:24+00:00,FR*V75*EPX12*15*3,Disponible,available,26 Rue Claude Decaen 75012 Paris,12e Arrondissement,48.83519,2.4002905
 2026-12-28T00:46:01+00:00,2026-12-28T00:43:48+00:00,FR*V75*EPX11*06*2,Occupé (en charge),occupied,63 Boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.86023,2.3719914
 2026-12-28T00:46:01+00:00,2026-12-28T00:44:51+00:00,FR*V75*EPX20*01*3,En maintenance,out_of_service,25 Rue de la Plaine 75020 Paris,20e Arrondissement,48.85006,2.4019644
+2026-12-28T00:50:54+00:00,2026-12-28T00:47:48+00:00,FR*V75*E9005*01*1,Occupé (en charge),occupied,17 Place du Panthéon 75005 Paris,05e Arrondissement,48.845715,2.345032
+2026-12-28T00:50:54+00:00,2026-12-28T00:48:02+00:00,FR*V75*EPX02*02*3,Occupé (en charge),occupied,7 Rue d'Alexandrie 75002 Paris,Paris centre,48.868008,2.3508835
+2026-12-28T00:50:54+00:00,2026-12-28T00:46:20+00:00,FR*V75*EPX11*06*3,Disponible,available,63 Boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.86023,2.3719914
+2026-12-28T00:50:54+00:00,2026-12-28T00:49:59+00:00,FR*V75*EPX11*12*6,Occupé (en charge),occupied,125 Bis Avenue Parmentier 75011 Paris,11e Arrondissement,48.86908,2.371679
+2026-12-28T00:50:54+00:00,2026-12-28T00:47:44+00:00,FR*V75*EPX16*18*2,Occupé (en charge),occupied,157 Boulevard Murat 75016 Paris,16e Arrondissement,48.8379,2.2628
+2026-12-28T00:50:54+00:00,2026-12-28T00:49:49+00:00,FR*V75*EPX12*08*4,Disponible,available,2 Rue Fabre d'Églantine 75012 Paris,12e Arrondissement,48.845577,2.3953738
