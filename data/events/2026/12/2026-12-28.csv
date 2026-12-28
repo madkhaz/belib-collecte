@@ -505,3 +505,18 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-28T05:55:29+00:00,2026-12-28T05:54:39+00:00,FR*V75*EPX09*09*1,Occupé (en charge),occupied,56 Rue la Fayette 75009 Paris,09e Arrondissement,48.875465,2.342083
 2026-12-28T05:55:29+00:00,2026-12-28T05:52:52+00:00,FR*V75*EPX04*04*3,Disponible,available,9 Boulevard Bourdon 75004 Paris,Paris centre,48.848423,2.366004
 2026-12-28T05:55:29+00:00,2026-12-28T05:51:59+00:00,FR*V75*EPX08*07*6,Occupé (en charge),occupied,73 Rue de Rome 75008 Paris,08e Arrondissement,48.881832,2.32056
+2026-12-28T06:00:21+00:00,2026-12-28T05:56:06+00:00,FR*V75*EPX20*09*6,Disponible,available,6 Rue Guébriant 75020 Paris,20e Arrondissement,48.8731,2.4092
+2026-12-28T06:00:21+00:00,2026-12-28T05:57:25+00:00,FR*V75*EPX11*02*1,Disponible,available,162 Rue de la Roquette 75011 Paris,11e Arrondissement,48.858604,2.384125
+2026-12-28T06:00:21+00:00,2026-12-28T05:54:56+00:00,FR*V75*EHBSAE*PDA*03*2,Occupé (en charge),occupied,1-3 Av. du Général Sarrail 75016 Paris,16e Arrondissement,48.846973,2.2558389
+2026-12-28T06:00:21+00:00,2026-12-28T05:55:23+00:00,FR*V75*EPX13*01*1,Disponible,available,77 Rue Nationale 75013 Paris,13e Arrondissement,48.826855,2.3665764
+2026-12-28T06:00:21+00:00,2026-12-28T05:59:50+00:00,FR*V75*EPX16*08*2,Occupé (en charge),occupied,14 Avenue Théophile Gauthier 75016 Paris,16e Arrondissement,48.850754,2.2739246
+2026-12-28T06:00:21+00:00,2026-12-28T05:55:23+00:00,FR*V75*EPX08*07*5,Occupé (en charge),occupied,73 Rue de Rome 75008 Paris,08e Arrondissement,48.881832,2.32056
+2026-12-28T06:00:21+00:00,2026-12-28T05:55:35+00:00,FR*V75*E9005*02*1,En maintenance,out_of_service,55 Rue Monge 75005 Paris,05e Arrondissement,48.84477,2.35242
+2026-12-28T06:00:21+00:00,2026-12-28T05:57:03+00:00,FR*V75*EPX13*11*1,Occupé (en charge),occupied,24 Rue des Frigos 75013 Paris,13e Arrondissement,48.83171,2.379246
+2026-12-28T06:00:21+00:00,2026-12-28T05:56:45+00:00,FR*V75*EPX08*02*1,Occupé (en charge),occupied,19 Rue du Chateaubriand 75008 Paris,08e Arrondissement,48.873478,2.3008885
+2026-12-28T06:00:21+00:00,2026-12-28T05:59:11+00:00,FR*V75*E9005*02*3,En maintenance,out_of_service,55 Rue Monge 75005 Paris,05e Arrondissement,48.84477,2.35242
+2026-12-28T06:00:21+00:00,2026-12-28T05:57:47+00:00,FR*V75*EPX08*16*1,Occupé (en charge),occupied,12 Avenue de Messine 75008 Paris,08e Arrondissement,48.87593,2.314194
+2026-12-28T06:00:21+00:00,2026-12-28T05:58:15+00:00,FR*V75*E9005*02*2,Occupé (en charge),occupied,55 Rue Monge 75005 Paris,05e Arrondissement,48.84477,2.35242
+2026-12-28T06:00:21+00:00,2026-12-28T05:58:51+00:00,FR*V75*EPX15*09*4,Occupé (en charge),occupied,74 Rue Vasco de Gama 75015 Paris,15e Arrondissement,48.835426,2.2851648
+2026-12-28T06:00:21+00:00,2026-12-28T05:57:24+00:00,FR*V75*EPX12*08*4,Occupé (en charge),occupied,2 Rue Fabre d'Églantine 75012 Paris,12e Arrondissement,48.845577,2.3953738
+2026-12-28T06:00:21+00:00,2026-12-28T05:59:11+00:00,FR*V75*EPX17*14*6,Disponible,available,2 Rue Georges Berger 75017 Paris,17e Arrondissement,48.8809,2.3099
