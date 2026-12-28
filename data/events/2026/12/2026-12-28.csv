@@ -208,3 +208,11 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-28T02:17:44+00:00,2026-12-28T02:16:51+00:00,FR*V75*EPX16*24*4,Occupé (en charge),occupied,51 Avenue Raymond Poincaré 75016 Paris,16e Arrondissement,48.86697,2.2858796
 2026-12-28T02:17:44+00:00,2026-12-28T01:58:45+00:00,FR*V75*E9007*04*3,Inconnu,unknown,35 Rue du Bac 75007 Paris,07e Arrondissement,48.857124,2.327753
 2026-12-28T02:17:44+00:00,2026-12-28T01:58:45+00:00,FR*V75*E9007*04*2,Inconnu,unknown,35 Rue du Bac 75007 Paris,07e Arrondissement,48.857124,2.327753
+2026-12-28T02:22:37+00:00,2026-12-28T02:21:04+00:00,FR*V75*EPX16*21*1,Disponible,available,55 Rue d'Auteuil 75016 Paris,16e Arrondissement,48.8478,2.2636
+2026-12-28T02:22:37+00:00,2026-12-28T02:21:29+00:00,FR*V75*EPX20*10*1,En maintenance,out_of_service,2 Rue des Couronnes 75020 Paris,20e Arrondissement,48.8692,2.3809
+2026-12-28T02:22:37+00:00,2026-12-28T02:20:10+00:00,FR*V75*EPX07*09*5,Occupé (en charge),occupied,142 Rue du Bac 75007 Paris,07e Arrondissement,48.85082,2.3237967
+2026-12-28T02:22:37+00:00,2026-12-28T02:18:41+00:00,FR*V75*EPX17*18*5,En maintenance,out_of_service,77 Avenue de Wagram 75017 Paris,17e Arrondissement,48.88003,2.2995074
+2026-12-28T02:22:37+00:00,2026-12-28T02:17:10+00:00,FR*V75*EPX10*05*5,En maintenance,out_of_service,31 Rue Beaurepaire 75010 Paris,10e Arrondissement,48.87119,2.364206
+2026-12-28T02:22:37+00:00,2026-12-28T02:18:19+00:00,FR*V75*EPX13*27*5,Disponible,available,189 Rue Tolbiac 75013 Paris,13e Arrondissement,48.82583,2.35127
+2026-12-28T02:22:37+00:00,2026-12-28T02:19:05+00:00,FR*V75*E9006*01*1,Disponible,available,7 Rue Danton 75006 Paris,06e Arrondissement,48.85246,2.341483
+2026-12-28T02:22:37+00:00,2026-12-28T02:20:14+00:00,FR*V75*EPX19*11*3,En maintenance,out_of_service,82 Rue de Crimée 75019 Paris,19e Arrondissement,48.8824,2.3866
