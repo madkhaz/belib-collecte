@@ -313,3 +313,9 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-28T03:59:32+00:00,2026-12-28T03:54:27+00:00,FR*V75*EPX15*16*4,Occupé (en charge),occupied,171 Rue de la Convention 75015 Paris,15e Arrondissement,48.838314,2.2943442
 2026-12-28T03:59:32+00:00,2026-12-28T03:57:22+00:00,FR*V75*EPX11*09*3,Disponible,available,2 Avenue de Taillebourg 75011 Paris,11e Arrondissement,48.84948,2.397761
 2026-12-28T03:59:32+00:00,2026-12-28T03:56:24+00:00,FR*V75*EPX08*16*5,En maintenance,out_of_service,12 Avenue de Messine 75008 Paris,08e Arrondissement,48.87593,2.314194
+2026-12-28T04:04:24+00:00,2026-12-28T04:00:49+00:00,FR*V75*EPX17*13*4,Disponible,available,181 quater Avenue de Clichy 75017 Paris,17e Arrondissement,48.8935,2.3148
+2026-12-28T04:04:24+00:00,2026-12-28T04:03:08+00:00,FR*V75*EPX04*04*5,Disponible,available,9 Boulevard Bourdon 75004 Paris,Paris centre,48.848423,2.366004
+2026-12-28T04:04:24+00:00,2026-12-28T04:02:24+00:00,FR*V75*EPX04*04*4,Occupé (en charge),occupied,9 Boulevard Bourdon 75004 Paris,Paris centre,48.848423,2.366004
+2026-12-28T04:04:24+00:00,2026-12-28T04:02:35+00:00,FR*V75*E9015*02*3,Occupé (en charge),occupied,16/18 Avenue du Maine 75015 Paris,15e Arrondissement,48.843754,2.320272
+2026-12-28T04:04:24+00:00,2026-12-28T03:59:02+00:00,FR*V75*EPX08*16*5,Disponible,available,12 Avenue de Messine 75008 Paris,08e Arrondissement,48.87593,2.314194
+2026-12-28T04:04:24+00:00,2026-12-28T03:58:32+00:00,FR*V75*EPX15*14*5,Disponible,available,95 Rue des Morillons 75015 Paris,15e Arrondissement,48.831997,2.3048475
