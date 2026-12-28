@@ -8932,3 +8932,26 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-28T22:32:03+00:00,2026-12-28T22:31:15+00:00,FR*V75*EPX08*21*5,Occupé (en charge),occupied,19 Rue Tronchet 75008 Paris,08e Arrondissement,48.87236,2.326167
 2026-12-28T22:32:03+00:00,2026-12-28T22:27:36+00:00,FR*V75*EPX14*12*2,En maintenance,out_of_service,145 Rue Raymond Losserand 75014 Paris,14e Arrondissement,48.83126,2.313088
 2026-12-28T22:32:03+00:00,2026-12-28T22:30:00+00:00,FR*V75*EPX11*05*1,Disponible,available,8 Boulevard Voltaire 75011 Paris,11e Arrondissement,48.865765,2.3664377
+2026-12-28T22:36:56+00:00,2026-12-28T22:33:32+00:00,FR*V75*EPX17*21*3,Disponible,available,42 Rue Brunel 75017 Paris,17e Arrondissement,48.878845,2.2878556
+2026-12-28T22:36:56+00:00,2026-12-28T22:33:37+00:00,FR*V75*E9012*08*2,Disponible,available,10 Rue Villiot 75012 Paris,12e Arrondissement,48.841206,2.3748827
+2026-12-28T22:36:56+00:00,2026-12-28T22:35:53+00:00,FR*V75*EPX07*07*2,Occupé (en charge),occupied,76 Boulevard de la Tour-Maubourg 75007 Paris,07e Arrondissement,48.856014,2.3097644
+2026-12-28T22:36:56+00:00,2026-12-28T22:32:50+00:00,FR*V75*EPX06*01*5,Disponible,available,9 Rue Lobineau 75006 Paris,06e Arrondissement,48.8516,2.3361368
+2026-12-28T22:36:56+00:00,2026-12-28T22:35:03+00:00,FR*V75*EPX12*18*5,Disponible,available,5 boulevard de Bercy 75012 Paris,12e Arrondissement,48.84036,2.378739
+2026-12-28T22:36:56+00:00,2026-12-28T22:35:25+00:00,FR*V75*EPX16*18*4,Disponible,available,157 Boulevard Murat 75016 Paris,16e Arrondissement,48.8379,2.2628
+2026-12-28T22:36:56+00:00,2026-12-28T22:33:29+00:00,FR*V75*EPX12*14*5,Disponible,available,7 boulevard de Picpus 75012 Paris,12e Arrondissement,48.840687,2.400428
+2026-12-28T22:36:56+00:00,2026-12-28T22:35:39+00:00,FR*V75*EPX11*06*3,En maintenance,out_of_service,63 Boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.86023,2.3719914
+2026-12-28T22:36:56+00:00,2026-12-28T22:33:11+00:00,FR*V75*EPX12*18*7,Disponible,available,5 boulevard de Bercy 75012 Paris,12e Arrondissement,48.84036,2.378739
+2026-12-28T22:36:56+00:00,2026-12-28T22:33:30+00:00,FR*V75*E9012*08*1,Disponible,available,10 Rue Villiot 75012 Paris,12e Arrondissement,48.841206,2.3748827
+2026-12-28T22:36:56+00:00,2026-12-28T22:35:10+00:00,FR*V75*EPX10*11*1,Disponible,available,15 Rue Rocroy 75010 Paris,10e Arrondissement,48.880123,2.3509617
+2026-12-28T22:36:56+00:00,2026-12-28T22:34:30+00:00,FR*V75*EPX07*05*6,Occupé (en charge),occupied,2 Rue Duroc 75007 Paris,07e Arrondissement,48.84828,2.315725
+2026-12-28T22:36:56+00:00,2026-12-28T22:35:10+00:00,FR*V75*EPX11*06*2,Occupé (en charge),occupied,63 Boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.86023,2.3719914
+2026-12-28T22:36:56+00:00,2026-12-28T22:34:37+00:00,FR*V75*E9012*03*1,Disponible,available,66 Cours de Vincennes 75012 Paris,12e Arrondissement,48.847218,2.404712
+2026-12-28T22:36:56+00:00,2026-12-28T22:34:40+00:00,FR*V75*EPX15*05*5,Disponible,available,192 Rue de la Croix Nivert 75015 Paris,15e Arrondissement,48.838886,2.2892983
+2026-12-28T22:36:56+00:00,2026-12-28T22:35:26+00:00,FR*V75*EPX12*16*2,Disponible,available,7 Rue de Pommard 75012 Paris,12e Arrondissement,48.835518,2.3850355
+2026-12-28T22:36:56+00:00,2026-12-28T22:31:59+00:00,FR*V75*EPX12*20*5,Disponible,available,88 Rue de Bercy 75012 Paris,12e Arrondissement,48.838615,2.3818836
+2026-12-28T22:36:56+00:00,2026-12-28T22:34:48+00:00,FR*V75*EPX12*20*2,Disponible,available,88 Rue de Bercy 75012 Paris,12e Arrondissement,48.838615,2.3818836
+2026-12-28T22:36:56+00:00,2026-12-28T22:33:03+00:00,FR*V75*EPX14*11*5,Occupé (en charge),occupied,34 Avenue Jean Moulin 75014 Paris,14e Arrondissement,48.82668,2.3237355
+2026-12-28T22:36:56+00:00,2026-12-28T22:33:08+00:00,FR*V75*EPX14*12*2,Disponible,available,145 Rue Raymond Losserand 75014 Paris,14e Arrondissement,48.83126,2.313088
+2026-12-28T22:36:56+00:00,2026-12-28T22:32:42+00:00,FR*V75*EPX11*07*2,Occupé (en charge),occupied,2 Rue du Commandant Lamy 75011 Paris,11e Arrondissement,48.85579,2.374203
+2026-12-28T22:36:56+00:00,2026-12-28T22:34:10+00:00,FR*V75*EPX04*08*3,Occupé (en charge),occupied,37 Rue Sainte-Croix de la Bretonnerie 75004 Paris,Paris centre,48.858505,2.3543751
+2026-12-28T22:36:56+00:00,2026-12-28T22:35:22+00:00,FR*V75*EPX17*23*4,Disponible,available,28 Avenue de la Porte de Villiers 75017 Paris,17e Arrondissement,48.885426,2.2849722
