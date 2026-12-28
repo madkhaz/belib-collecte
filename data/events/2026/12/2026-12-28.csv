@@ -171,3 +171,8 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-28T01:39:55+00:00,2026-12-28T01:37:07+00:00,FR*V75*EPX12*12*3,Disponible,available,44 Rue des Pirogues de Bercy 75012 Paris,12e Arrondissement,48.833412,2.388111
 2026-12-28T01:39:55+00:00,2026-12-28T01:37:18+00:00,FR*V75*EPX06*06*1,Disponible,available,2 Rue de Fleurus 75006 Paris,06e Arrondissement,48.847107,2.332121
 2026-12-28T01:39:55+00:00,2026-12-28T01:37:36+00:00,FR*V75*EPX15*30*4,Disponible,available,3 Rue Olivier de Serres 75015 Paris,15e Arrondissement,48.837017,2.2986736
+2026-12-28T01:44:47+00:00,2026-12-28T01:40:34+00:00,FR*V75*EPX09*03*3,Disponible,available,28 Rue d'Aumale 75009 Paris,09e Arrondissement,48.878643,2.3347774
+2026-12-28T01:44:47+00:00,2026-12-28T01:43:21+00:00,FR*V75*EPX11*18*3,En maintenance,out_of_service,105 avenue de la République 75011 Paris,11e Arrondissement,48.86322,2.3862243
+2026-12-28T01:44:47+00:00,2026-12-28T01:43:33+00:00,FR*V75*EPX19*11*1,Disponible,available,82 Rue de Crimée 75019 Paris,19e Arrondissement,48.8824,2.3866
+2026-12-28T01:44:47+00:00,2026-12-28T01:40:17+00:00,FR*V75*EPX16*42*2*1,Disponible,available,5-7 Boulevard Murat 75016 Paris,16e Arrondissement,48.847607,2.2590032
+2026-12-28T01:44:47+00:00,2026-12-28T01:43:09+00:00,FR*V75*EPX19*11*3,Disponible,available,82 Rue de Crimée 75019 Paris,19e Arrondissement,48.8824,2.3866
