@@ -8704,3 +8704,9 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-28T21:57:41+00:00,2026-12-28T21:56:35+00:00,FR*V75*EPX13*06*4,Occupé (en charge),occupied,12 Rue Darmesteter 75013 Paris,13e Arrondissement,48.82315,2.3753989
 2026-12-28T21:57:41+00:00,2026-12-28T21:53:20+00:00,FR*V75*EPX12*17*2,Disponible,available,122 ter Rue de Picpus 75012 Paris,12e Arrondissement,48.837315,2.4022446
 2026-12-28T21:57:41+00:00,2026-12-28T21:55:50+00:00,FR*V75*EPX16*30*7,Disponible,available,137 Rue de la Pompe 75016 Paris,16e Arrondissement,48.867313,2.280347
+2026-12-28T21:57:56+00:00,2026-12-28T21:57:10+00:00,FR*V75*E9020*01*1,Occupé (en charge),occupied,13 Avenue du Père Lachaise 75020 Paris,20e Arrondissement,48.86424,2.397724
+2026-12-28T21:57:56+00:00,2026-12-28T21:57:04+00:00,FR*V75*EPX11*06*3,Occupé (en charge),occupied,63 Boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.86023,2.3719914
+2026-12-28T21:57:56+00:00,2026-12-28T21:57:11+00:00,FR*V75*EPX15*32*1,Disponible,available,15 Rue Olier 75015 Paris,15e Arrondissement,48.835197,2.2914295
+2026-12-28T21:57:56+00:00,2026-12-28T21:57:13+00:00,FR*V75*EPX08*20*2,Disponible,available,40 Rue de Courcelles 75008 Paris,08e Arrondissement,48.876186,2.3082976
+2026-12-28T21:57:56+00:00,2026-12-28T21:56:52+00:00,FR*V75*EPX18*08*1,Disponible,available,28 Rue Championnet 75018 Paris,18e Arrondissement,48.8954,2.35
+2026-12-28T21:57:56+00:00,2026-12-28T21:57:26+00:00,FR*V75*EPX17*13*1,Disponible,available,181 quater Avenue de Clichy 75017 Paris,17e Arrondissement,48.8935,2.3148
