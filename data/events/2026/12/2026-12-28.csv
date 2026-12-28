@@ -228,3 +228,11 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-28T02:37:14+00:00,2026-12-28T02:34:07+00:00,FR*V75*EPX08*05*2,Occupé (en charge),occupied,42 Avenue de Friedland 75008 Paris,08e Arrondissement,48.874165,2.2976358
 2026-12-28T02:37:14+00:00,2026-12-28T02:32:48+00:00,FR*V75*EPX15*16*4,En maintenance,out_of_service,171 Rue de la Convention 75015 Paris,15e Arrondissement,48.838314,2.2943442
 2026-12-28T02:37:14+00:00,2026-12-28T02:36:48+00:00,FR*V75*EPX08*14*6,Occupé (en charge),occupied,44 Avenue George V 75008 Paris,08e Arrondissement,48.87057,2.301121
+2026-12-28T02:48:45+00:00,2026-12-28T02:37:36+00:00,FR*V75*EPX17*19*7,Occupé (en charge),occupied,19 Rue Brémontier 75017 Paris,17e Arrondissement,48.884953,2.3035011
+2026-12-28T02:48:45+00:00,2026-12-28T02:42:59+00:00,FR*V75*EPX16*02*2,Disponible,available,20 Avenue Raphaël 75016 Paris,16e Arrondissement,48.85926,2.267881
+2026-12-28T02:48:45+00:00,2026-12-28T02:39:25+00:00,FR*V75*EPX10*05*5,Occupé (en charge),occupied,31 Rue Beaurepaire 75010 Paris,10e Arrondissement,48.87119,2.364206
+2026-12-28T02:48:45+00:00,2026-12-28T02:41:31+00:00,FR*V75*EPX04*04*5,Occupé (en charge),occupied,9 Boulevard Bourdon 75004 Paris,Paris centre,48.848423,2.366004
+2026-12-28T02:48:45+00:00,2026-12-28T02:46:53+00:00,FR*V75*E9007*04*3,Disponible,available,35 Rue du Bac 75007 Paris,07e Arrondissement,48.857124,2.327753
+2026-12-28T02:48:45+00:00,2026-12-28T02:45:15+00:00,FR*V75*EPX09*06*1,En maintenance,out_of_service,13 Rue du conservatoire 75009 Paris,09e Arrondissement,48.87359,2.3466527
+2026-12-28T02:48:45+00:00,2026-12-28T02:46:18+00:00,FR*V75*E9016*06*1,Occupé (en charge),occupied,45 Avenue Victor Hugo 75016 Paris,16e Arrondissement,48.871464,2.289894
+2026-12-28T02:48:45+00:00,2026-12-28T02:46:53+00:00,FR*V75*E9007*04*2,Disponible,available,35 Rue du Bac 75007 Paris,07e Arrondissement,48.857124,2.327753
