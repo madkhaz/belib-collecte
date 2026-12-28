@@ -57,3 +57,9 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-28T00:26:15+00:00,2026-12-28T00:22:37+00:00,FR*V75*EPX06*06*1,Disponible,available,2 Rue de Fleurus 75006 Paris,06e Arrondissement,48.847107,2.332121
 2026-12-28T00:26:15+00:00,2026-12-28T00:23:04+00:00,FR*V75*EPX18*07*4,Disponible,available,1 Rue Jean-François Lépine 75018 Paris,18e Arrondissement,48.8861,2.3591
 2026-12-28T00:26:15+00:00,2026-12-28T00:25:50+00:00,FR*V75*EPX02*03*2,Disponible,available,43 Rue Vivienne 75002 Paris,Paris centre,48.870564,2.3408933
+2026-12-28T00:31:25+00:00,2026-12-28T00:27:07+00:00,FR*V75*EPX03*02*2,Disponible,available,17 Place de la République 75003 Paris,Paris centre,48.86745,2.3630073
+2026-12-28T00:31:25+00:00,2026-12-28T00:26:27+00:00,FR*V75*EPX10*09*3,Disponible,available,55 boulevard de la Villette 75010 Paris,10e Arrondissement,48.87565,2.372715
+2026-12-28T00:31:25+00:00,2026-12-28T00:25:58+00:00,FR*V75*EPX10*02*5,Disponible,available,2 Rue Sibour 75010 Paris,10e Arrondissement,48.875076,2.3587236
+2026-12-28T00:31:25+00:00,2026-12-28T00:30:44+00:00,FR*V75*EPX11*18*3,Disponible,available,105 avenue de la République 75011 Paris,11e Arrondissement,48.86322,2.3862243
+2026-12-28T00:31:25+00:00,2026-12-28T00:29:16+00:00,FR*V75*EPX13*12*2,Occupé (en charge),occupied,12 Rue Gouthière 75013 Paris,13e Arrondissement,48.820423,2.3512075
+2026-12-28T00:31:25+00:00,2026-12-28T00:29:26+00:00,FR*V75*EPX11*15*2,Disponible,available,104 Avenue Ledru Rollin 75011 Paris,11e Arrondissement,48.85189,2.376434
