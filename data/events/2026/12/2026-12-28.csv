@@ -186,3 +186,8 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-28T01:58:15+00:00,2026-12-28T01:44:09+00:00,FR*V75*EPX09*02*3,Disponible,available,21 Rue de Chateaudun 75009 Paris,09e Arrondissement,48.87592,2.3382897
 2026-12-28T01:58:15+00:00,2026-12-28T01:56:31+00:00,FR*V75*EPX19*05*7,Occupé (en charge),occupied,126 Rue d'Aubervilliers 75019 Paris,19e Arrondissement,48.8917,2.3691
 2026-12-28T01:58:15+00:00,2026-12-28T01:55:37+00:00,FR*V75*EPX19*11*3,En maintenance,out_of_service,82 Rue de Crimée 75019 Paris,19e Arrondissement,48.8824,2.3866
+2026-12-28T02:03:08+00:00,2026-12-28T01:59:55+00:00,FR*V75*EPX17*13*3,Disponible,available,181 quater Avenue de Clichy 75017 Paris,17e Arrondissement,48.8935,2.3148
+2026-12-28T02:03:08+00:00,2026-12-28T02:01:43+00:00,FR*V75*E9009*01*3,Disponible,available,31 Boulevard de Clichy 75009 Paris,09e Arrondissement,48.88264,2.335728
+2026-12-28T02:03:08+00:00,2026-12-28T02:01:38+00:00,FR*V75*EPX16*29*4,Occupé (en charge),occupied,8 Rue Rémusat 75016 Paris,16e Arrondissement,48.847847,2.272306
+2026-12-28T02:03:08+00:00,2026-12-28T02:00:21+00:00,FR*V75*EPX17*18*5,En maintenance,out_of_service,77 Avenue de Wagram 75017 Paris,17e Arrondissement,48.88003,2.2995074
+2026-12-28T02:03:08+00:00,2026-12-28T02:01:13+00:00,FR*V75*EPX20*03*1,Occupé (en charge),occupied,14 Rue Sorbier 75020 Paris,20e Arrondissement,48.86732,2.3906963
