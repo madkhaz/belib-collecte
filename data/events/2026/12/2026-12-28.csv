@@ -392,3 +392,15 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-28T05:07:56+00:00,2026-12-28T05:05:12+00:00,FR*V75*EPX10*05*6,Occupé (en charge),occupied,31 Rue Beaurepaire 75010 Paris,10e Arrondissement,48.87119,2.364206
 2026-12-28T05:07:56+00:00,2026-12-28T05:03:22+00:00,FR*V75*EPX16*18*3,Disponible,available,157 Boulevard Murat 75016 Paris,16e Arrondissement,48.8379,2.2628
 2026-12-28T05:07:56+00:00,2026-12-28T05:03:37+00:00,FR*V75*EPX17*20*2,Disponible,available,28 Avenue Carnot 75017 Paris,17e Arrondissement,48.87683,2.2928
+2026-12-28T05:12:49+00:00,2026-12-28T05:07:59+00:00,FR*V75*EPX02*06*5,Disponible,available,24 Rue de la Paix 75002 Paris,Paris centre,48.869926,2.3320835
+2026-12-28T05:12:49+00:00,2026-12-28T05:10:55+00:00,FR*V75*EPX07*07*6,Disponible,available,76 Boulevard de la Tour-Maubourg 75007 Paris,07e Arrondissement,48.856014,2.3097644
+2026-12-28T05:12:49+00:00,2026-12-28T05:07:46+00:00,FR*V75*EPX17*22*1,Disponible,available,28 Avenue de Niel 75017 Paris,17e Arrondissement,48.88103,2.2956283
+2026-12-28T05:12:49+00:00,2026-12-28T05:10:27+00:00,FR*V75*EPX20*10*1,En maintenance,out_of_service,2 Rue des Couronnes 75020 Paris,20e Arrondissement,48.8692,2.3809
+2026-12-28T05:12:49+00:00,2026-12-28T05:07:39+00:00,FR*V75*EPX15*20*3,Disponible,available,43 Rue du Docteur Finlay 75015 Paris,15e Arrondissement,48.8512,2.2913
+2026-12-28T05:12:49+00:00,2026-12-28T05:11:31+00:00,FR*V75*EPX03*03*5,Occupé (en charge),occupied,87 Boulevard Beaumarchais 75003 Paris,Paris centre,48.858967,2.36738
+2026-12-28T05:12:49+00:00,2026-12-28T05:07:09+00:00,FR*V75*EPX17*04*6,Disponible,available,6 Avenue de la Porte Pouchet 75017 Paris,17e Arrondissement,48.897976,2.323452
+2026-12-28T05:12:49+00:00,2026-12-28T05:09:48+00:00,FR*V75*EPX06*06*1,Disponible,available,2 Rue de Fleurus 75006 Paris,06e Arrondissement,48.847107,2.332121
+2026-12-28T05:12:49+00:00,2026-12-28T05:11:55+00:00,FR*V75*EPX03*02*4,Occupé (en charge),occupied,17 Place de la République 75003 Paris,Paris centre,48.86745,2.3630073
+2026-12-28T05:12:49+00:00,2026-12-28T05:10:29+00:00,FR*V75*EPX19*06*5,Disponible,available,8 Rue Adolphe Mille 75019 Paris,19e Arrondissement,48.8886,2.3888
+2026-12-28T05:12:49+00:00,2026-12-28T05:07:28+00:00,FR*V75*EPX15*37*5,Occupé (en charge),occupied,5 Place du Commerce 75015 Paris,15e Arrondissement,48.84545,2.292136
+2026-12-28T05:12:49+00:00,2026-12-28T05:07:34+00:00,FR*V75*EPX15*35*5,Occupé (en charge),occupied,4 Avenue du Maine 75015 Paris,15e Arrondissement,48.844707,2.3198109
