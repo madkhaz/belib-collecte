@@ -105,3 +105,10 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-28T01:00:38+00:00,2026-12-28T00:57:21+00:00,FR*V75*EPX09*04*3,Disponible,available,35 Rue Victor Massé 75009 Paris,09e Arrondissement,48.88109,2.336666
 2026-12-28T01:00:38+00:00,2026-12-28T00:55:53+00:00,FR*V75*EPX11*06*6,En maintenance,out_of_service,63 Boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.86023,2.3719914
 2026-12-28T01:00:38+00:00,2026-12-28T00:59:18+00:00,FR*V75*EPX03*01*3,Disponible,available,204 Rue Saint-Martin 75003 Paris,Paris centre,48.86334,2.3526978
+2026-12-28T01:05:31+00:00,2026-12-28T01:03:06+00:00,FR*V75*EPX20*01*2,Disponible,available,25 Rue de la Plaine 75020 Paris,20e Arrondissement,48.85006,2.4019644
+2026-12-28T01:05:31+00:00,2026-12-28T01:03:09+00:00,FR*V75*EPX20*01*4,Disponible,available,25 Rue de la Plaine 75020 Paris,20e Arrondissement,48.85006,2.4019644
+2026-12-28T01:05:31+00:00,2026-12-28T01:01:52+00:00,FR*V75*EPX03*01*4,Disponible,available,204 Rue Saint-Martin 75003 Paris,Paris centre,48.86334,2.3526978
+2026-12-28T01:05:31+00:00,2026-12-28T01:04:03+00:00,FR*V75*EPX20*10*1,En maintenance,out_of_service,2 Rue des Couronnes 75020 Paris,20e Arrondissement,48.8692,2.3809
+2026-12-28T01:05:31+00:00,2026-12-28T01:02:59+00:00,FR*V75*EPX17*18*5,En maintenance,out_of_service,77 Avenue de Wagram 75017 Paris,17e Arrondissement,48.88003,2.2995074
+2026-12-28T01:05:31+00:00,2026-12-28T01:02:06+00:00,FR*V75*EPX01*04*5,Disponible,available,12 Rue des Pyramides 75001 Paris,Paris centre,48.86486,2.3329713
+2026-12-28T01:05:31+00:00,2026-12-28T01:03:07+00:00,FR*V75*EPX20*01*3,Occupé (en charge),occupied,25 Rue de la Plaine 75020 Paris,20e Arrondissement,48.85006,2.4019644
