@@ -366,3 +366,8 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-28T04:48:26+00:00,2026-12-28T04:25:41+00:00,FR*V75*EPX17*04*2,Disponible,available,6 Avenue de la Porte Pouchet 75017 Paris,17e Arrondissement,48.897976,2.323452
 2026-12-28T04:48:26+00:00,2026-12-28T04:32:11+00:00,FR*V75*EPX08*53*4*1,Disponible,available,422 Rue Saint-Honoré 75008 Paris,08e Arrondissement,48.86832,2.323689
 2026-12-28T04:48:26+00:00,2026-12-28T04:19:07+00:00,FR*V75*EPX13*01*4,Disponible,available,77 Rue Nationale 75013 Paris,13e Arrondissement,48.826855,2.3665764
+2026-12-28T04:53:19+00:00,2026-12-28T04:48:25+00:00,FR*V75*EPX08*05*1,Occupé (en charge),occupied,42 Avenue de Friedland 75008 Paris,08e Arrondissement,48.874165,2.2976358
+2026-12-28T04:53:19+00:00,2026-12-28T04:50:38+00:00,FR*V75*EPX17*18*5,Disponible,available,77 Avenue de Wagram 75017 Paris,17e Arrondissement,48.88003,2.2995074
+2026-12-28T04:53:19+00:00,2026-12-28T04:50:06+00:00,FR*V75*EPX17*18*2,Occupé (en charge),occupied,77 Avenue de Wagram 75017 Paris,17e Arrondissement,48.88003,2.2995074
+2026-12-28T04:53:19+00:00,2026-12-28T04:51:17+00:00,FR*V75*EPX08*21*3,Occupé (en charge),occupied,19 Rue Tronchet 75008 Paris,08e Arrondissement,48.87236,2.326167
+2026-12-28T04:53:19+00:00,2026-12-28T04:46:59+00:00,FR*V75*EPX04*04*4,Disponible,available,9 Boulevard Bourdon 75004 Paris,Paris centre,48.848423,2.366004
