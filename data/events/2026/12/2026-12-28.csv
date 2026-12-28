@@ -8959,3 +8959,23 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-28T22:37:13+00:00,2026-12-28T22:36:28+00:00,FR*V75*EPX13*10*1,Disponible,available,21 Rue Fernand Braudel 75013 Paris,13e Arrondissement,48.83623,2.3724644
 2026-12-28T22:37:13+00:00,2026-12-28T22:36:45+00:00,FR*V75*EPX16*28*6,Disponible,available,23 Boulevard Delessert 75016 Paris,16e Arrondissement,48.85857,2.2851212
 2026-12-28T22:37:13+00:00,2026-12-28T22:36:38+00:00,FR*V75*EPX13*13*1,Disponible,available,24 Rue Vulpian 75013 Paris,13e Arrondissement,48.83105,2.3460584
+2026-12-28T22:42:05+00:00,2026-12-28T22:37:26+00:00,FR*V75*EPX11*55*1*1,Disponible,available,8 boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.85447,2.37017
+2026-12-28T22:42:05+00:00,2026-12-28T22:41:03+00:00,FR*V75*EPX14*06*4,Disponible,available,23 Rue du Départ 75014 Paris,14e Arrondissement,48.842175,2.323305
+2026-12-28T22:42:05+00:00,2026-12-28T22:39:48+00:00,FR*V75*EPX06*07*6,Occupé (en charge),occupied,38 Rue du Four 75006 Paris,06e Arrondissement,48.85245,2.3314662
+2026-12-28T22:42:05+00:00,2026-12-28T22:40:54+00:00,FR*V75*EPX12*16*4,Occupé (en charge),occupied,7 Rue de Pommard 75012 Paris,12e Arrondissement,48.835518,2.3850355
+2026-12-28T22:42:05+00:00,2026-12-28T22:41:02+00:00,FR*V75*EPX12*16*1,Disponible,available,7 Rue de Pommard 75012 Paris,12e Arrondissement,48.835518,2.3850355
+2026-12-28T22:42:05+00:00,2026-12-28T22:40:05+00:00,FR*V75*E9012*05*2,Disponible,available,53 Rue Baron le Roy 75012 Paris,12e Arrondissement,48.833603,2.389173
+2026-12-28T22:42:05+00:00,2026-12-28T22:38:18+00:00,FR*V75*EPX06*06*5,Occupé (en charge),occupied,2 Rue de Fleurus 75006 Paris,06e Arrondissement,48.847107,2.332121
+2026-12-28T22:42:05+00:00,2026-12-28T22:38:06+00:00,FR*V75*EPX13*19*4,Occupé (en charge),occupied,157 Rue Jeanne D'Arc 75013 Paris,13e Arrondissement,48.83656,2.3592348
+2026-12-28T22:42:05+00:00,2026-12-28T22:37:11+00:00,FR*V75*EPX11*09*5,Disponible,available,2 Avenue de Taillebourg 75011 Paris,11e Arrondissement,48.84948,2.397761
+2026-12-28T22:42:05+00:00,2026-12-28T22:38:04+00:00,FR*V75*EPX01*03*6,Disponible,available,14 Rue Bertin Poirée 75001 Paris,Paris centre,48.85881,2.3449502
+2026-12-28T22:42:05+00:00,2026-12-28T22:41:21+00:00,FR*V75*EPX12*16*3,Occupé (en charge),occupied,7 Rue de Pommard 75012 Paris,12e Arrondissement,48.835518,2.3850355
+2026-12-28T22:42:05+00:00,2026-12-28T22:38:27+00:00,FR*V75*EPX15*10*4,Disponible,available,26 Place Etienne Pernet 75015 Paris,15e Arrondissement,48.842594,2.2920513
+2026-12-28T22:42:05+00:00,2026-12-28T22:40:47+00:00,FR*V75*EPX01*03*4,Disponible,available,14 Rue Bertin Poirée 75001 Paris,Paris centre,48.85881,2.3449502
+2026-12-28T22:42:05+00:00,2026-12-28T22:40:21+00:00,FR*V75*EPX15*29*5,Disponible,available,78 Avenue de Suffren 75015 Paris,15e Arrondissement,48.851833,2.2997985
+2026-12-28T22:42:05+00:00,2026-12-28T22:41:01+00:00,FR*V75*EPX08*15*1,Disponible,available,24 Rue de Liège 75008 Paris,08e Arrondissement,48.879597,2.3263307
+2026-12-28T22:42:05+00:00,2026-12-28T22:37:52+00:00,FR*V75*EPX15*15*3,Disponible,available,79 Rue de Lourmel 75015 Paris,15e Arrondissement,48.845108,2.287503
+2026-12-28T22:42:05+00:00,2026-12-28T22:39:51+00:00,FR*V75*EPX05*11*1,Disponible,available,112 Rue Monge 75005 Paris,05e Arrondissement,48.839275,2.3507414
+2026-12-28T22:42:05+00:00,2026-12-28T22:38:00+00:00,FR*V75*EPX05*09*1,Disponible,available,58 Rue Monge 75005 Paris,05e Arrondissement,48.84443,2.3522773
+2026-12-28T22:42:05+00:00,2026-12-28T22:40:04+00:00,FR*V75*EPX17*23*6,Disponible,available,28 Avenue de la Porte de Villiers 75017 Paris,17e Arrondissement,48.885426,2.2849722
+2026-12-28T22:42:05+00:00,2026-12-28T22:40:14+00:00,FR*V75*E9015*01*3,Occupé (en charge),occupied,18 Avenue Emile Zola 75015 Paris,15e Arrondissement,48.846214,2.279884
