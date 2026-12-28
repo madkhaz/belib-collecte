@@ -404,3 +404,13 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-28T05:12:49+00:00,2026-12-28T05:10:29+00:00,FR*V75*EPX19*06*5,Disponible,available,8 Rue Adolphe Mille 75019 Paris,19e Arrondissement,48.8886,2.3888
 2026-12-28T05:12:49+00:00,2026-12-28T05:07:28+00:00,FR*V75*EPX15*37*5,Occupé (en charge),occupied,5 Place du Commerce 75015 Paris,15e Arrondissement,48.84545,2.292136
 2026-12-28T05:12:49+00:00,2026-12-28T05:07:34+00:00,FR*V75*EPX15*35*5,Occupé (en charge),occupied,4 Avenue du Maine 75015 Paris,15e Arrondissement,48.844707,2.3198109
+2026-12-28T05:17:41+00:00,2026-12-28T05:14:26+00:00,FR*V75*EPX17*22*1,En maintenance,out_of_service,28 Avenue de Niel 75017 Paris,17e Arrondissement,48.88103,2.2956283
+2026-12-28T05:17:41+00:00,2026-12-28T05:14:51+00:00,FR*V75*EPX15*03*2,Disponible,available,21 Rue Miollis 75015 Paris,15e Arrondissement,48.845806,2.3038075
+2026-12-28T05:17:41+00:00,2026-12-28T05:14:34+00:00,FR*V75*EPX14*05*3,Disponible,available,1 Rue Boulard 75014 Paris,14e Arrondissement,48.834854,2.3297832
+2026-12-28T05:17:41+00:00,2026-12-28T05:12:49+00:00,FR*V75*EPX20*10*1,Disponible,available,2 Rue des Couronnes 75020 Paris,20e Arrondissement,48.8692,2.3809
+2026-12-28T05:17:41+00:00,2026-12-28T05:13:22+00:00,FR*V75*EPX20*17*4,Disponible,available,105 Rue Pelleport 75020 Paris,20e Arrondissement,48.870655,2.3991733
+2026-12-28T05:17:41+00:00,2026-12-28T05:16:00+00:00,FR*V75*EPX15*35*4,Disponible,available,4 Avenue du Maine 75015 Paris,15e Arrondissement,48.844707,2.3198109
+2026-12-28T05:17:41+00:00,2026-12-28T05:13:31+00:00,FR*V75*EPX12*06*3,Disponible,available,94 Avenue de Saint-Mandé 75012 Paris,12e Arrondissement,48.8444,2.407044
+2026-12-28T05:17:41+00:00,2026-12-28T05:12:47+00:00,FR*V75*EPX16*30*2,Disponible,available,137 Rue de la Pompe 75016 Paris,16e Arrondissement,48.867313,2.280347
+2026-12-28T05:17:41+00:00,2026-12-28T05:16:28+00:00,FR*V75*EPX06*06*1,En maintenance,out_of_service,2 Rue de Fleurus 75006 Paris,06e Arrondissement,48.847107,2.332121
+2026-12-28T05:17:41+00:00,2026-12-28T05:15:42+00:00,FR*V75*EPX07*03*5,Occupé (en charge),occupied,25 Rue Constantine 75007 Paris,07e Arrondissement,48.858727,2.314834
