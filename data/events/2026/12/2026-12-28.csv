@@ -8213,3 +8213,33 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-28T20:29:06+00:00,2026-12-28T20:24:41+00:00,FR*V75*EPX11*07*2,Occupé (en charge),occupied,2 Rue du Commandant Lamy 75011 Paris,11e Arrondissement,48.85579,2.374203
 2026-12-28T20:29:06+00:00,2026-12-28T20:24:49+00:00,FR*V75*EPX19*02*7,Occupé (en charge),occupied,61 Avenue de Flandre 75019 Paris,19e Arrondissement,48.888195,2.37308
 2026-12-28T20:29:06+00:00,2026-12-28T20:27:00+00:00,FR*V75*EPX14*14*2,Disponible,available,8 Avenue de la Porte de Montrouge 75014 Paris,14e Arrondissement,48.82306,2.322823
+2026-12-28T20:33:59+00:00,2026-12-28T20:32:03+00:00,FR*V75*EPX16*16*5,Disponible,available,1 Avenue Georges Mandel 75016 Paris,16e Arrondissement,48.863,2.2858
+2026-12-28T20:33:59+00:00,2026-12-28T20:32:42+00:00,FR*V75*EPX17*06*1,Occupé (en charge),occupied,1 Rue Navier 75017 Paris,18e Arrondissement,48.8955,2.3283
+2026-12-28T20:33:59+00:00,2026-12-28T20:31:21+00:00,FR*V75*EPX16*39*5*1,Occupé (en charge),occupied,89 Av.Kléber 75016 Paris,16e Arrondissement,48.86408,2.2883
+2026-12-28T20:33:59+00:00,2026-12-28T20:30:48+00:00,FR*V75*EPX20*05*6,Disponible,available,158 Boulevard de Charonne 75020 Paris,20e Arrondissement,48.856915,2.3941433
+2026-12-28T20:33:59+00:00,2026-12-28T20:31:24+00:00,FR*V75*EPX16*32*6,Occupé (en charge),occupied,5 Rue du Lieutenant-Colonel Déport 75016 Paris,16e Arrondissement,48.83897,2.255749
+2026-12-28T20:33:59+00:00,2026-12-28T20:33:39+00:00,FR*V75*EPX02*02*3,En maintenance,out_of_service,7 Rue d'Alexandrie 75002 Paris,Paris centre,48.868008,2.3508835
+2026-12-28T20:33:59+00:00,2026-12-28T20:29:06+00:00,FR*V75*EPX09*13*2,Disponible,available,76 Rue de la Victoire 75009 PARIS,09e Arrondissement,48.875435,2.332551
+2026-12-28T20:33:59+00:00,2026-12-28T20:32:31+00:00,FR*V75*EPX08*12*2,Occupé (en charge),occupied,10 Rue de Berri 75008 Paris,08e Arrondissement,48.872448,2.3041663
+2026-12-28T20:33:59+00:00,2026-12-28T20:33:32+00:00,FR*V75*EPX16*07*6,Occupé (en charge),occupied,2 square Tolstoï 75016 Paris,16e Arrondissement,48.8531,2.261698
+2026-12-28T20:33:59+00:00,2026-12-28T20:31:21+00:00,FR*V75*EPX20*09*1,Occupé (en charge),occupied,6 Rue Guébriant 75020 Paris,20e Arrondissement,48.8731,2.4092
+2026-12-28T20:33:59+00:00,2026-12-28T20:32:10+00:00,FR*V75*EPX11*06*3,En maintenance,out_of_service,63 Boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.86023,2.3719914
+2026-12-28T20:33:59+00:00,2026-12-28T20:29:10+00:00,FR*V75*EPX16*24*2,Occupé (en charge),occupied,51 Avenue Raymond Poincaré 75016 Paris,16e Arrondissement,48.86697,2.2858796
+2026-12-28T20:33:59+00:00,2026-12-28T20:31:02+00:00,FR*V75*EPX12*07*1,Disponible,available,20 Boulevard de la Bastille 75012 Paris,12e Arrondissement,48.84837,2.367915
+2026-12-28T20:33:59+00:00,2026-12-28T20:31:07+00:00,FR*V75*EPX13*02*2,En maintenance,out_of_service,131 Rue de Chevaleret 75013 Paris,13e Arrondissement,48.83186,2.372548
+2026-12-28T20:33:59+00:00,2026-12-28T20:31:09+00:00,FR*V75*EPX15*26*6,Occupé (en charge),occupied,143 Avenue Émile Zola 75015 Paris,15e Arrondissement,48.8472,2.2953
+2026-12-28T20:33:59+00:00,2026-12-28T20:31:53+00:00,FR*V75*EPX20*19*1,Disponible,available,137 Rue des Pyrénées 75020 Paris,20e Arrondissement,48.85844,2.402911
+2026-12-28T20:33:59+00:00,2026-12-28T20:31:21+00:00,FR*V75*EPX12*14*4,Disponible,available,7 boulevard de Picpus 75012 Paris,12e Arrondissement,48.840687,2.400428
+2026-12-28T20:33:59+00:00,2026-12-28T20:31:21+00:00,FR*V75*EPX18*06*7,Disponible,available,150 Rue Marcadet 75018 Paris,18e Arrondissement,48.8913,2.3385
+2026-12-28T20:33:59+00:00,2026-12-28T20:31:45+00:00,FR*V75*E9002*03*2,Disponible,available,52 Rue Étienne Marcel 75002 Paris,Paris centre,48.865788,2.342244
+2026-12-28T20:33:59+00:00,2026-12-28T20:29:51+00:00,FR*V75*EPX07*14*1,Disponible,available,2 Rue de Martignac 75007 Paris,07e Arrondissement,48.859367,2.3195393
+2026-12-28T20:33:59+00:00,2026-12-28T20:31:24+00:00,FR*V75*EPX06*07*4,Occupé (en charge),occupied,38 Rue du Four 75006 Paris,06e Arrondissement,48.85245,2.3314662
+2026-12-28T20:33:59+00:00,2026-12-28T20:29:43+00:00,FR*V75*EPX12*06*5,Occupé (en charge),occupied,94 Avenue de Saint-Mandé 75012 Paris,12e Arrondissement,48.8444,2.407044
+2026-12-28T20:33:59+00:00,2026-12-28T20:33:24+00:00,FR*V75*EPX12*02*3,Disponible,available,2 Rue du Charolais 75012 Paris,12e Arrondissement,48.83919,2.387853
+2026-12-28T20:33:59+00:00,2026-12-28T20:31:36+00:00,FR*V75*EPX01*04*4,Occupé (en charge),occupied,12 Rue des Pyramides 75001 Paris,Paris centre,48.86486,2.3329713
+2026-12-28T20:33:59+00:00,2026-12-28T20:31:46+00:00,FR*V75*EPX14*14*6,Occupé (en charge),occupied,8 Avenue de la Porte de Montrouge 75014 Paris,14e Arrondissement,48.82306,2.322823
+2026-12-28T20:33:59+00:00,2026-12-28T20:31:42+00:00,FR*V75*EPX15*04*4,En maintenance,out_of_service,19 Rue Leblanc 75015 Paris,15e Arrondissement,48.83984,2.273328
+2026-12-28T20:33:59+00:00,2026-12-28T20:32:17+00:00,FR*V75*EPX17*07*1,Occupé (en charge),occupied,11 Rue Marguerite Long 75017 Paris,17e Arrondissement,48.8914,2.304
+2026-12-28T20:33:59+00:00,2026-12-28T20:29:32+00:00,FR*V75*EPX08*17*2,Occupé (en charge),occupied,2 Avenue Matignon 75008 Paris,08e Arrondissement,48.87006,2.312597
+2026-12-28T20:33:59+00:00,2026-12-28T20:32:44+00:00,FR*V75*EPX11*06*6,Occupé (en charge),occupied,63 Boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.86023,2.3719914
+2026-12-28T20:33:59+00:00,2026-12-28T20:32:15+00:00,FR*V75*EPX08*09*4,Disponible,available,7 Rue Francois 1er 75008 Paris,08e Arrondissement,48.865772,2.308419
