@@ -377,3 +377,9 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-28T04:58:11+00:00,2026-12-28T04:54:02+00:00,FR*V75*EPX09*09*1,Disponible,available,56 Rue la Fayette 75009 Paris,09e Arrondissement,48.875465,2.342083
 2026-12-28T04:58:11+00:00,2026-12-28T04:57:42+00:00,FR*V75*EPX18*13*6,Disponible,available,62 Rue Ramey 75018 Paris,18e Arrondissement,48.891644,2.344978
 2026-12-28T04:58:11+00:00,2026-12-28T04:54:06+00:00,FR*V75*EPX13*01*4,Occupé (en charge),occupied,77 Rue Nationale 75013 Paris,13e Arrondissement,48.826855,2.3665764
+2026-12-28T05:03:04+00:00,2026-12-28T05:00:13+00:00,FR*V75*EPX04*02*1,Disponible,available,80 Rue François Miron 75004 Paris,Paris centre,48.855366,2.3591938
+2026-12-28T05:03:04+00:00,2026-12-28T05:00:20+00:00,FR*V75*EPX11*09*4,Occupé (en charge),occupied,2 Avenue de Taillebourg 75011 Paris,11e Arrondissement,48.84948,2.397761
+2026-12-28T05:03:04+00:00,2026-12-28T04:59:47+00:00,FR*V75*EPX02*05*3,Occupé (en charge),occupied,36 Rue Etienne Marcel 75002 Paris,Paris centre,48.86502,2.344388
+2026-12-28T05:03:04+00:00,2026-12-28T05:00:50+00:00,FR*V75*EPX06*06*1,En maintenance,out_of_service,2 Rue de Fleurus 75006 Paris,06e Arrondissement,48.847107,2.332121
+2026-12-28T05:03:04+00:00,2026-12-28T04:59:46+00:00,FR*V75*E9007*03*1,Occupé (en charge),occupied,9 Avenue de Villars 75007 Paris,07e Arrondissement,48.852665,2.31368
+2026-12-28T05:03:04+00:00,2026-12-28T04:58:56+00:00,FR*V75*EPX14*06*5,Disponible,available,23 Rue du Départ 75014 Paris,14e Arrondissement,48.842175,2.323305
