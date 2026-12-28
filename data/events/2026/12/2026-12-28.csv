@@ -176,3 +176,13 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-28T01:44:47+00:00,2026-12-28T01:43:33+00:00,FR*V75*EPX19*11*1,Disponible,available,82 Rue de Crimée 75019 Paris,19e Arrondissement,48.8824,2.3866
 2026-12-28T01:44:47+00:00,2026-12-28T01:40:17+00:00,FR*V75*EPX16*42*2*1,Disponible,available,5-7 Boulevard Murat 75016 Paris,16e Arrondissement,48.847607,2.2590032
 2026-12-28T01:44:47+00:00,2026-12-28T01:43:09+00:00,FR*V75*EPX19*11*3,Disponible,available,82 Rue de Crimée 75019 Paris,19e Arrondissement,48.8824,2.3866
+2026-12-28T01:58:15+00:00,2026-12-28T01:53:24+00:00,FR*V75*EPX04*03*2,Disponible,available,13 Rue Malher 75004 Paris,Paris centre,48.85648,2.361378
+2026-12-28T01:58:15+00:00,2026-12-28T01:44:15+00:00,FR*V75*EPX16*08*3,Disponible,available,14 Avenue Théophile Gauthier 75016 Paris,16e Arrondissement,48.850754,2.2739246
+2026-12-28T01:58:15+00:00,2026-12-28T01:44:27+00:00,FR*V75*EPX12*10*1,Disponible,available,1 Avenue Émile Laurent 75012 Paris,12e Arrondissement,48.84071,2.409631
+2026-12-28T01:58:15+00:00,2026-12-28T01:44:50+00:00,FR*V75*EPX06*02*6,Occupé (en charge),occupied,8 Rue Danton 75006 Paris,06e Arrondissement,48.85262,2.342107
+2026-12-28T01:58:15+00:00,2026-12-28T01:50:46+00:00,FR*V75*EPX08*53*5*1,Occupé (en charge),occupied,422 Rue Saint-Honoré 75008 Paris,08e Arrondissement,48.86832,2.323689
+2026-12-28T01:58:15+00:00,2026-12-28T01:49:49+00:00,FR*V75*EPX11*18*3,Disponible,available,105 avenue de la République 75011 Paris,11e Arrondissement,48.86322,2.3862243
+2026-12-28T01:58:15+00:00,2026-12-28T01:52:48+00:00,FR*V75*EPX20*03*1,En maintenance,out_of_service,14 Rue Sorbier 75020 Paris,20e Arrondissement,48.86732,2.3906963
+2026-12-28T01:58:15+00:00,2026-12-28T01:44:09+00:00,FR*V75*EPX09*02*3,Disponible,available,21 Rue de Chateaudun 75009 Paris,09e Arrondissement,48.87592,2.3382897
+2026-12-28T01:58:15+00:00,2026-12-28T01:56:31+00:00,FR*V75*EPX19*05*7,Occupé (en charge),occupied,126 Rue d'Aubervilliers 75019 Paris,19e Arrondissement,48.8917,2.3691
+2026-12-28T01:58:15+00:00,2026-12-28T01:55:37+00:00,FR*V75*EPX19*11*3,En maintenance,out_of_service,82 Rue de Crimée 75019 Paris,19e Arrondissement,48.8824,2.3866
