@@ -8032,3 +8032,25 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-28T19:59:50+00:00,2026-12-28T19:56:50+00:00,FR*V75*EPX11*15*1,Disponible,available,104 Avenue Ledru Rollin 75011 Paris,11e Arrondissement,48.85189,2.376434
 2026-12-28T19:59:50+00:00,2026-12-28T19:55:43+00:00,FR*V75*EPX13*02*1,Disponible,available,131 Rue de Chevaleret 75013 Paris,13e Arrondissement,48.83186,2.372548
 2026-12-28T19:59:50+00:00,2026-12-28T19:58:30+00:00,FR*V75*EPX11*06*6,En maintenance,out_of_service,63 Boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.86023,2.3719914
+2026-12-28T20:04:43+00:00,2026-12-28T19:59:38+00:00,FR*V75*EPX01*05*4,Disponible,available,4 Rue des Croix des Petits Champs 75001 Paris,Paris centre,48.862465,2.3393006
+2026-12-28T20:04:43+00:00,2026-12-28T20:00:27+00:00,FR*V75*EPX05*04*5,Occupé (en charge),occupied,99 Rue Monge 75005 Paris,05e Arrondissement,48.84116,2.352454
+2026-12-28T20:04:43+00:00,2026-12-28T19:59:58+00:00,FR*V75*EPX01*03*5,Disponible,available,14 Rue Bertin Poirée 75001 Paris,Paris centre,48.85881,2.3449502
+2026-12-28T20:04:43+00:00,2026-12-28T19:59:45+00:00,FR*V75*EPX01*05*2,Disponible,available,4 Rue des Croix des Petits Champs 75001 Paris,Paris centre,48.862465,2.3393006
+2026-12-28T20:04:43+00:00,2026-12-28T19:59:09+00:00,FR*V75*EPX09*06*4,Disponible,available,13 Rue du conservatoire 75009 Paris,09e Arrondissement,48.87359,2.3466527
+2026-12-28T20:04:43+00:00,2026-12-28T20:01:39+00:00,FR*V75*EPX06*10*3,Disponible,available,15 Rue Joseph Bara 75006 Paris,06e Arrondissement,48.84189,2.333149
+2026-12-28T20:04:43+00:00,2026-12-28T20:01:40+00:00,FR*V75*EPX13*01*1,En maintenance,out_of_service,77 Rue Nationale 75013 Paris,13e Arrondissement,48.826855,2.3665764
+2026-12-28T20:04:43+00:00,2026-12-28T20:00:12+00:00,FR*V75*EPX10*13*1,Disponible,available,64 Rue du Faubourg Poissonnière 75010 Paris,10e Arrondissement,48.87517,2.348162
+2026-12-28T20:04:43+00:00,2026-12-28T20:00:58+00:00,FR*V75*EPX16*24*2,Disponible,available,51 Avenue Raymond Poincaré 75016 Paris,16e Arrondissement,48.86697,2.2858796
+2026-12-28T20:04:43+00:00,2026-12-28T20:02:45+00:00,FR*V75*EPX15*02*5,Occupé (en charge),occupied,56 Rue Lacordaire 75015 Paris,15e Arrondissement,48.841404,2.28136
+2026-12-28T20:04:43+00:00,2026-12-28T19:59:27+00:00,FR*V75*EPX11*11*3,Occupé (en charge),occupied,27 Rue Faidherbe 75011 Paris,11e Arrondissement,48.852573,2.3830369
+2026-12-28T20:04:43+00:00,2026-12-28T19:58:58+00:00,FR*V75*EHBSAE*PDA*05*2,Occupé (en charge),occupied,1-3 Av. du Général Sarrail 75016 Paris,16e Arrondissement,48.846973,2.2558389
+2026-12-28T20:04:43+00:00,2026-12-28T20:00:22+00:00,FR*V75*EPX16*21*4,Occupé (en charge),occupied,55 Rue d'Auteuil 75016 Paris,16e Arrondissement,48.8478,2.2636
+2026-12-28T20:04:43+00:00,2026-12-28T20:01:33+00:00,FR*V75*EPX15*01*2,Occupé (en charge),occupied,1 Rue du Colonel Pierre Avia 75015 Paris,15e Arrondissement,48.8326,2.2788854
+2026-12-28T20:04:43+00:00,2026-12-28T19:59:45+00:00,FR*V75*EPX11*16*4,Occupé (en charge),occupied,1 Rue Roubo 75011 Paris,11e Arrondissement,48.849968,2.387246
+2026-12-28T20:04:43+00:00,2026-12-28T20:02:10+00:00,FR*V75*EPX12*19*3,Disponible,available,7 rue Abel 75012 PARIS,12e Arrondissement,48.846645,2.3747718
+2026-12-28T20:04:43+00:00,2026-12-28T20:02:48+00:00,FR*V75*EPX14*01*2,Occupé (en charge),occupied,32 Rue Broussais 75014 Paris,14e Arrondissement,48.82844,2.336613
+2026-12-28T20:04:43+00:00,2026-12-28T19:59:03+00:00,FR*V75*EPX17*11*1,Disponible,available,210 Rue de Courcelles 75017 Paris,17e Arrondissement,48.8867,2.2955
+2026-12-28T20:04:43+00:00,2026-12-28T20:01:38+00:00,FR*V75*EPX17*64*2*1,Occupé (en charge),occupied,92 Bd des Batignolles 75017 Paris,17e Arrondissement,48.881844,2.317593
+2026-12-28T20:04:43+00:00,2026-12-28T20:01:26+00:00,FR*V75*EPX08*12*4,Occupé (en charge),occupied,10 Rue de Berri 75008 Paris,08e Arrondissement,48.872448,2.3041663
+2026-12-28T20:04:43+00:00,2026-12-28T20:01:53+00:00,FR*V75*EPX14*05*6,Occupé (en charge),occupied,1 Rue Boulard 75014 Paris,14e Arrondissement,48.834854,2.3297832
+2026-12-28T20:04:43+00:00,2026-12-28T20:02:21+00:00,FR*V75*E9016*04*3,Occupé (en charge),occupied,4 Avenue Marcel Doret 75016 Paris,16e Arrondissement,48.837055,2.259932
