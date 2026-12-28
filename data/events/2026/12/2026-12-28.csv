@@ -112,3 +112,15 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-28T01:05:31+00:00,2026-12-28T01:02:59+00:00,FR*V75*EPX17*18*5,En maintenance,out_of_service,77 Avenue de Wagram 75017 Paris,17e Arrondissement,48.88003,2.2995074
 2026-12-28T01:05:31+00:00,2026-12-28T01:02:06+00:00,FR*V75*EPX01*04*5,Disponible,available,12 Rue des Pyramides 75001 Paris,Paris centre,48.86486,2.3329713
 2026-12-28T01:05:31+00:00,2026-12-28T01:03:07+00:00,FR*V75*EPX20*01*3,Occupé (en charge),occupied,25 Rue de la Plaine 75020 Paris,20e Arrondissement,48.85006,2.4019644
+2026-12-28T01:10:39+00:00,2026-12-28T01:06:03+00:00,FR*V75*EPX17*22*1,Disponible,available,28 Avenue de Niel 75017 Paris,17e Arrondissement,48.88103,2.2956283
+2026-12-28T01:10:39+00:00,2026-12-28T01:06:02+00:00,FR*V75*EPX17*12*3,En maintenance,out_of_service,40 Avenue de la Grande Armée 75017 Paris,17e Arrondissement,48.876,2.2884
+2026-12-28T01:10:39+00:00,2026-12-28T01:06:30+00:00,FR*V75*EPX15*23*2,Disponible,available,16 Rue de l'Arrivée 75015 Paris,15e Arrondissement,48.8432,2.3217
+2026-12-28T01:10:39+00:00,2026-12-28T01:08:10+00:00,FR*V75*EPX11*06*3,En maintenance,out_of_service,63 Boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.86023,2.3719914
+2026-12-28T01:10:39+00:00,2026-12-28T01:08:39+00:00,FR*V75*EPX20*10*1,Occupé (en charge),occupied,2 Rue des Couronnes 75020 Paris,20e Arrondissement,48.8692,2.3809
+2026-12-28T01:10:39+00:00,2026-12-28T01:07:30+00:00,FR*V75*E9007*04*1,En maintenance,out_of_service,35 Rue du Bac 75007 Paris,07e Arrondissement,48.857124,2.327753
+2026-12-28T01:10:39+00:00,2026-12-28T01:05:19+00:00,FR*V75*EPX15*24*1,Occupé (en charge),occupied,139 Boulevard de Grenelle 75015 Paris,15e Arrondissement,48.8483,2.301
+2026-12-28T01:10:39+00:00,2026-12-28T01:06:48+00:00,FR*V75*EPX10*09*1,Disponible,available,55 boulevard de la Villette 75010 Paris,10e Arrondissement,48.87565,2.372715
+2026-12-28T01:10:39+00:00,2026-12-28T01:06:59+00:00,FR*V75*EPX09*05*2,Disponible,available,5 Rue de la Chaussée d'Antin 75009 Paris,09e Arrondissement,48.871643,2.3338861
+2026-12-28T01:10:39+00:00,2026-12-28T01:07:54+00:00,FR*V75*EPX15*31*6,Disponible,available,44 Rue Sébastien Mercier 75015 Paris,15e Arrondissement,48.84391,2.279693
+2026-12-28T01:10:39+00:00,2026-12-28T01:06:57+00:00,FR*V75*EPX11*06*6,Occupé (en charge),occupied,63 Boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.86023,2.3719914
+2026-12-28T01:10:39+00:00,2026-12-28T01:07:31+00:00,FR*V75*EPX08*12*5,Occupé (en charge),occupied,10 Rue de Berri 75008 Paris,08e Arrondissement,48.872448,2.3041663
