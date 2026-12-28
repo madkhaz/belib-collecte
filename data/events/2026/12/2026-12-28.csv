@@ -45,3 +45,15 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-28T00:21:23+00:00,2026-12-28T00:19:23+00:00,FR*V75*EPX20*12*4,Disponible,available,52 Boulevard de Charonne 75020 Paris,20e Arrondissement,48.8519,2.3982
 2026-12-28T00:21:23+00:00,2026-12-28T00:19:33+00:00,FR*V75*EPX09*12*4,Disponible,available,2 Rue Paul Escudier 75009 Paris,09e Arrondissement,48.880642,2.3317475
 2026-12-28T00:21:23+00:00,2026-12-28T00:17:32+00:00,FR*V75*EPX08*53*1*1,Disponible,available,422 Rue Saint-Honoré 75008 Paris,08e Arrondissement,48.86832,2.323689
+2026-12-28T00:26:15+00:00,2026-12-28T00:23:18+00:00,FR*V75*EPX13*27*4,Disponible,available,189 Rue Tolbiac 75013 Paris,13e Arrondissement,48.82583,2.35127
+2026-12-28T00:26:15+00:00,2026-12-28T00:07:32+00:00,FR*V75*E9017*04*3,Inconnu,unknown,12 Boulevard de Courcelles 75017 Paris,17e Arrondissement,48.88117,2.313751
+2026-12-28T00:26:15+00:00,2026-12-28T00:07:32+00:00,FR*V75*E9017*04*1,Inconnu,unknown,12 Boulevard de Courcelles 75017 Paris,17e Arrondissement,48.88117,2.313751
+2026-12-28T00:26:15+00:00,2026-12-28T00:23:04+00:00,FR*V75*EPX16*32*6,Occupé (en charge),occupied,5 Rue du Lieutenant-Colonel Déport 75016 Paris,16e Arrondissement,48.83897,2.255749
+2026-12-28T00:26:15+00:00,2026-12-28T00:25:41+00:00,FR*V75*EPX13*04*3,Disponible,available,52 Boulevard Arago 75013 Paris,13e Arrondissement,48.835163,2.3446052
+2026-12-28T00:26:15+00:00,2026-12-28T00:23:46+00:00,FR*V75*EPX17*18*5,En maintenance,out_of_service,77 Avenue de Wagram 75017 Paris,17e Arrondissement,48.88003,2.2995074
+2026-12-28T00:26:15+00:00,2026-12-28T00:21:47+00:00,FR*V75*EPX11*18*3,En maintenance,out_of_service,105 avenue de la République 75011 Paris,11e Arrondissement,48.86322,2.3862243
+2026-12-28T00:26:15+00:00,2026-12-28T00:22:18+00:00,FR*V75*EPX11*06*2,Occupé (en charge),occupied,63 Boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.86023,2.3719914
+2026-12-28T00:26:15+00:00,2026-12-28T00:07:32+00:00,FR*V75*E9017*04*2,Inconnu,unknown,12 Boulevard de Courcelles 75017 Paris,17e Arrondissement,48.88117,2.313751
+2026-12-28T00:26:15+00:00,2026-12-28T00:22:37+00:00,FR*V75*EPX06*06*1,Disponible,available,2 Rue de Fleurus 75006 Paris,06e Arrondissement,48.847107,2.332121
+2026-12-28T00:26:15+00:00,2026-12-28T00:23:04+00:00,FR*V75*EPX18*07*4,Disponible,available,1 Rue Jean-François Lépine 75018 Paris,18e Arrondissement,48.8861,2.3591
+2026-12-28T00:26:15+00:00,2026-12-28T00:25:50+00:00,FR*V75*EPX02*03*2,Disponible,available,43 Rue Vivienne 75002 Paris,Paris centre,48.870564,2.3408933
