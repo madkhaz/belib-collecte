@@ -542,3 +542,14 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-28T06:05:13+00:00,2026-12-28T06:01:27+00:00,FR*V75*EPX09*09*6,Disponible,available,56 Rue la Fayette 75009 Paris,09e Arrondissement,48.875465,2.342083
 2026-12-28T06:05:13+00:00,2026-12-28T06:03:43+00:00,FR*V75*EPX07*17*4,Occupé (en charge),occupied,188 boulevard Saint -Germain 75007 Paris,07e Arrondissement,48.85461,2.329982
 2026-12-28T06:05:13+00:00,2026-12-28T06:04:57+00:00,FR*V75*EPX08*16*4,Occupé (en charge),occupied,12 Avenue de Messine 75008 Paris,08e Arrondissement,48.87593,2.314194
+2026-12-28T06:10:05+00:00,2026-12-28T06:05:05+00:00,FR*V75*EPX02*05*4,Disponible,available,36 Rue Etienne Marcel 75002 Paris,Paris centre,48.86502,2.344388
+2026-12-28T06:10:05+00:00,2026-12-28T06:06:46+00:00,FR*V75*EPX04*08*4,Occupé (en charge),occupied,37 Rue Sainte-Croix de la Bretonnerie 75004 Paris,Paris centre,48.858505,2.3543751
+2026-12-28T06:10:05+00:00,2026-12-28T06:08:14+00:00,FR*V75*EPX20*12*5,Disponible,available,52 Boulevard de Charonne 75020 Paris,20e Arrondissement,48.8519,2.3982
+2026-12-28T06:10:05+00:00,2026-12-28T06:06:14+00:00,FR*V75*EPX11*12*5,Disponible,available,125 Bis Avenue Parmentier 75011 Paris,11e Arrondissement,48.86908,2.371679
+2026-12-28T06:10:05+00:00,2026-12-28T06:06:39+00:00,FR*V75*EPX11*16*4,Disponible,available,1 Rue Roubo 75011 Paris,11e Arrondissement,48.849968,2.387246
+2026-12-28T06:10:05+00:00,2026-12-28T06:09:10+00:00,FR*V75*EPX13*13*5,Disponible,available,24 Rue Vulpian 75013 Paris,13e Arrondissement,48.83105,2.3460584
+2026-12-28T06:10:05+00:00,2026-12-28T06:08:59+00:00,FR*V75*EPX08*15*4,Disponible,available,24 Rue de Liège 75008 Paris,08e Arrondissement,48.879597,2.3263307
+2026-12-28T06:10:05+00:00,2026-12-28T06:05:57+00:00,FR*V75*EPX19*06*3,Disponible,available,8 Rue Adolphe Mille 75019 Paris,19e Arrondissement,48.8886,2.3888
+2026-12-28T06:10:05+00:00,2026-12-28T06:07:41+00:00,FR*V75*EPX13*15*4,Disponible,available,245 Rue de Tolbiac 75013 Paris,13e Arrondissement,48.826233,2.34245
+2026-12-28T06:10:05+00:00,2026-12-28T06:05:50+00:00,FR*V75*EPX07*12*1,Occupé (en charge),occupied,6 place du Président Mithouard 75007 Paris,07e Arrondissement,48.851284,2.312916
+2026-12-28T06:10:05+00:00,2026-12-28T06:07:10+00:00,FR*V75*EPX08*15*6,Occupé (en charge),occupied,24 Rue de Liège 75008 Paris,08e Arrondissement,48.879597,2.3263307
