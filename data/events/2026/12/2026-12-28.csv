@@ -414,3 +414,11 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-28T05:17:41+00:00,2026-12-28T05:12:47+00:00,FR*V75*EPX16*30*2,Disponible,available,137 Rue de la Pompe 75016 Paris,16e Arrondissement,48.867313,2.280347
 2026-12-28T05:17:41+00:00,2026-12-28T05:16:28+00:00,FR*V75*EPX06*06*1,En maintenance,out_of_service,2 Rue de Fleurus 75006 Paris,06e Arrondissement,48.847107,2.332121
 2026-12-28T05:17:41+00:00,2026-12-28T05:15:42+00:00,FR*V75*EPX07*03*5,Occupé (en charge),occupied,25 Rue Constantine 75007 Paris,07e Arrondissement,48.858727,2.314834
+2026-12-28T05:22:34+00:00,2026-12-28T05:18:02+00:00,FR*V75*EPX01*03*5,Occupé (en charge),occupied,14 Rue Bertin Poirée 75001 Paris,Paris centre,48.85881,2.3449502
+2026-12-28T05:22:34+00:00,2026-12-28T05:18:04+00:00,FR*V75*EPX15*27*4,Disponible,available,4 Rue Beaugrenelle 75015 Paris,15e Arrondissement,48.8479,2.2847
+2026-12-28T05:22:34+00:00,2026-12-28T05:19:14+00:00,FR*V75*EPX14*03*2,Occupé (en charge),occupied,56 Rue des Plantes 75014 Paris,14e Arrondissement,48.82837,2.3216963
+2026-12-28T05:22:34+00:00,2026-12-28T05:19:39+00:00,FR*V75*EPX05*12*6,Occupé (en charge),occupied,18 Rue Linnée 75005 Paris,05e Arrondissement,48.845257,2.3548336
+2026-12-28T05:22:34+00:00,2026-12-28T05:20:52+00:00,FR*V75*EPX20*07*3,Disponible,available,142 Rue de Bagnolet 75020 Paris,20e Arrondissement,48.86143,2.4056437
+2026-12-28T05:22:34+00:00,2026-12-28T05:18:20+00:00,FR*V75*EPX04*01*4,Occupé (en charge),occupied,23 Quai aux Fleurs 75004 Paris,Paris centre,48.854847,2.3505278
+2026-12-28T05:22:34+00:00,2026-12-28T05:21:13+00:00,FR*V75*EPX05*09*4,Occupé (en charge),occupied,58 Rue Monge 75005 Paris,05e Arrondissement,48.84443,2.3522773
+2026-12-28T05:22:34+00:00,2026-12-28T05:17:31+00:00,FR*V75*EPX16*42*2*1,Occupé (en charge),occupied,5-7 Boulevard Murat 75016 Paris,16e Arrondissement,48.847607,2.2590032
