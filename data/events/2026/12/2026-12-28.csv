@@ -98,3 +98,10 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-28T00:55:46+00:00,2026-12-28T00:51:37+00:00,FR*V75*EPX16*02*6,Disponible,available,20 Avenue Raphaël 75016 Paris,16e Arrondissement,48.85926,2.267881
 2026-12-28T00:55:46+00:00,2026-12-28T00:51:05+00:00,FR*V75*EPX19*03*1,Disponible,available,1 Rue Jacques Duchesne 75019 Paris,19e Arrondissement,48.898933,2.3740363
 2026-12-28T00:55:46+00:00,2026-12-28T00:50:56+00:00,FR*V75*EPX20*13*6,Occupé (en charge),occupied,5 Rue Frédéric Loliée 75020 Paris,20e Arrondissement,48.8495,2.4062
+2026-12-28T01:00:38+00:00,2026-12-28T00:57:57+00:00,FR*V75*EPX17*22*1,En maintenance,out_of_service,28 Avenue de Niel 75017 Paris,17e Arrondissement,48.88103,2.2956283
+2026-12-28T01:00:38+00:00,2026-12-28T00:58:33+00:00,FR*V75*EPX07*16*1,Disponible,available,10 Rue jean Nicot 75007 Paris,07e Arrondissement,48.86113,2.3069868
+2026-12-28T01:00:38+00:00,2026-12-28T00:58:16+00:00,FR*V75*EPX19*05*7,Disponible,available,126 Rue d'Aubervilliers 75019 Paris,19e Arrondissement,48.8917,2.3691
+2026-12-28T01:00:38+00:00,2026-12-28T00:55:38+00:00,FR*V75*EPX07*06*3,Disponible,available,5 Rue de Bellechasse 75007 Paris,07e Arrondissement,48.85988,2.3245049
+2026-12-28T01:00:38+00:00,2026-12-28T00:57:21+00:00,FR*V75*EPX09*04*3,Disponible,available,35 Rue Victor Massé 75009 Paris,09e Arrondissement,48.88109,2.336666
+2026-12-28T01:00:38+00:00,2026-12-28T00:55:53+00:00,FR*V75*EPX11*06*6,En maintenance,out_of_service,63 Boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.86023,2.3719914
+2026-12-28T01:00:38+00:00,2026-12-28T00:59:18+00:00,FR*V75*EPX03*01*3,Disponible,available,204 Rue Saint-Martin 75003 Paris,Paris centre,48.86334,2.3526978
