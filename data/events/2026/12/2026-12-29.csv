@@ -9556,3 +9556,13 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-29T23:36:29+00:00,2026-12-29T23:35:46+00:00,FR*V75*EPX11*06*2,Disponible,available,63 Boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.86023,2.3719914
 2026-12-29T23:36:29+00:00,2026-12-29T23:34:47+00:00,FR*V75*EPX18*14*4,Occupé (en charge),occupied,1 Avenue Rachel 75018 Paris,18e Arrondissement,48.884415,2.3305461
 2026-12-29T23:36:29+00:00,2026-12-29T23:33:10+00:00,FR*V75*EPX06*06*4,Disponible,available,2 Rue de Fleurus 75006 Paris,06e Arrondissement,48.847107,2.332121
+2026-12-29T23:41:37+00:00,2026-12-29T23:40:19+00:00,FR*V75*EPX10*12*1,Disponible,available,91 Rue du Faubourg Saint-Denis 75010 Paris,10e Arrondissement,48.87407,2.3551424
+2026-12-29T23:41:37+00:00,2026-12-29T23:36:50+00:00,FR*V75*EPX15*18*6,Disponible,available,10 Rue de la Fédération 75015 Paris,15e Arrondissement,48.85482,2.2904053
+2026-12-29T23:41:37+00:00,2026-12-29T23:40:44+00:00,FR*V75*EPX09*03*3,En maintenance,out_of_service,28 Rue d'Aumale 75009 Paris,09e Arrondissement,48.878643,2.3347774
+2026-12-29T23:41:37+00:00,2026-12-29T23:40:46+00:00,FR*V75*EPX15*14*4,Disponible,available,95 Rue des Morillons 75015 Paris,15e Arrondissement,48.831997,2.3048475
+2026-12-29T23:41:37+00:00,2026-12-29T23:37:18+00:00,FR*V75*EPX06*05*4,Disponible,available,5 Rue Jacques Callot 75006 Paris,06e Arrondissement,48.855206,2.337108
+2026-12-29T23:41:37+00:00,2026-12-29T23:37:28+00:00,FR*V75*EPX10*12*3,Occupé (en charge),occupied,91 Rue du Faubourg Saint-Denis 75010 Paris,10e Arrondissement,48.87407,2.3551424
+2026-12-29T23:41:37+00:00,2026-12-29T23:38:29+00:00,FR*V75*EPX16*27*5,Occupé (en charge),occupied,180 Avenue Victor Hugo 75016 Paris,16e Arrondissement,48.865818,2.2762194
+2026-12-29T23:41:37+00:00,2026-12-29T23:36:28+00:00,FR*V75*EPX16*17*1,Disponible,available,77 Boulevard Exelmans 75016 Paris,16e Arrondissement,48.8433,2.2595
+2026-12-29T23:41:37+00:00,2026-12-29T23:36:59+00:00,FR*V75*EPX09*06*1,En maintenance,out_of_service,13 Rue du conservatoire 75009 Paris,09e Arrondissement,48.87359,2.3466527
+2026-12-29T23:41:37+00:00,2026-12-29T23:37:04+00:00,FR*V75*EPX10*07*4,Disponible,available,24 Rue du Château Landon 75010 Paris,10e Arrondissement,48.881493,2.362957
