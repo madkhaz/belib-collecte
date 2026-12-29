@@ -242,3 +242,12 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-29T03:59:52+00:00,2026-12-29T03:55:16+00:00,FR*V75*EPX11*06*2,Occupé (en charge),occupied,63 Boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.86023,2.3719914
 2026-12-29T03:59:52+00:00,2026-12-29T03:56:52+00:00,FR*V75*EPX16*14*1,En maintenance,out_of_service,42 bis Avenue Georges Mandel 75016 Paris,16e Arrondissement,48.864,2.2806
 2026-12-29T03:59:52+00:00,2026-12-29T03:57:01+00:00,FR*V75*EPX11*06*6,Occupé (en charge),occupied,63 Boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.86023,2.3719914
+2026-12-29T04:04:44+00:00,2026-12-29T04:02:51+00:00,FR*V75*EPX14*03*3,En maintenance,out_of_service,56 Rue des Plantes 75014 Paris,14e Arrondissement,48.82837,2.3216963
+2026-12-29T04:04:44+00:00,2026-12-29T04:01:03+00:00,FR*V75*EPX06*02*6,Disponible,available,8 Rue Danton 75006 Paris,06e Arrondissement,48.85262,2.342107
+2026-12-29T04:04:44+00:00,2026-12-29T03:58:04+00:00,FR*V75*EPX11*06*3,En maintenance,out_of_service,63 Boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.86023,2.3719914
+2026-12-29T04:04:44+00:00,2026-12-29T03:58:46+00:00,FR*V75*EPX12*11*5,En maintenance,out_of_service,3 Rue Henard 75012 Paris,12e Arrondissement,48.84154,2.389211
+2026-12-29T04:04:44+00:00,2026-12-29T04:01:39+00:00,FR*V75*EPX18*13*1,Disponible,available,62 Rue Ramey 75018 Paris,18e Arrondissement,48.891644,2.344978
+2026-12-29T04:04:44+00:00,2026-12-29T03:58:42+00:00,FR*V75*EPX04*06*1,Disponible,available,8 Quai du Marché Neuf 75004 Paris,Paris centre,48.8542,2.345341
+2026-12-29T04:04:44+00:00,2026-12-29T03:58:06+00:00,FR*V75*EPX16*14*1,Disponible,available,42 bis Avenue Georges Mandel 75016 Paris,16e Arrondissement,48.864,2.2806
+2026-12-29T04:04:44+00:00,2026-12-29T04:02:36+00:00,FR*V75*EPX11*06*4,Disponible,available,63 Boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.86023,2.3719914
+2026-12-29T04:04:44+00:00,2026-12-29T04:03:41+00:00,FR*V75*EPX11*06*6,En maintenance,out_of_service,63 Boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.86023,2.3719914
