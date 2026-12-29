@@ -24,3 +24,12 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-29T00:08:20+00:00,2026-12-29T00:07:41+00:00,FR*V75*EPX03*01*1,Occupé (en charge),occupied,204 Rue Saint-Martin 75003 Paris,Paris centre,48.86334,2.3526978
 2026-12-29T00:08:20+00:00,2026-12-29T00:07:02+00:00,FR*V75*EPX20*04*2,Disponible,available,5 bis Rue du Capitaine Ferber 75020 Paris,20e Arrondissement,48.86536,2.405207
 2026-12-29T00:08:20+00:00,2026-12-29T00:07:38+00:00,FR*V75*EPX11*06*6,En maintenance,out_of_service,63 Boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.86023,2.3719914
+2026-12-29T00:13:12+00:00,2026-12-29T00:09:43+00:00,FR*V75*EPX15*26*3,Disponible,available,143 Avenue Émile Zola 75015 Paris,15e Arrondissement,48.8472,2.2953
+2026-12-29T00:13:12+00:00,2026-12-29T00:12:26+00:00,FR*V75*EPX14*06*4,Disponible,available,23 Rue du Départ 75014 Paris,14e Arrondissement,48.842175,2.323305
+2026-12-29T00:13:12+00:00,2026-12-29T00:09:08+00:00,FR*V75*EPX11*06*3,En maintenance,out_of_service,63 Boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.86023,2.3719914
+2026-12-29T00:13:12+00:00,2026-12-29T00:08:59+00:00,FR*V75*EPX05*03*2,Disponible,available,20 Rue Clovis 75005 Paris,05e Arrondissement,48.846325,2.348415
+2026-12-29T00:13:12+00:00,2026-12-29T00:10:01+00:00,FR*V75*EPX04*06*1,En maintenance,out_of_service,8 Quai du Marché Neuf 75004 Paris,Paris centre,48.8542,2.345341
+2026-12-29T00:13:12+00:00,2026-12-29T00:11:36+00:00,FR*V75*EPX19*02*1,Occupé (en charge),occupied,61 Avenue de Flandre 75019 Paris,19e Arrondissement,48.888195,2.37308
+2026-12-29T00:13:12+00:00,2026-12-29T00:11:25+00:00,FR*V75*EPX17*05*4,Disponible,available,66 Rue de la Jonquière 75017 Paris,17e Arrondissement,48.894165,2.3211582
+2026-12-29T00:13:12+00:00,2026-12-29T00:09:31+00:00,FR*V75*EPX11*06*4,En maintenance,out_of_service,63 Boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.86023,2.3719914
+2026-12-29T00:13:12+00:00,2026-12-29T00:12:39+00:00,FR*V75*EPX14*12*7,Occupé (en charge),occupied,145 Rue Raymond Losserand 75014 Paris,14e Arrondissement,48.83126,2.313088
