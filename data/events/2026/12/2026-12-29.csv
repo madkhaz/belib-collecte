@@ -155,3 +155,16 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-29T02:10:28+00:00,2026-12-29T02:05:23+00:00,FR*V75*EPX11*16*4,En maintenance,out_of_service,1 Rue Roubo 75011 Paris,11e Arrondissement,48.849968,2.387246
 2026-12-29T02:10:28+00:00,2026-12-29T02:04:05+00:00,FR*V75*EPX09*09*6,Disponible,available,56 Rue la Fayette 75009 Paris,09e Arrondissement,48.875465,2.342083
 2026-12-29T02:10:28+00:00,2026-12-29T02:08:02+00:00,FR*V75*EPX11*06*6,Occupé (en charge),occupied,63 Boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.86023,2.3719914
+2026-12-29T02:15:20+00:00,2026-12-29T02:12:12+00:00,FR*V75*EPX15*28*1,Disponible,available,108 Rue Balard 75015 Paris,15e Arrondissement,48.8373,2.2787
+2026-12-29T02:15:20+00:00,2026-12-29T02:10:59+00:00,FR*V75*EPX06*11*6,En maintenance,out_of_service,6 Rue Michelet 75006 Paris,06e Arrondissement,48.842564,2.3363895
+2026-12-29T02:15:20+00:00,2026-12-29T02:12:22+00:00,FR*V75*EPX12*10*1,Disponible,available,1 Avenue Émile Laurent 75012 Paris,12e Arrondissement,48.84071,2.409631
+2026-12-29T02:15:20+00:00,2026-12-29T02:12:30+00:00,FR*V75*EPX11*06*3,Occupé (en charge),occupied,63 Boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.86023,2.3719914
+2026-12-29T02:15:20+00:00,2026-12-29T02:13:25+00:00,FR*V75*EPX15*05*1,Occupé (en charge),occupied,192 Rue de la Croix Nivert 75015 Paris,15e Arrondissement,48.838886,2.2892983
+2026-12-29T02:15:20+00:00,2026-12-29T02:11:31+00:00,FR*V75*EPX10*05*2,Disponible,available,31 Rue Beaurepaire 75010 Paris,10e Arrondissement,48.87119,2.364206
+2026-12-29T02:15:20+00:00,2026-12-29T02:10:36+00:00,FR*V75*EPX08*14*3,Disponible,available,44 Avenue George V 75008 Paris,08e Arrondissement,48.87057,2.301121
+2026-12-29T02:15:20+00:00,2026-12-29T02:10:00+00:00,FR*V75*EPX12*11*5,En maintenance,out_of_service,3 Rue Henard 75012 Paris,12e Arrondissement,48.84154,2.389211
+2026-12-29T02:15:20+00:00,2026-12-29T02:10:21+00:00,FR*V75*EPX04*06*1,Disponible,available,8 Quai du Marché Neuf 75004 Paris,Paris centre,48.8542,2.345341
+2026-12-29T02:15:20+00:00,2026-12-29T02:11:43+00:00,FR*V75*EPX15*27*2,Occupé (en charge),occupied,4 Rue Beaugrenelle 75015 Paris,15e Arrondissement,48.8479,2.2847
+2026-12-29T02:15:20+00:00,2026-12-29T02:13:00+00:00,FR*V75*EPX16*14*1,En maintenance,out_of_service,42 bis Avenue Georges Mandel 75016 Paris,16e Arrondissement,48.864,2.2806
+2026-12-29T02:15:20+00:00,2026-12-29T02:14:30+00:00,FR*V75*EPX13*21*4,Disponible,available,58 Avenue D'Ivry 75013 Paris,13e Arrondissement,48.824066,2.364308
+2026-12-29T02:15:20+00:00,2026-12-29T02:10:37+00:00,FR*V75*EPX11*06*4,En maintenance,out_of_service,63 Boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.86023,2.3719914
