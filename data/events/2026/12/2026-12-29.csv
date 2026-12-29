@@ -9415,3 +9415,25 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-29T22:57:31+00:00,2026-12-29T22:57:09+00:00,FR*V75*EPX06*02*4,Occupé (en charge),occupied,8 Rue Danton 75006 Paris,06e Arrondissement,48.85262,2.342107
 2026-12-29T22:57:31+00:00,2026-12-29T22:56:32+00:00,FR*V75*EPX17*18*5,En maintenance,out_of_service,77 Avenue de Wagram 75017 Paris,17e Arrondissement,48.88003,2.2995074
 2026-12-29T22:57:31+00:00,2026-12-29T22:56:43+00:00,FR*V75*EPX09*04*3,Occupé (en charge),occupied,35 Rue Victor Massé 75009 Paris,09e Arrondissement,48.88109,2.336666
+2026-12-29T23:02:23+00:00,2026-12-29T22:57:25+00:00,FR*V75*EPX01*02*1,Occupé (en charge),occupied,62 Jean-Jacques Rousseau 75001 Paris,Paris centre,48.86409,2.3437343
+2026-12-29T23:02:23+00:00,2026-12-29T22:57:49+00:00,FR*V75*E9006*01*2,Disponible,available,7 Rue Danton 75006 Paris,06e Arrondissement,48.85246,2.341483
+2026-12-29T23:02:23+00:00,2026-12-29T23:01:19+00:00,FR*V75*EPX08*02*2,Disponible,available,19 Rue du Chateaubriand 75008 Paris,08e Arrondissement,48.873478,2.3008885
+2026-12-29T23:02:23+00:00,2026-12-29T22:58:13+00:00,FR*V75*EPX03*02*2,Disponible,available,17 Place de la République 75003 Paris,Paris centre,48.86745,2.3630073
+2026-12-29T23:02:23+00:00,2026-12-29T22:59:54+00:00,FR*V75*EPX15*37*4,Occupé (en charge),occupied,5 Place du Commerce 75015 Paris,15e Arrondissement,48.84545,2.292136
+2026-12-29T23:02:23+00:00,2026-12-29T22:58:05+00:00,FR*V75*EPX03*02*1,Disponible,available,17 Place de la République 75003 Paris,Paris centre,48.86745,2.3630073
+2026-12-29T23:02:23+00:00,2026-12-29T22:59:25+00:00,FR*V75*EPX14*11*6,Disponible,available,34 Avenue Jean Moulin 75014 Paris,14e Arrondissement,48.82668,2.3237355
+2026-12-29T23:02:23+00:00,2026-12-29T22:57:33+00:00,FR*V75*EPX07*08*3,Disponible,available,45 Avenue de la Bourdonnais 75007 Paris,07e Arrondissement,48.85807,2.299582
+2026-12-29T23:02:23+00:00,2026-12-29T22:58:18+00:00,FR*V75*EPX13*19*2,Occupé (en charge),occupied,157 Rue Jeanne D'Arc 75013 Paris,13e Arrondissement,48.83656,2.3592348
+2026-12-29T23:02:23+00:00,2026-12-29T22:57:26+00:00,FR*V75*EPX15*20*2,Disponible,available,43 Rue du Docteur Finlay 75015 Paris,15e Arrondissement,48.8512,2.2913
+2026-12-29T23:02:23+00:00,2026-12-29T22:58:06+00:00,FR*V75*EPX09*03*3,En maintenance,out_of_service,28 Rue d'Aumale 75009 Paris,09e Arrondissement,48.878643,2.3347774
+2026-12-29T23:02:23+00:00,2026-12-29T22:59:55+00:00,FR*V75*EPX18*06*4,Occupé (en charge),occupied,150 Rue Marcadet 75018 Paris,18e Arrondissement,48.8913,2.3385
+2026-12-29T23:02:23+00:00,2026-12-29T23:00:13+00:00,FR*V75*EPX09*04*4,Disponible,available,35 Rue Victor Massé 75009 Paris,09e Arrondissement,48.88109,2.336666
+2026-12-29T23:02:23+00:00,2026-12-29T22:57:24+00:00,FR*V75*EPX11*12*4,Occupé (en charge),occupied,125 Bis Avenue Parmentier 75011 Paris,11e Arrondissement,48.86908,2.371679
+2026-12-29T23:02:23+00:00,2026-12-29T23:00:28+00:00,FR*V75*EPX14*07*4,Disponible,available,41 Rue Didot 75014 Paris,14e Arrondissement,48.831856,2.3202972
+2026-12-29T23:02:23+00:00,2026-12-29T23:00:59+00:00,FR*V75*EPX20*06*4,Disponible,available,44 Rue des Couronnes 75020 Paris,20e Arrondissement,48.869877,2.3833184
+2026-12-29T23:02:23+00:00,2026-12-29T22:57:21+00:00,FR*V75*EPX09*08*1,Occupé (en charge),occupied,31 boulevard Rochechouart 75009 Paris,09e Arrondissement,48.882973,2.345487
+2026-12-29T23:02:23+00:00,2026-12-29T22:57:36+00:00,FR*V75*EPX10*11*4,Occupé (en charge),occupied,15 Rue Rocroy 75010 Paris,10e Arrondissement,48.880123,2.3509617
+2026-12-29T23:02:23+00:00,2026-12-29T22:58:30+00:00,FR*V75*EPX07*04*4,Disponible,available,55 Avenue de Ségur 75007 Paris,07e Arrondissement,48.849297,2.3077698
+2026-12-29T23:02:23+00:00,2026-12-29T22:57:24+00:00,FR*V75*EPX15*04*4,En maintenance,out_of_service,19 Rue Leblanc 75015 Paris,15e Arrondissement,48.83984,2.273328
+2026-12-29T23:02:23+00:00,2026-12-29T23:01:00+00:00,FR*V75*EPX07*17*4,Occupé (en charge),occupied,188 boulevard Saint -Germain 75007 Paris,07e Arrondissement,48.85461,2.329982
+2026-12-29T23:02:23+00:00,2026-12-29T23:01:27+00:00,FR*V75*EPX08*53*4*1,Disponible,available,422 Rue Saint-Honoré 75008 Paris,08e Arrondissement,48.86832,2.323689
