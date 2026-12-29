@@ -1,0 +1,9 @@
+collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arrondissement,lat,lon
+2026-12-29T00:03:28+00:00,2026-12-29T00:00:07+00:00,FR*V75*EPX14*08*2,Disponible,available,2 Boulevard Edgar Quinet 75014 Paris,14e Arrondissement,48.83951,2.3301675
+2026-12-29T00:03:28+00:00,2026-12-29T00:01:25+00:00,FR*V75*EPX08*08*3,Disponible,available,9 Boulevard des Batignolles 75008 Paris,08e Arrondissement,48.883015,2.325922
+2026-12-29T00:03:28+00:00,2026-12-28T23:59:45+00:00,FR*V75*EPX02*08*5,En maintenance,out_of_service,19 Rue Dalayrac 75002 Paris,Paris centre,48.86818,2.335097
+2026-12-29T00:03:28+00:00,2026-12-29T00:00:51+00:00,FR*V75*EPX11*05*3,Occupé (en charge),occupied,8 Boulevard Voltaire 75011 Paris,11e Arrondissement,48.865765,2.3664377
+2026-12-29T00:03:28+00:00,2026-12-29T00:00:13+00:00,FR*V75*EPX15*21*3,Occupé (en charge),occupied,1 Rue Jean Sicard 75015 Paris,15e Arrondissement,48.8287,2.2989
+2026-12-29T00:03:28+00:00,2026-12-29T00:01:32+00:00,FR*V75*EPX11*11*1,Disponible,available,27 Rue Faidherbe 75011 Paris,11e Arrondissement,48.852573,2.3830369
+2026-12-29T00:03:28+00:00,2026-12-28T23:59:49+00:00,FR*V75*EPX08*16*5,Occupé (en charge),occupied,12 Avenue de Messine 75008 Paris,08e Arrondissement,48.87593,2.314194
+2026-12-29T00:03:28+00:00,2026-12-28T23:59:38+00:00,FR*V75*EPX15*34*5,Disponible,available,67 Rue Mademoiselle 75015 Paris,15e Arrondissement,48.84348,2.2994812
