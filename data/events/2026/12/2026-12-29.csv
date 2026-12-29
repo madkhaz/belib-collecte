@@ -184,3 +184,6 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-29T02:25:05+00:00,2026-12-29T02:23:13+00:00,FR*V75*EPX11*16*4,Occupé (en charge),occupied,1 Rue Roubo 75011 Paris,11e Arrondissement,48.849968,2.387246
 2026-12-29T02:25:05+00:00,2026-12-29T02:21:36+00:00,FR*V75*EPX12*11*5,Disponible,available,3 Rue Henard 75012 Paris,12e Arrondissement,48.84154,2.389211
 2026-12-29T02:25:05+00:00,2026-12-29T02:23:06+00:00,FR*V75*EPX17*25*4,En maintenance,out_of_service,170 boulevard Pereire 75017 Paris,17e Arrondissement,48.882423,2.2922037
+2026-12-29T02:29:58+00:00,2026-12-29T02:28:23+00:00,FR*V75*EPX03*02*1,En maintenance,out_of_service,17 Place de la République 75003 Paris,Paris centre,48.86745,2.3630073
+2026-12-29T02:29:58+00:00,2026-12-29T02:27:11+00:00,FR*V75*EPX12*16*1,Occupé (en charge),occupied,7 Rue de Pommard 75012 Paris,12e Arrondissement,48.835518,2.3850355
+2026-12-29T02:29:58+00:00,2026-12-29T02:27:45+00:00,FR*V75*EPX19*11*3,En maintenance,out_of_service,82 Rue de Crimée 75019 Paris,19e Arrondissement,48.8824,2.3866
