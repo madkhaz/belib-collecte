@@ -8665,3 +8665,13 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-29T20:53:35+00:00,2026-12-29T20:48:14+00:00,FR*V75*E9009*01*2,Disponible,available,31 Boulevard de Clichy 75009 Paris,09e Arrondissement,48.88264,2.335728
 2026-12-29T20:53:35+00:00,2026-12-29T20:48:24+00:00,FR*V75*EPX07*17*4,Disponible,available,188 boulevard Saint -Germain 75007 Paris,07e Arrondissement,48.85461,2.329982
 2026-12-29T20:53:35+00:00,2026-12-29T20:51:03+00:00,FR*V75*EPX14*11*5,Disponible,available,34 Avenue Jean Moulin 75014 Paris,14e Arrondissement,48.82668,2.3237355
+2026-12-29T20:59:12+00:00,2026-12-29T20:54:03+00:00,FR*V75*EPX15*28*1,Disponible,available,108 Rue Balard 75015 Paris,15e Arrondissement,48.8373,2.2787
+2026-12-29T20:59:12+00:00,2026-12-29T20:53:44+00:00,FR*V75*EPX16*22*5,Disponible,available,60 Avenue Victor Hugo 75016 Paris,16e Arrondissement,48.870342,2.286851
+2026-12-29T20:59:12+00:00,2026-12-29T20:53:07+00:00,FR*V75*EPX12*12*2,Disponible,available,44 Rue des Pirogues de Bercy 75012 Paris,12e Arrondissement,48.833412,2.388111
+2026-12-29T20:59:12+00:00,2026-12-29T20:53:40+00:00,FR*V75*EPX09*11*4,Occupé (en charge),occupied,12 Rue Milton 75009 Paris,09e Arrondissement,48.87772,2.3409176
+2026-12-29T20:59:12+00:00,2026-12-29T20:54:56+00:00,FR*V75*EPX12*14*1,Occupé (en charge),occupied,7 boulevard de Picpus 75012 Paris,12e Arrondissement,48.840687,2.400428
+2026-12-29T20:59:12+00:00,2026-12-29T20:53:42+00:00,FR*V75*EPX06*01*1,Disponible,available,9 Rue Lobineau 75006 Paris,06e Arrondissement,48.8516,2.3361368
+2026-12-29T20:59:12+00:00,2026-12-29T20:54:11+00:00,FR*V75*EPX16*34*1,En maintenance,out_of_service,39 Avenue Paul Doumer 75016 Paris,16e Arrondissement,48.860744,2.2825365
+2026-12-29T20:59:12+00:00,2026-12-29T20:53:31+00:00,FR*V75*EPX17*23*6,Occupé (en charge),occupied,28 Avenue de la Porte de Villiers 75017 Paris,17e Arrondissement,48.885426,2.2849722
+2026-12-29T20:59:12+00:00,2026-12-29T20:54:04+00:00,FR*V75*EPX17*18*4,Occupé (en charge),occupied,77 Avenue de Wagram 75017 Paris,17e Arrondissement,48.88003,2.2995074
+2026-12-29T20:59:12+00:00,2026-12-29T20:54:46+00:00,FR*V75*EPX15*15*2,Occupé (en charge),occupied,79 Rue de Lourmel 75015 Paris,15e Arrondissement,48.845108,2.287503
