@@ -9519,3 +9519,11 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-29T23:21:53+00:00,2026-12-29T23:19:57+00:00,FR*V75*EPX09*06*1,Disponible,available,13 Rue du conservatoire 75009 Paris,09e Arrondissement,48.87359,2.3466527
 2026-12-29T23:21:53+00:00,2026-12-29T23:17:16+00:00,FR*V75*EPX19*11*3,Occupé (en charge),occupied,82 Rue de Crimée 75019 Paris,19e Arrondissement,48.8824,2.3866
 2026-12-29T23:21:53+00:00,2026-12-29T23:04:56+00:00,FR*V75*E9016*04*3,Inconnu,unknown,4 Avenue Marcel Doret 75016 Paris,16e Arrondissement,48.837055,2.259932
+2026-12-29T23:26:45+00:00,2026-12-29T23:23:51+00:00,FR*V75*EPX09*13*3,Disponible,available,76 Rue de la Victoire 75009 PARIS,09e Arrondissement,48.875435,2.332551
+2026-12-29T23:26:45+00:00,2026-12-29T23:23:50+00:00,FR*V75*E9013*01*1,Occupé (en charge),occupied,3 Avenue Claude Régaud 75013 Paris,13e Arrondissement,48.822433,2.372971
+2026-12-29T23:26:45+00:00,2026-12-29T23:24:07+00:00,FR*V75*EPX14*13*7,Disponible,available,26 Boulevard Jourdan 75014 Paris,14e Arrondissement,48.82076,2.3370783
+2026-12-29T23:26:45+00:00,2026-12-29T23:23:01+00:00,FR*V75*EPX17*07*4,Occupé (en charge),occupied,11 Rue Marguerite Long 75017 Paris,17e Arrondissement,48.8914,2.304
+2026-12-29T23:26:45+00:00,2026-12-29T23:22:24+00:00,FR*V75*EPX10*09*4,Occupé (en charge),occupied,55 boulevard de la Villette 75010 Paris,10e Arrondissement,48.87565,2.372715
+2026-12-29T23:26:45+00:00,2026-12-29T23:23:12+00:00,FR*V75*EPX11*08*3,Disponible,available,36 Boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.857258,2.37139
+2026-12-29T23:26:45+00:00,2026-12-29T23:24:08+00:00,FR*V75*EPX13*18*5,Occupé (en charge),occupied,143 boulevard Vincent Auriol 75013 Paris,13e Arrondissement,48.832825,2.36241
+2026-12-29T23:26:45+00:00,2026-12-29T23:21:09+00:00,FR*V75*EPX15*15*2,Disponible,available,79 Rue de Lourmel 75015 Paris,15e Arrondissement,48.845108,2.287503
