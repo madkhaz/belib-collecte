@@ -9496,3 +9496,26 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-29T23:17:00+00:00,2026-12-29T23:12:03+00:00,FR*V75*EPX14*07*4,Occupé (en charge),occupied,41 Rue Didot 75014 Paris,14e Arrondissement,48.831856,2.3202972
 2026-12-29T23:17:00+00:00,2026-12-29T23:13:18+00:00,FR*V75*EPX17*02*6,Disponible,available,12 Place du Général Koënig 75017 Paris,17e Arrondissement,48.88112,2.284095
 2026-12-29T23:17:00+00:00,2026-12-29T23:11:53+00:00,FR*V75*EPX08*14*6,Disponible,available,44 Avenue George V 75008 Paris,08e Arrondissement,48.87057,2.301121
+2026-12-29T23:21:53+00:00,2026-12-29T23:17:38+00:00,FR*V75*EPX18*16*3,Occupé (en charge),occupied,16 Rue Sofia 75018 Paris,18e Arrondissement,48.885006,2.3475914
+2026-12-29T23:21:53+00:00,2026-12-29T23:17:07+00:00,FR*V75*EPX09*08*3,Occupé (en charge),occupied,31 boulevard Rochechouart 75009 Paris,09e Arrondissement,48.882973,2.345487
+2026-12-29T23:21:53+00:00,2026-12-29T23:17:54+00:00,FR*V75*EPX06*11*4,Occupé (en charge),occupied,6 Rue Michelet 75006 Paris,06e Arrondissement,48.842564,2.3363895
+2026-12-29T23:21:53+00:00,2026-12-29T23:19:07+00:00,FR*V75*EPX16*32*4,Occupé (en charge),occupied,5 Rue du Lieutenant-Colonel Déport 75016 Paris,16e Arrondissement,48.83897,2.255749
+2026-12-29T23:21:53+00:00,2026-12-29T23:04:56+00:00,FR*V75*E9016*04*2,Inconnu,unknown,4 Avenue Marcel Doret 75016 Paris,16e Arrondissement,48.837055,2.259932
+2026-12-29T23:21:53+00:00,2026-12-29T23:16:38+00:00,FR*V75*EPX13*12*1,Occupé (en charge),occupied,12 Rue Gouthière 75013 Paris,13e Arrondissement,48.820423,2.3512075
+2026-12-29T23:21:53+00:00,2026-12-29T23:18:50+00:00,FR*V75*EPX08*01*2,Occupé (en charge),occupied,62 Rue Pierre Charron 75008 Paris,08e Arrondissement,48.869644,2.3036203
+2026-12-29T23:21:53+00:00,2026-12-29T23:04:56+00:00,FR*V75*E9016*04*1,Inconnu,unknown,4 Avenue Marcel Doret 75016 Paris,16e Arrondissement,48.837055,2.259932
+2026-12-29T23:21:53+00:00,2026-12-29T23:16:35+00:00,FR*V75*EPX13*20*2,Occupé (en charge),occupied,10 Rue du Docteur Leray 75013 Paris,13e Arrondissement,48.82325,2.354296
+2026-12-29T23:21:53+00:00,2026-12-29T23:19:36+00:00,FR*V75*EPX10*03*6,Disponible,available,11 Avenue Richerand 75010 Paris,10e Arrondissement,48.87237,2.366288
+2026-12-29T23:21:53+00:00,2026-12-29T23:20:28+00:00,FR*V75*E9012*06*3,Disponible,available,4 Rue Changarnier 75012 Paris,12e Arrondissement,48.845264,2.411238
+2026-12-29T23:21:53+00:00,2026-12-29T23:20:56+00:00,FR*V75*EPX15*20*2,Disponible,available,43 Rue du Docteur Finlay 75015 Paris,15e Arrondissement,48.8512,2.2913
+2026-12-29T23:21:53+00:00,2026-12-29T23:18:16+00:00,FR*V75*EPX15*05*1,En maintenance,out_of_service,192 Rue de la Croix Nivert 75015 Paris,15e Arrondissement,48.838886,2.2892983
+2026-12-29T23:21:53+00:00,2026-12-29T23:18:55+00:00,FR*V75*EPX19*11*6,Occupé (en charge),occupied,82 Rue de Crimée 75019 Paris,19e Arrondissement,48.8824,2.3866
+2026-12-29T23:21:53+00:00,2026-12-29T23:16:07+00:00,FR*V75*EPX11*16*5,Occupé (en charge),occupied,1 Rue Roubo 75011 Paris,11e Arrondissement,48.849968,2.387246
+2026-12-29T23:21:53+00:00,2026-12-29T23:20:28+00:00,FR*V75*EPX14*12*3,Disponible,available,145 Rue Raymond Losserand 75014 Paris,14e Arrondissement,48.83126,2.313088
+2026-12-29T23:21:53+00:00,2026-12-29T23:16:15+00:00,FR*V75*EPX02*07*5,Disponible,available,1 Rue d'Uzès 75002 Paris,Paris centre,48.870422,2.3454537
+2026-12-29T23:21:53+00:00,2026-12-29T23:20:05+00:00,FR*V75*EPX11*09*3,Occupé (en charge),occupied,2 Avenue de Taillebourg 75011 Paris,11e Arrondissement,48.84948,2.397761
+2026-12-29T23:21:53+00:00,2026-12-29T23:16:28+00:00,FR*V75*EPX15*07*1,Occupé (en charge),occupied,65 Avenue Emile Zola 75015 Paris,15e Arrondissement,48.846703,2.2844167
+2026-12-29T23:21:53+00:00,2026-12-29T23:17:23+00:00,FR*V75*EPX19*11*5,Occupé (en charge),occupied,82 Rue de Crimée 75019 Paris,19e Arrondissement,48.8824,2.3866
+2026-12-29T23:21:53+00:00,2026-12-29T23:19:57+00:00,FR*V75*EPX09*06*1,Disponible,available,13 Rue du conservatoire 75009 Paris,09e Arrondissement,48.87359,2.3466527
+2026-12-29T23:21:53+00:00,2026-12-29T23:17:16+00:00,FR*V75*EPX19*11*3,Occupé (en charge),occupied,82 Rue de Crimée 75019 Paris,19e Arrondissement,48.8824,2.3866
+2026-12-29T23:21:53+00:00,2026-12-29T23:04:56+00:00,FR*V75*E9016*04*3,Inconnu,unknown,4 Avenue Marcel Doret 75016 Paris,16e Arrondissement,48.837055,2.259932
