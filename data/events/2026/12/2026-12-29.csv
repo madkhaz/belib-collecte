@@ -176,3 +176,11 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-29T02:20:13+00:00,2026-12-29T02:18:29+00:00,FR*V75*EPX16*14*1,Disponible,available,42 bis Avenue Georges Mandel 75016 Paris,16e Arrondissement,48.864,2.2806
 2026-12-29T02:20:13+00:00,2026-12-29T02:16:08+00:00,FR*V75*EPX11*06*4,Disponible,available,63 Boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.86023,2.3719914
 2026-12-29T02:20:13+00:00,2026-12-29T02:16:37+00:00,FR*V75*EPX15*04*4,Disponible,available,19 Rue Leblanc 75015 Paris,15e Arrondissement,48.83984,2.273328
+2026-12-29T02:25:05+00:00,2026-12-29T02:20:49+00:00,FR*V75*EPX03*02*1,Occupé (en charge),occupied,17 Place de la République 75003 Paris,Paris centre,48.86745,2.3630073
+2026-12-29T02:25:05+00:00,2026-12-29T02:22:42+00:00,FR*V75*EPX16*39*5*1,Disponible,available,89 Av.Kléber 75016 Paris,16e Arrondissement,48.86408,2.2883
+2026-12-29T02:25:05+00:00,2026-12-29T02:20:07+00:00,FR*V75*EPX15*05*1,En maintenance,out_of_service,192 Rue de la Croix Nivert 75015 Paris,15e Arrondissement,48.838886,2.2892983
+2026-12-29T02:25:05+00:00,2026-12-29T02:22:42+00:00,FR*V75*EPX16*25*1,Disponible,available,2 Rue Pétrarque 75016 Paris,16e Arrondissement,48.861294,2.28423
+2026-12-29T02:25:05+00:00,2026-12-29T02:23:58+00:00,FR*V75*EPX11*12*5,Occupé (en charge),occupied,125 Bis Avenue Parmentier 75011 Paris,11e Arrondissement,48.86908,2.371679
+2026-12-29T02:25:05+00:00,2026-12-29T02:23:13+00:00,FR*V75*EPX11*16*4,Occupé (en charge),occupied,1 Rue Roubo 75011 Paris,11e Arrondissement,48.849968,2.387246
+2026-12-29T02:25:05+00:00,2026-12-29T02:21:36+00:00,FR*V75*EPX12*11*5,Disponible,available,3 Rue Henard 75012 Paris,12e Arrondissement,48.84154,2.389211
+2026-12-29T02:25:05+00:00,2026-12-29T02:23:06+00:00,FR*V75*EPX17*25*4,En maintenance,out_of_service,170 boulevard Pereire 75017 Paris,17e Arrondissement,48.882423,2.2922037
