@@ -236,3 +236,9 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-29T03:54:59+00:00,2026-12-29T03:39:15+00:00,FR*V75*EPX07*17*4,Occupé (en charge),occupied,188 boulevard Saint -Germain 75007 Paris,07e Arrondissement,48.85461,2.329982
 2026-12-29T03:54:59+00:00,2026-12-29T03:54:07+00:00,FR*V75*EPX11*06*6,En maintenance,out_of_service,63 Boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.86023,2.3719914
 2026-12-29T03:54:59+00:00,2026-12-29T03:53:10+00:00,FR*V75*EPX19*11*3,Occupé (en charge),occupied,82 Rue de Crimée 75019 Paris,19e Arrondissement,48.8824,2.3866
+2026-12-29T03:59:52+00:00,2026-12-29T03:56:11+00:00,FR*V75*EPX14*03*3,Occupé (en charge),occupied,56 Rue des Plantes 75014 Paris,14e Arrondissement,48.82837,2.3216963
+2026-12-29T03:59:52+00:00,2026-12-29T03:56:15+00:00,FR*V75*EPX15*29*3,Disponible,available,78 Avenue de Suffren 75015 Paris,15e Arrondissement,48.851833,2.2997985
+2026-12-29T03:59:52+00:00,2026-12-29T03:56:29+00:00,FR*V75*EPX08*17*6,Disponible,available,2 Avenue Matignon 75008 Paris,08e Arrondissement,48.87006,2.312597
+2026-12-29T03:59:52+00:00,2026-12-29T03:55:16+00:00,FR*V75*EPX11*06*2,Occupé (en charge),occupied,63 Boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.86023,2.3719914
+2026-12-29T03:59:52+00:00,2026-12-29T03:56:52+00:00,FR*V75*EPX16*14*1,En maintenance,out_of_service,42 bis Avenue Georges Mandel 75016 Paris,16e Arrondissement,48.864,2.2806
+2026-12-29T03:59:52+00:00,2026-12-29T03:57:01+00:00,FR*V75*EPX11*06*6,Occupé (en charge),occupied,63 Boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.86023,2.3719914
