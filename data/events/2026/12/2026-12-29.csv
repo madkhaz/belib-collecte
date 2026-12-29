@@ -41,3 +41,10 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-29T00:18:04+00:00,2026-12-29T00:15:05+00:00,FR*V75*EPX05*13*5,Occupé (en charge),occupied,25 Rue Henri Barbusse 75005 Paris,05e Arrondissement,48.8415,2.338973
 2026-12-29T00:18:04+00:00,2026-12-29T00:16:25+00:00,FR*V75*EPX04*06*1,Disponible,available,8 Quai du Marché Neuf 75004 Paris,Paris centre,48.8542,2.345341
 2026-12-29T00:18:04+00:00,2026-12-29T00:15:15+00:00,FR*V75*EPX13*01*4,Disponible,available,77 Rue Nationale 75013 Paris,13e Arrondissement,48.826855,2.3665764
+2026-12-29T00:22:57+00:00,2026-12-29T00:19:59+00:00,FR*V75*EPX07*01*6,Disponible,available,1 Rue Chanaleilles 75007 Paris,07e Arrondissement,48.85304,2.3190124
+2026-12-29T00:22:57+00:00,2026-12-29T00:16:49+00:00,FR*V75*EPX16*40*2*1,Disponible,available,93 Avenue Victor Hugo 75016 Paris,16e Arrondissement,48.86919,2.284743
+2026-12-29T00:22:57+00:00,2026-12-29T00:19:10+00:00,FR*V75*EPX14*06*4,En maintenance,out_of_service,23 Rue du Départ 75014 Paris,14e Arrondissement,48.842175,2.323305
+2026-12-29T00:22:57+00:00,2026-12-29T00:21:51+00:00,FR*V75*EPX15*21*7,Occupé (en charge),occupied,1 Rue Jean Sicard 75015 Paris,15e Arrondissement,48.8287,2.2989
+2026-12-29T00:22:57+00:00,2026-12-29T00:18:47+00:00,FR*V75*E9016*06*3,Disponible,available,45 Avenue Victor Hugo 75016 Paris,16e Arrondissement,48.871464,2.289894
+2026-12-29T00:22:57+00:00,2026-12-29T00:20:55+00:00,FR*V75*EPX11*09*3,Disponible,available,2 Avenue de Taillebourg 75011 Paris,11e Arrondissement,48.84948,2.397761
+2026-12-29T00:22:57+00:00,2026-12-29T00:18:09+00:00,FR*V75*EPX11*06*4,Disponible,available,63 Boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.86023,2.3719914
