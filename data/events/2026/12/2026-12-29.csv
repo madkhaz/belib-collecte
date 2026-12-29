@@ -9408,3 +9408,10 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-29T22:57:16+00:00,2026-12-29T22:51:53+00:00,FR*V75*EPX15*16*1,Disponible,available,171 Rue de la Convention 75015 Paris,15e Arrondissement,48.838314,2.2943442
 2026-12-29T22:57:16+00:00,2026-12-29T22:55:07+00:00,FR*V75*EPX16*32*2,Disponible,available,5 Rue du Lieutenant-Colonel Déport 75016 Paris,16e Arrondissement,48.83897,2.255749
 2026-12-29T22:57:16+00:00,2026-12-29T22:52:53+00:00,FR*V75*EPX15*31*4,Disponible,available,44 Rue Sébastien Mercier 75015 Paris,15e Arrondissement,48.84391,2.279693
+2026-12-29T22:57:31+00:00,2026-12-29T22:55:49+00:00,FR*V75*E9006*01*2,Occupé (en charge),occupied,7 Rue Danton 75006 Paris,06e Arrondissement,48.85246,2.341483
+2026-12-29T22:57:31+00:00,2026-12-29T22:56:52+00:00,FR*V75*EPX11*05*2,Occupé (en charge),occupied,8 Boulevard Voltaire 75011 Paris,11e Arrondissement,48.865765,2.3664377
+2026-12-29T22:57:31+00:00,2026-12-29T22:56:19+00:00,FR*V75*EPX13*04*5,Disponible,available,52 Boulevard Arago 75013 Paris,13e Arrondissement,48.835163,2.3446052
+2026-12-29T22:57:31+00:00,2026-12-29T22:56:37+00:00,FR*V75*EPX19*09*3,Disponible,available,16 Rue de Botzaris 75019 Paris,19e Arrondissement,48.8769,2.3812
+2026-12-29T22:57:31+00:00,2026-12-29T22:57:09+00:00,FR*V75*EPX06*02*4,Occupé (en charge),occupied,8 Rue Danton 75006 Paris,06e Arrondissement,48.85262,2.342107
+2026-12-29T22:57:31+00:00,2026-12-29T22:56:32+00:00,FR*V75*EPX17*18*5,En maintenance,out_of_service,77 Avenue de Wagram 75017 Paris,17e Arrondissement,48.88003,2.2995074
+2026-12-29T22:57:31+00:00,2026-12-29T22:56:43+00:00,FR*V75*EPX09*04*3,Occupé (en charge),occupied,35 Rue Victor Massé 75009 Paris,09e Arrondissement,48.88109,2.336666
