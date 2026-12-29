@@ -48,3 +48,8 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-29T00:22:57+00:00,2026-12-29T00:18:47+00:00,FR*V75*E9016*06*3,Disponible,available,45 Avenue Victor Hugo 75016 Paris,16e Arrondissement,48.871464,2.289894
 2026-12-29T00:22:57+00:00,2026-12-29T00:20:55+00:00,FR*V75*EPX11*09*3,Disponible,available,2 Avenue de Taillebourg 75011 Paris,11e Arrondissement,48.84948,2.397761
 2026-12-29T00:22:57+00:00,2026-12-29T00:18:09+00:00,FR*V75*EPX11*06*4,Disponible,available,63 Boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.86023,2.3719914
+2026-12-29T00:27:49+00:00,2026-12-29T00:23:18+00:00,FR*V75*EPX03*02*1,En maintenance,out_of_service,17 Place de la République 75003 Paris,Paris centre,48.86745,2.3630073
+2026-12-29T00:27:49+00:00,2026-12-29T00:24:46+00:00,FR*V75*EPX09*04*4,Disponible,available,35 Rue Victor Massé 75009 Paris,09e Arrondissement,48.88109,2.336666
+2026-12-29T00:27:49+00:00,2026-12-29T00:24:49+00:00,FR*V75*EPX11*06*4,En maintenance,out_of_service,63 Boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.86023,2.3719914
+2026-12-29T00:27:49+00:00,2026-12-29T00:25:19+00:00,FR*V75*EPX11*06*6,Occupé (en charge),occupied,63 Boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.86023,2.3719914
+2026-12-29T00:27:49+00:00,2026-12-29T00:25:50+00:00,FR*V75*EPX03*01*2,Disponible,available,204 Rue Saint-Martin 75003 Paris,Paris centre,48.86334,2.3526978
