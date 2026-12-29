@@ -7,3 +7,20 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-29T00:03:28+00:00,2026-12-29T00:01:32+00:00,FR*V75*EPX11*11*1,Disponible,available,27 Rue Faidherbe 75011 Paris,11e Arrondissement,48.852573,2.3830369
 2026-12-29T00:03:28+00:00,2026-12-28T23:59:49+00:00,FR*V75*EPX08*16*5,Occupé (en charge),occupied,12 Avenue de Messine 75008 Paris,08e Arrondissement,48.87593,2.314194
 2026-12-29T00:03:28+00:00,2026-12-28T23:59:38+00:00,FR*V75*EPX15*34*5,Disponible,available,67 Rue Mademoiselle 75015 Paris,15e Arrondissement,48.84348,2.2994812
+2026-12-29T00:08:20+00:00,2026-12-29T00:04:38+00:00,FR*V75*EPX14*06*4,En maintenance,out_of_service,23 Rue du Départ 75014 Paris,14e Arrondissement,48.842175,2.323305
+2026-12-29T00:08:20+00:00,2026-12-29T00:07:30+00:00,FR*V75*EPX19*10*4,Disponible,available,8 Rue de Crimée 75019 Paris,19e Arrondissement,48.8777,2.3916
+2026-12-29T00:08:20+00:00,2026-12-29T00:05:11+00:00,FR*V75*EPX16*21*6,Disponible,available,55 Rue d'Auteuil 75016 Paris,16e Arrondissement,48.8478,2.2636
+2026-12-29T00:08:20+00:00,2026-12-29T00:07:31+00:00,FR*V75*EPX15*27*5,Disponible,available,4 Rue Beaugrenelle 75015 Paris,15e Arrondissement,48.8479,2.2847
+2026-12-29T00:08:20+00:00,2026-12-29T00:02:59+00:00,FR*V75*EPX16*21*2,Occupé (en charge),occupied,55 Rue d'Auteuil 75016 Paris,16e Arrondissement,48.8478,2.2636
+2026-12-29T00:08:20+00:00,2026-12-29T00:06:25+00:00,FR*V75*EPX10*09*4,Disponible,available,55 boulevard de la Villette 75010 Paris,10e Arrondissement,48.87565,2.372715
+2026-12-29T00:08:20+00:00,2026-12-29T00:02:28+00:00,FR*V75*EPX11*06*3,Occupé (en charge),occupied,63 Boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.86023,2.3719914
+2026-12-29T00:08:20+00:00,2026-12-29T00:07:56+00:00,FR*V75*E9019*02*3,Occupé (en charge),occupied,54 Boulevard Sérurier 75019 Paris,19e Arrondissement,48.88042,2.398476
+2026-12-29T00:08:20+00:00,2026-12-29T00:04:28+00:00,FR*V75*EPX15*21*6,Occupé (en charge),occupied,1 Rue Jean Sicard 75015 Paris,15e Arrondissement,48.8287,2.2989
+2026-12-29T00:08:20+00:00,2026-12-29T00:04:45+00:00,FR*V75*EPX11*18*3,En maintenance,out_of_service,105 avenue de la République 75011 Paris,11e Arrondissement,48.86322,2.3862243
+2026-12-29T00:08:20+00:00,2026-12-29T00:05:43+00:00,FR*V75*EPX11*06*2,En maintenance,out_of_service,63 Boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.86023,2.3719914
+2026-12-29T00:08:20+00:00,2026-12-29T00:05:58+00:00,FR*V75*E9009*01*1,Disponible,available,31 Boulevard de Clichy 75009 Paris,09e Arrondissement,48.88264,2.335728
+2026-12-29T00:08:20+00:00,2026-12-29T00:05:11+00:00,FR*V75*EPX06*02*5,Disponible,available,8 Rue Danton 75006 Paris,06e Arrondissement,48.85262,2.342107
+2026-12-29T00:08:20+00:00,2026-12-29T00:02:51+00:00,FR*V75*EPX11*06*4,Disponible,available,63 Boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.86023,2.3719914
+2026-12-29T00:08:20+00:00,2026-12-29T00:07:41+00:00,FR*V75*EPX03*01*1,Occupé (en charge),occupied,204 Rue Saint-Martin 75003 Paris,Paris centre,48.86334,2.3526978
+2026-12-29T00:08:20+00:00,2026-12-29T00:07:02+00:00,FR*V75*EPX20*04*2,Disponible,available,5 bis Rue du Capitaine Ferber 75020 Paris,20e Arrondissement,48.86536,2.405207
+2026-12-29T00:08:20+00:00,2026-12-29T00:07:38+00:00,FR*V75*EPX11*06*6,En maintenance,out_of_service,63 Boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.86023,2.3719914
