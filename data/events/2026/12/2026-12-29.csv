@@ -9566,3 +9566,12 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-29T23:41:37+00:00,2026-12-29T23:36:28+00:00,FR*V75*EPX16*17*1,Disponible,available,77 Boulevard Exelmans 75016 Paris,16e Arrondissement,48.8433,2.2595
 2026-12-29T23:41:37+00:00,2026-12-29T23:36:59+00:00,FR*V75*EPX09*06*1,En maintenance,out_of_service,13 Rue du conservatoire 75009 Paris,09e Arrondissement,48.87359,2.3466527
 2026-12-29T23:41:37+00:00,2026-12-29T23:37:04+00:00,FR*V75*EPX10*07*4,Disponible,available,24 Rue du Château Landon 75010 Paris,10e Arrondissement,48.881493,2.362957
+2026-12-29T23:46:30+00:00,2026-12-29T23:45:35+00:00,FR*V75*EPX16*23*4,Disponible,available,18 Avenue Victor Hugo 75016 Paris,16e Arrondissement,48.87244,2.2915578
+2026-12-29T23:46:30+00:00,2026-12-29T23:45:38+00:00,FR*V75*EPX15*05*2,Disponible,available,192 Rue de la Croix Nivert 75015 Paris,15e Arrondissement,48.838886,2.2892983
+2026-12-29T23:46:30+00:00,2026-12-29T23:45:38+00:00,FR*V75*EPX10*13*4,Occupé (en charge),occupied,64 Rue du Faubourg Poissonnière 75010 Paris,10e Arrondissement,48.87517,2.348162
+2026-12-29T23:46:30+00:00,2026-12-29T23:43:45+00:00,FR*V75*EPX16*25*3,Disponible,available,2 Rue Pétrarque 75016 Paris,16e Arrondissement,48.861294,2.28423
+2026-12-29T23:46:30+00:00,2026-12-29T23:41:57+00:00,FR*V75*EPX08*17*5,Occupé (en charge),occupied,2 Avenue Matignon 75008 Paris,08e Arrondissement,48.87006,2.312597
+2026-12-29T23:46:30+00:00,2026-12-29T23:41:20+00:00,FR*V75*EPX08*20*3,Occupé (en charge),occupied,40 Rue de Courcelles 75008 Paris,08e Arrondissement,48.876186,2.3082976
+2026-12-29T23:46:30+00:00,2026-12-29T23:41:29+00:00,FR*V75*EPX17*11*6,Occupé (en charge),occupied,210 Rue de Courcelles 75017 Paris,17e Arrondissement,48.8867,2.2955
+2026-12-29T23:46:30+00:00,2026-12-29T23:44:45+00:00,FR*V75*EPX17*18*4,Disponible,available,77 Avenue de Wagram 75017 Paris,17e Arrondissement,48.88003,2.2995074
+2026-12-29T23:46:30+00:00,2026-12-29T23:41:30+00:00,FR*V75*EPX12*19*2,Disponible,available,7 rue Abel 75012 PARIS,12e Arrondissement,48.846645,2.3747718
