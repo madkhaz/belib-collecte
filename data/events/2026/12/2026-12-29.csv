@@ -9482,3 +9482,17 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-29T23:12:08+00:00,2026-12-29T23:10:32+00:00,FR*V75*EPX17*02*3,Disponible,available,12 Place du Général Koënig 75017 Paris,17e Arrondissement,48.88112,2.284095
 2026-12-29T23:12:08+00:00,2026-12-29T23:07:28+00:00,FR*V75*EPX14*04*7,Disponible,available,10 Rue Castagnou 75014 Paris,14e Arrondissement,48.83273,2.32608
 2026-12-29T23:12:08+00:00,2026-12-29T23:10:30+00:00,FR*V75*EPX16*24*6,Occupé (en charge),occupied,51 Avenue Raymond Poincaré 75016 Paris,16e Arrondissement,48.86697,2.2858796
+2026-12-29T23:17:00+00:00,2026-12-29T23:13:41+00:00,FR*V75*EPX15*05*3,Occupé (en charge),occupied,192 Rue de la Croix Nivert 75015 Paris,15e Arrondissement,48.838886,2.2892983
+2026-12-29T23:17:00+00:00,2026-12-29T23:12:35+00:00,FR*V75*EPX11*19*1,Disponible,available,86-88 Avenue Philippe Auguste 75011 Paris,11e Arrondissement,48.85526,2.3919823
+2026-12-29T23:17:00+00:00,2026-12-29T23:14:10+00:00,FR*V75*EPX20*15*4,Occupé (en charge),occupied,356 Rue des Pyrénées 75020 Paris,20e Arrondissement,48.87387,2.3864658
+2026-12-29T23:17:00+00:00,2026-12-29T23:12:15+00:00,FR*V75*EPX20*14*3,Disponible,available,15 Boulevard Mortier 75020 Paris,20e Arrondissement,48.8657,2.4087
+2026-12-29T23:17:00+00:00,2026-12-29T23:12:03+00:00,FR*V75*E9020*04*1,Disponible,available,127 Rue des Pyrénées 75020 Paris,20e Arrondissement,48.857094,2.403802
+2026-12-29T23:17:00+00:00,2026-12-29T23:11:46+00:00,FR*V75*EPX06*02*4,Disponible,available,8 Rue Danton 75006 Paris,06e Arrondissement,48.85262,2.342107
+2026-12-29T23:17:00+00:00,2026-12-29T23:12:55+00:00,FR*V75*EPX15*20*2,En maintenance,out_of_service,43 Rue du Docteur Finlay 75015 Paris,15e Arrondissement,48.8512,2.2913
+2026-12-29T23:17:00+00:00,2026-12-29T23:13:44+00:00,FR*V75*EPX20*14*2,Occupé (en charge),occupied,15 Boulevard Mortier 75020 Paris,20e Arrondissement,48.8657,2.4087
+2026-12-29T23:17:00+00:00,2026-12-29T23:14:18+00:00,FR*V75*EPX12*04*4,Occupé (en charge),occupied,251 Rue de Charenton 75012 Paris,12e Arrondissement,48.83641,2.3922555
+2026-12-29T23:17:00+00:00,2026-12-29T23:15:21+00:00,FR*V75*EPX02*08*5,Disponible,available,19 Rue Dalayrac 75002 Paris,Paris centre,48.86818,2.335097
+2026-12-29T23:17:00+00:00,2026-12-29T23:14:54+00:00,FR*V75*EPX03*02*4,Disponible,available,17 Place de la République 75003 Paris,Paris centre,48.86745,2.3630073
+2026-12-29T23:17:00+00:00,2026-12-29T23:12:03+00:00,FR*V75*EPX14*07*4,Occupé (en charge),occupied,41 Rue Didot 75014 Paris,14e Arrondissement,48.831856,2.3202972
+2026-12-29T23:17:00+00:00,2026-12-29T23:13:18+00:00,FR*V75*EPX17*02*6,Disponible,available,12 Place du Général Koënig 75017 Paris,17e Arrondissement,48.88112,2.284095
+2026-12-29T23:17:00+00:00,2026-12-29T23:11:53+00:00,FR*V75*EPX08*14*6,Disponible,available,44 Avenue George V 75008 Paris,08e Arrondissement,48.87057,2.301121
