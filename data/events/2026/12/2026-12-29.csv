@@ -9437,3 +9437,25 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-29T23:02:23+00:00,2026-12-29T22:57:24+00:00,FR*V75*EPX15*04*4,En maintenance,out_of_service,19 Rue Leblanc 75015 Paris,15e Arrondissement,48.83984,2.273328
 2026-12-29T23:02:23+00:00,2026-12-29T23:01:00+00:00,FR*V75*EPX07*17*4,Occupé (en charge),occupied,188 boulevard Saint -Germain 75007 Paris,07e Arrondissement,48.85461,2.329982
 2026-12-29T23:02:23+00:00,2026-12-29T23:01:27+00:00,FR*V75*EPX08*53*4*1,Disponible,available,422 Rue Saint-Honoré 75008 Paris,08e Arrondissement,48.86832,2.323689
+2026-12-29T23:07:15+00:00,2026-12-29T23:05:49+00:00,FR*V75*EPX17*09*2,Occupé (en charge),occupied,27 Rue des Batignolles 75017 Paris,17e Arrondissement,48.8847,2.3213
+2026-12-29T23:07:15+00:00,2026-12-29T23:03:15+00:00,FR*V75*EPX16*10*5,Occupé (en charge),occupied,53 Avenue de Versailles 75016 Paris,16e Arrondissement,48.847862,2.2745266
+2026-12-29T23:07:15+00:00,2026-12-29T23:02:04+00:00,FR*V75*EPX12*07*6,Disponible,available,20 Boulevard de la Bastille 75012 Paris,12e Arrondissement,48.84837,2.367915
+2026-12-29T23:07:15+00:00,2026-12-29T23:05:07+00:00,FR*V75*EPX16*28*2,Disponible,available,23 Boulevard Delessert 75016 Paris,16e Arrondissement,48.85857,2.2851212
+2026-12-29T23:07:15+00:00,2026-12-29T23:05:31+00:00,FR*V75*EPX16*21*1,Occupé (en charge),occupied,55 Rue d'Auteuil 75016 Paris,16e Arrondissement,48.8478,2.2636
+2026-12-29T23:07:15+00:00,2026-12-29T23:02:45+00:00,FR*V75*E9015*02*1,Disponible,available,16/18 Avenue du Maine 75015 Paris,15e Arrondissement,48.843754,2.320272
+2026-12-29T23:07:15+00:00,2026-12-29T22:21:44+00:00,FR*V75*EPX20*11*5,En maintenance,out_of_service,117 Rue de Lagny 75020 Paris,20e Arrondissement,48.8492,2.4133
+2026-12-29T23:07:15+00:00,2026-12-29T23:02:14+00:00,FR*V75*EPX15*15*1,Occupé (en charge),occupied,79 Rue de Lourmel 75015 Paris,15e Arrondissement,48.845108,2.287503
+2026-12-29T23:07:15+00:00,2026-12-29T23:06:06+00:00,FR*V75*EPX05*14*1,Disponible,available,36 rue Claude bernard 75005 PARIS,05e Arrondissement,48.839592,2.3480084
+2026-12-29T23:07:15+00:00,2026-12-29T22:21:56+00:00,FR*V75*EPX20*11*6,En maintenance,out_of_service,117 Rue de Lagny 75020 Paris,20e Arrondissement,48.8492,2.4133
+2026-12-29T23:07:15+00:00,2026-12-29T23:04:53+00:00,FR*V75*EPX16*17*4,En maintenance,out_of_service,77 Boulevard Exelmans 75016 Paris,16e Arrondissement,48.8433,2.2595
+2026-12-29T23:07:15+00:00,2026-12-29T23:05:40+00:00,FR*V75*EPX16*18*4,Occupé (en charge),occupied,157 Boulevard Murat 75016 Paris,16e Arrondissement,48.8379,2.2628
+2026-12-29T23:07:15+00:00,2026-12-29T22:21:53+00:00,FR*V75*EPX20*11*4,En maintenance,out_of_service,117 Rue de Lagny 75020 Paris,20e Arrondissement,48.8492,2.4133
+2026-12-29T23:07:15+00:00,2026-12-29T22:22:44+00:00,FR*V75*EPX20*11*2,En maintenance,out_of_service,117 Rue de Lagny 75020 Paris,20e Arrondissement,48.8492,2.4133
+2026-12-29T23:07:15+00:00,2026-12-29T23:02:01+00:00,FR*V75*EPX02*05*5,Disponible,available,36 Rue Etienne Marcel 75002 Paris,Paris centre,48.86502,2.344388
+2026-12-29T23:07:15+00:00,2026-12-29T23:02:37+00:00,FR*V75*EPX15*05*1,Occupé (en charge),occupied,192 Rue de la Croix Nivert 75015 Paris,15e Arrondissement,48.838886,2.2892983
+2026-12-29T23:07:15+00:00,2026-12-29T23:04:36+00:00,FR*V75*EPX04*07*4,Disponible,available,36 Rue du Temple 75004 Paris,Paris centre,48.85967,2.3542652
+2026-12-29T23:07:15+00:00,2026-12-29T23:02:48+00:00,FR*V75*EPX16*18*3,Occupé (en charge),occupied,157 Boulevard Murat 75016 Paris,16e Arrondissement,48.8379,2.2628
+2026-12-29T23:07:15+00:00,2026-12-29T22:20:51+00:00,FR*V75*EPX20*11*1,En maintenance,out_of_service,117 Rue de Lagny 75020 Paris,20e Arrondissement,48.8492,2.4133
+2026-12-29T23:07:15+00:00,2026-12-29T23:03:01+00:00,FR*V75*EPX08*16*5,En maintenance,out_of_service,12 Avenue de Messine 75008 Paris,08e Arrondissement,48.87593,2.314194
+2026-12-29T23:07:15+00:00,2026-12-29T23:03:57+00:00,FR*V75*EPX01*01*1,Disponible,available,3 Saint Roch 75001 Paris,Paris centre,48.864292,2.3314855
+2026-12-29T23:07:15+00:00,2026-12-29T23:04:09+00:00,FR*V75*EPX13*02*5,Occupé (en charge),occupied,131 Rue de Chevaleret 75013 Paris,13e Arrondissement,48.83186,2.372548
