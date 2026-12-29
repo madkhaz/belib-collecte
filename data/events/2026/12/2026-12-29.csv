@@ -383,3 +383,11 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-29T05:43:33+00:00,2026-12-29T05:26:42+00:00,FR*V75*EPX14*12*5,Disponible,available,145 Rue Raymond Losserand 75014 Paris,14e Arrondissement,48.83126,2.313088
 2026-12-29T05:43:33+00:00,2026-12-29T04:45:38+00:00,FR*V75*EPX15*08*2,Disponible,available,109 Avenue Félix Faure 75015 Paris,15e Arrondissement,48.83892,2.282485
 2026-12-29T05:43:33+00:00,2026-12-29T05:40:22+00:00,FR*V75*EPX20*05*2,Disponible,available,158 Boulevard de Charonne 75020 Paris,20e Arrondissement,48.856915,2.3941433
+2026-12-29T05:48:25+00:00,2026-12-29T05:45:13+00:00,FR*V75*EPX13*27*3,Disponible,available,189 Rue Tolbiac 75013 Paris,13e Arrondissement,48.82583,2.35127
+2026-12-29T05:48:25+00:00,2026-12-29T05:43:37+00:00,FR*V75*EPX03*02*1,Disponible,available,17 Place de la République 75003 Paris,Paris centre,48.86745,2.3630073
+2026-12-29T05:48:25+00:00,2026-12-29T05:44:23+00:00,FR*V75*EPX16*10*3,Occupé (en charge),occupied,53 Avenue de Versailles 75016 Paris,16e Arrondissement,48.847862,2.2745266
+2026-12-29T05:48:25+00:00,2026-12-29T05:43:10+00:00,FR*V75*EPX07*13*6,Occupé (en charge),occupied,152 Rue de Grenelle 75007 Paris,07e Arrondissement,48.85806,2.310588
+2026-12-29T05:48:25+00:00,2026-12-29T05:45:57+00:00,FR*V75*EPX20*07*3,Disponible,available,142 Rue de Bagnolet 75020 Paris,20e Arrondissement,48.86143,2.4056437
+2026-12-29T05:48:25+00:00,2026-12-29T05:45:23+00:00,FR*V75*EPX15*07*4,Occupé (en charge),occupied,65 Avenue Emile Zola 75015 Paris,15e Arrondissement,48.846703,2.2844167
+2026-12-29T05:48:25+00:00,2026-12-29T05:43:52+00:00,FR*V75*EPX07*08*1,Disponible,available,45 Avenue de la Bourdonnais 75007 Paris,07e Arrondissement,48.85807,2.299582
+2026-12-29T05:48:25+00:00,2026-12-29T05:46:44+00:00,FR*V75*EPX11*15*1,Occupé (en charge),occupied,104 Avenue Ledru Rollin 75011 Paris,11e Arrondissement,48.85189,2.376434
