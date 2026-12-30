@@ -157,3 +157,11 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-30T01:15:02+00:00,2026-12-30T01:14:51+00:00,FR*V75*EPX15*61*1*1,Disponible,available,54 rue Héricart 75015 Paris,15e Arrondissement,48.84899,2.2871125
 2026-12-30T01:15:02+00:00,2026-12-30T01:14:21+00:00,FR*V75*EPX18*12*4,En maintenance,out_of_service,120 Rue Ordener 75018 Paris,18e Arrondissement,48.893276,2.3395
 2026-12-30T01:15:02+00:00,2026-12-30T01:14:17+00:00,FR*V75*EPX20*13*1,Disponible,available,5 Rue Frédéric Loliée 75020 Paris,20e Arrondissement,48.8495,2.4062
+2026-12-30T01:19:54+00:00,2026-12-30T01:17:33+00:00,FR*V75*EPX17*20*1,Disponible,available,28 Avenue Carnot 75017 Paris,17e Arrondissement,48.87683,2.2928
+2026-12-30T01:19:54+00:00,2026-12-30T01:16:10+00:00,FR*V75*E9013*07*1,Disponible,available,118 Rue Regnault 75013 Paris,13e Arrondissement,48.82312,2.367798
+2026-12-30T01:19:54+00:00,2026-12-30T01:18:52+00:00,FR*V75*E9013*07*3,Occupé (en charge),occupied,118 Rue Regnault 75013 Paris,13e Arrondissement,48.82312,2.367798
+2026-12-30T01:19:54+00:00,2026-12-30T01:15:42+00:00,FR*V75*EPX08*21*3,Occupé (en charge),occupied,19 Rue Tronchet 75008 Paris,08e Arrondissement,48.87236,2.326167
+2026-12-30T01:19:54+00:00,2026-12-30T01:15:23+00:00,FR*V75*EPX16*05*5,Occupé (en charge),occupied,112 Avenue de Versailles 75016 Paris,16e Arrondissement,48.843792,2.2698932
+2026-12-30T01:19:54+00:00,2026-12-30T01:18:34+00:00,FR*V75*EPX06*07*3,Disponible,available,38 Rue du Four 75006 Paris,06e Arrondissement,48.85245,2.3314662
+2026-12-30T01:19:54+00:00,2026-12-30T01:15:07+00:00,FR*V75*EPX16*14*2,Disponible,available,42 bis Avenue Georges Mandel 75016 Paris,16e Arrondissement,48.864,2.2806
+2026-12-30T01:19:54+00:00,2026-12-30T01:17:51+00:00,FR*V75*EPX18*12*2,Disponible,available,120 Rue Ordener 75018 Paris,18e Arrondissement,48.893276,2.3395
