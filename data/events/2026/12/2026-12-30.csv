@@ -220,3 +220,15 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-30T02:02:06+00:00,2026-12-30T01:50:35+00:00,FR*V75*EPX16*19*3,Occupé (en charge),occupied,1 Avenue Marceau 75016 Paris,16e Arrondissement,48.8655,2.2996
 2026-12-30T02:02:06+00:00,2026-12-30T01:40:07+00:00,FR*V75*EPX17*21*1,Occupé (en charge),occupied,42 Rue Brunel 75017 Paris,17e Arrondissement,48.878845,2.2878556
 2026-12-30T02:02:06+00:00,2026-12-30T01:53:20+00:00,FR*V75*EPX19*11*3,En maintenance,out_of_service,82 Rue de Crimée 75019 Paris,19e Arrondissement,48.8824,2.3866
+2026-12-30T02:06:59+00:00,2026-12-30T02:03:22+00:00,FR*V75*EHBSAG*LOB*01*2,Disponible,available,4 Rue de Lobau 75004 Paris,Paris centre,48.856796,2.3538697
+2026-12-30T02:06:59+00:00,2026-12-30T02:02:40+00:00,FR*V75*EPX20*03*4,Occupé (en charge),occupied,14 Rue Sorbier 75020 Paris,20e Arrondissement,48.86732,2.3906963
+2026-12-30T02:06:59+00:00,2026-12-30T02:05:56+00:00,FR*V75*EPX13*01*3,Disponible,available,77 Rue Nationale 75013 Paris,13e Arrondissement,48.826855,2.3665764
+2026-12-30T02:06:59+00:00,2026-12-30T02:02:17+00:00,FR*V75*EPX15*20*2,En maintenance,out_of_service,43 Rue du Docteur Finlay 75015 Paris,15e Arrondissement,48.8512,2.2913
+2026-12-30T02:06:59+00:00,2026-12-30T02:03:22+00:00,FR*V75*EHBSAG*LOB*01*3,Disponible,available,4 Rue de Lobau 75004 Paris,Paris centre,48.856796,2.3538697
+2026-12-30T02:06:59+00:00,2026-12-30T02:04:21+00:00,FR*V75*EPX20*03*2,Disponible,available,14 Rue Sorbier 75020 Paris,20e Arrondissement,48.86732,2.3906963
+2026-12-30T02:06:59+00:00,2026-12-30T02:03:14+00:00,FR*V75*EPX06*06*6,Disponible,available,2 Rue de Fleurus 75006 Paris,06e Arrondissement,48.847107,2.332121
+2026-12-30T02:06:59+00:00,2026-12-30T02:03:22+00:00,FR*V75*EHBSAG*LOB*01*1,Disponible,available,4 Rue de Lobau 75004 Paris,Paris centre,48.856796,2.3538697
+2026-12-30T02:06:59+00:00,2026-12-30T02:06:49+00:00,FR*V75*EPX12*11*5,En maintenance,out_of_service,3 Rue Henard 75012 Paris,12e Arrondissement,48.84154,2.389211
+2026-12-30T02:06:59+00:00,2026-12-30T02:05:46+00:00,FR*V75*EPX16*14*1,En maintenance,out_of_service,42 bis Avenue Georges Mandel 75016 Paris,16e Arrondissement,48.864,2.2806
+2026-12-30T02:06:59+00:00,2026-12-30T02:02:18+00:00,FR*V75*EPX09*06*1,En maintenance,out_of_service,13 Rue du conservatoire 75009 Paris,09e Arrondissement,48.87359,2.3466527
+2026-12-30T02:06:59+00:00,2026-12-30T02:03:14+00:00,FR*V75*EPX08*17*2,Disponible,available,2 Avenue Matignon 75008 Paris,08e Arrondissement,48.87006,2.312597
