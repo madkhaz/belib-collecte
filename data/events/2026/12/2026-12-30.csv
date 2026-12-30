@@ -9353,3 +9353,18 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-30T23:26:25+00:00,2026-12-30T23:25:23+00:00,FR*V75*EPX20*04*4,Occupé (en charge),occupied,5 bis Rue du Capitaine Ferber 75020 Paris,20e Arrondissement,48.86536,2.405207
 2026-12-30T23:26:25+00:00,2026-12-30T23:25:41+00:00,FR*V75*EPX11*19*1,Disponible,available,86-88 Avenue Philippe Auguste 75011 Paris,11e Arrondissement,48.85526,2.3919823
 2026-12-30T23:26:25+00:00,2026-12-30T23:25:32+00:00,FR*V75*E9011*04*1,Occupé (en charge),occupied,94 Rue Saint-Maur 75011 Paris,11e Arrondissement,48.865356,2.377939
+2026-12-30T23:31:18+00:00,2026-12-30T23:26:22+00:00,FR*V75*EPX02*05*4,Disponible,available,36 Rue Etienne Marcel 75002 Paris,Paris centre,48.86502,2.344388
+2026-12-30T23:31:18+00:00,2026-12-30T23:27:45+00:00,FR*V75*EPX11*19*1,Occupé (en charge),occupied,86-88 Avenue Philippe Auguste 75011 Paris,11e Arrondissement,48.85526,2.3919823
+2026-12-30T23:31:18+00:00,2026-12-30T23:29:00+00:00,FR*V75*EPX16*32*4,Occupé (en charge),occupied,5 Rue du Lieutenant-Colonel Déport 75016 Paris,16e Arrondissement,48.83897,2.255749
+2026-12-30T23:31:18+00:00,2026-12-30T23:27:52+00:00,FR*V75*EPX14*11*6,Disponible,available,34 Avenue Jean Moulin 75014 Paris,14e Arrondissement,48.82668,2.3237355
+2026-12-30T23:31:18+00:00,2026-12-30T23:30:05+00:00,FR*V75*EPX16*11*1,Occupé (en charge),occupied,16 Place des États-Unis 75016 Paris,16e Arrondissement,48.8685,2.2927
+2026-12-30T23:31:18+00:00,2026-12-30T23:29:08+00:00,FR*V75*EPX16*18*4,Occupé (en charge),occupied,157 Boulevard Murat 75016 Paris,16e Arrondissement,48.8379,2.2628
+2026-12-30T23:31:18+00:00,2026-12-30T23:28:43+00:00,FR*V75*EPX13*10*1,Disponible,available,21 Rue Fernand Braudel 75013 Paris,13e Arrondissement,48.83623,2.3724644
+2026-12-30T23:31:18+00:00,2026-12-30T23:28:58+00:00,FR*V75*EPX13*10*3,Disponible,available,21 Rue Fernand Braudel 75013 Paris,13e Arrondissement,48.83623,2.3724644
+2026-12-30T23:31:18+00:00,2026-12-30T23:26:50+00:00,FR*V75*E9018*03*1,Disponible,available,150 Rue des Poissonniers 75018 Paris,18e Arrondissement,48.89767,2.352758
+2026-12-30T23:31:18+00:00,2026-12-30T23:26:20+00:00,FR*V75*EPX09*02*3,En maintenance,out_of_service,21 Rue de Chateaudun 75009 Paris,09e Arrondissement,48.87592,2.3382897
+2026-12-30T23:31:18+00:00,2026-12-30T23:27:05+00:00,FR*V75*EPX15*20*7,Disponible,available,43 Rue du Docteur Finlay 75015 Paris,15e Arrondissement,48.8512,2.2913
+2026-12-30T23:31:18+00:00,2026-12-30T23:28:27+00:00,FR*V75*EPX20*16*2,Occupé (en charge),occupied,16 Rue du Télégraphe 75020 Paris,20e Arrondissement,48.87233,2.39951
+2026-12-30T23:31:18+00:00,2026-12-30T23:30:32+00:00,FR*V75*E9011*04*1,Disponible,available,94 Rue Saint-Maur 75011 Paris,11e Arrondissement,48.865356,2.377939
+2026-12-30T23:31:18+00:00,2026-12-30T23:29:15+00:00,FR*V75*EPX11*19*3,Disponible,available,86-88 Avenue Philippe Auguste 75011 Paris,11e Arrondissement,48.85526,2.3919823
+2026-12-30T23:31:18+00:00,2026-12-30T23:25:45+00:00,FR*V75*EPX16*16*2,Disponible,available,1 Avenue Georges Mandel 75016 Paris,16e Arrondissement,48.863,2.2858
