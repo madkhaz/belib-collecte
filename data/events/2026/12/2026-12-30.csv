@@ -38,3 +38,7 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-30T00:15:47+00:00,2026-12-30T00:12:02+00:00,FR*V75*EPX14*10*1,Disponible,available,66 Rue Henri Barbusse 75014 Paris,14e Arrondissement,48.83912,2.337229
 2026-12-30T00:15:47+00:00,2026-12-30T00:13:37+00:00,FR*V75*EPX12*04*5,Disponible,available,251 Rue de Charenton 75012 Paris,12e Arrondissement,48.83641,2.3922555
 2026-12-30T00:15:47+00:00,2026-12-30T00:14:30+00:00,FR*V75*EPX09*12*2,Disponible,available,2 Rue Paul Escudier 75009 Paris,09e Arrondissement,48.880642,2.3317475
+2026-12-30T00:16:16+00:00,2026-12-30T00:15:49+00:00,FR*V75*EPX16*39*6*1,Disponible,available,89 Av.Kléber 75016 Paris,16e Arrondissement,48.86408,2.2883
+2026-12-30T00:16:16+00:00,2026-12-30T00:15:38+00:00,FR*V75*EPX16*19*4,Occupé (en charge),occupied,1 Avenue Marceau 75016 Paris,16e Arrondissement,48.8655,2.2996
+2026-12-30T00:16:16+00:00,2026-12-30T00:15:37+00:00,FR*V75*EPX12*17*3,Disponible,available,122 ter Rue de Picpus 75012 Paris,12e Arrondissement,48.837315,2.4022446
+2026-12-30T00:16:16+00:00,2026-12-30T00:15:24+00:00,FR*V75*EPX09*06*1,Disponible,available,13 Rue du conservatoire 75009 Paris,09e Arrondissement,48.87359,2.3466527
