@@ -23,3 +23,10 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-30T00:06:02+00:00,2026-12-30T00:01:46+00:00,FR*V75*EPX15*04*4,En maintenance,out_of_service,19 Rue Leblanc 75015 Paris,15e Arrondissement,48.83984,2.273328
 2026-12-30T00:06:02+00:00,2026-12-30T00:05:40+00:00,FR*V75*EPX12*08*3,Disponible,available,2 Rue Fabre d'Églantine 75012 Paris,12e Arrondissement,48.845577,2.3953738
 2026-12-30T00:06:02+00:00,2026-12-30T00:03:53+00:00,FR*V75*EPX10*01*4,Disponible,available,1 Rue Pierre Chausson 75010 Paris,10e Arrondissement,48.87026,2.3600461
+2026-12-30T00:10:54+00:00,2026-12-30T00:08:51+00:00,FR*V75*EPX16*17*4,En maintenance,out_of_service,77 Boulevard Exelmans 75016 Paris,16e Arrondissement,48.8433,2.2595
+2026-12-30T00:10:54+00:00,2026-12-30T00:06:29+00:00,FR*V75*EPX13*15*1,Disponible,available,245 Rue de Tolbiac 75013 Paris,13e Arrondissement,48.826233,2.34245
+2026-12-30T00:10:54+00:00,2026-12-30T00:08:07+00:00,FR*V75*EPX19*05*7,Occupé (en charge),occupied,126 Rue d'Aubervilliers 75019 Paris,19e Arrondissement,48.8917,2.3691
+2026-12-30T00:10:54+00:00,2026-12-30T00:07:01+00:00,FR*V75*EPX18*12*4,Disponible,available,120 Rue Ordener 75018 Paris,18e Arrondissement,48.893276,2.3395
+2026-12-30T00:10:54+00:00,2026-12-30T00:09:18+00:00,FR*V75*EPX20*13*6,Occupé (en charge),occupied,5 Rue Frédéric Loliée 75020 Paris,20e Arrondissement,48.8495,2.4062
+2026-12-30T00:10:54+00:00,2026-12-30T00:08:19+00:00,FR*V75*EPX16*05*5,Disponible,available,112 Avenue de Versailles 75016 Paris,16e Arrondissement,48.843792,2.2698932
+2026-12-30T00:10:54+00:00,2026-12-30T00:07:28+00:00,FR*V75*EPX15*06*2,Disponible,available,11 Rue Gerbert 75015 Paris,15e Arrondissement,48.839577,2.2986453
