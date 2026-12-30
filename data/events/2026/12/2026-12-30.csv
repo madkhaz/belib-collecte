@@ -172,3 +172,10 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-30T01:24:47+00:00,2026-12-30T01:20:22+00:00,FR*V75*E9013*07*3,Disponible,available,118 Rue Regnault 75013 Paris,13e Arrondissement,48.82312,2.367798
 2026-12-30T01:24:47+00:00,2026-12-30T01:19:18+00:00,FR*V75*EPX18*12*4,Disponible,available,120 Rue Ordener 75018 Paris,18e Arrondissement,48.893276,2.3395
 2026-12-30T01:24:47+00:00,2026-12-30T01:19:58+00:00,FR*V75*EPX13*12*2,Occupé (en charge),occupied,12 Rue Gouthière 75013 Paris,13e Arrondissement,48.820423,2.3512075
+2026-12-30T01:29:40+00:00,2026-12-30T01:23:55+00:00,FR*V75*EPX12*05*4,Disponible,available,73 Boulevard Diderot 75012 Paris,12e Arrondissement,48.84733,2.3856323
+2026-12-30T01:29:40+00:00,2026-12-30T01:26:21+00:00,FR*V75*EPX13*16*6,Disponible,available,147 Rue de Tolbiac 75013 Paris,13e Arrondissement,48.826084,2.358049
+2026-12-30T01:29:40+00:00,2026-12-30T01:28:37+00:00,FR*V75*EPX11*16*4,Disponible,available,1 Rue Roubo 75011 Paris,11e Arrondissement,48.849968,2.387246
+2026-12-30T01:29:40+00:00,2026-12-30T01:28:01+00:00,FR*V75*EPX18*12*4,En maintenance,out_of_service,120 Rue Ordener 75018 Paris,18e Arrondissement,48.893276,2.3395
+2026-12-30T01:29:40+00:00,2026-12-30T01:23:14+00:00,FR*V75*EPX16*14*1,En maintenance,out_of_service,42 bis Avenue Georges Mandel 75016 Paris,16e Arrondissement,48.864,2.2806
+2026-12-30T01:29:40+00:00,2026-12-30T01:24:25+00:00,FR*V75*EPX17*20*3,Occupé (en charge),occupied,28 Avenue Carnot 75017 Paris,17e Arrondissement,48.87683,2.2928
+2026-12-30T01:29:40+00:00,2026-12-30T01:25:27+00:00,FR*V75*EPX19*11*3,En maintenance,out_of_service,82 Rue de Crimée 75019 Paris,19e Arrondissement,48.8824,2.3866
