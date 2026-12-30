@@ -434,3 +434,12 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-30T05:14:25+00:00,2026-12-30T05:09:40+00:00,FR*V75*EPX16*13*2,Disponible,available,115 Avenue de Malakoff 75016 Paris,16e Arrondissement,48.8735,2.2843
 2026-12-30T05:14:25+00:00,2026-12-30T05:08:55+00:00,FR*V75*EPX11*06*4,En maintenance,out_of_service,63 Boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.86023,2.3719914
 2026-12-30T05:14:25+00:00,2026-12-30T05:10:59+00:00,FR*V75*EPX12*05*3,Disponible,available,73 Boulevard Diderot 75012 Paris,12e Arrondissement,48.84733,2.3856323
+2026-12-30T05:19:18+00:00,2026-12-30T05:16:03+00:00,FR*V75*EPX15*37*2,Occupé (en charge),occupied,5 Place du Commerce 75015 Paris,15e Arrondissement,48.84545,2.292136
+2026-12-30T05:19:18+00:00,2026-12-30T05:13:57+00:00,FR*V75*EPX14*12*1,Occupé (en charge),occupied,145 Rue Raymond Losserand 75014 Paris,14e Arrondissement,48.83126,2.313088
+2026-12-30T05:19:18+00:00,2026-12-30T05:16:28+00:00,FR*V75*EPX17*08*3,Occupé (en charge),occupied,126 Rue Legendre 75017 Paris,17e Arrondissement,48.8888,2.3222
+2026-12-30T05:19:18+00:00,2026-12-30T05:16:51+00:00,FR*V75*EPX20*16*3,Disponible,available,16 Rue du Télégraphe 75020 Paris,20e Arrondissement,48.87233,2.39951
+2026-12-30T05:19:18+00:00,2026-12-30T05:13:53+00:00,FR*V75*EPX01*03*4,Disponible,available,14 Rue Bertin Poirée 75001 Paris,Paris centre,48.85881,2.3449502
+2026-12-30T05:19:18+00:00,2026-12-30T05:14:44+00:00,FR*V75*E9007*03*1,Occupé (en charge),occupied,9 Avenue de Villars 75007 Paris,07e Arrondissement,48.852665,2.31368
+2026-12-30T05:19:18+00:00,2026-12-30T05:14:57+00:00,FR*V75*EPX05*11*1,En maintenance,out_of_service,112 Rue Monge 75005 Paris,05e Arrondissement,48.839275,2.3507414
+2026-12-30T05:19:18+00:00,2026-12-30T05:14:18+00:00,FR*V75*EPX11*06*4,Disponible,available,63 Boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.86023,2.3719914
+2026-12-30T05:19:18+00:00,2026-12-30T05:14:56+00:00,FR*V75*EPX14*05*6,Disponible,available,1 Rue Boulard 75014 Paris,14e Arrondissement,48.834854,2.3297832
