@@ -331,3 +331,6 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-30T03:54:56+00:00,2026-12-30T03:52:20+00:00,FR*V75*EPX16*15*1,Disponible,available,20 Boulevard Émile Augier 75016 Paris,16e Arrondissement,48.8603,2.274
 2026-12-30T03:54:56+00:00,2026-12-30T03:52:54+00:00,FR*V75*EPX16*14*1,En maintenance,out_of_service,42 bis Avenue Georges Mandel 75016 Paris,16e Arrondissement,48.864,2.2806
 2026-12-30T03:54:56+00:00,2026-12-30T03:48:59+00:00,FR*V75*EPX16*14*2,En maintenance,out_of_service,42 bis Avenue Georges Mandel 75016 Paris,16e Arrondissement,48.864,2.2806
+2026-12-30T03:59:49+00:00,2026-12-30T03:58:08+00:00,FR*V75*EPX12*07*6,En maintenance,out_of_service,20 Boulevard de la Bastille 75012 Paris,12e Arrondissement,48.84837,2.367915
+2026-12-30T03:59:49+00:00,2026-12-30T03:54:51+00:00,FR*V75*EPX11*16*4,En maintenance,out_of_service,1 Rue Roubo 75011 Paris,11e Arrondissement,48.849968,2.387246
+2026-12-30T03:59:49+00:00,2026-12-30T03:56:23+00:00,FR*V75*EPX08*15*4,Disponible,available,24 Rue de Liège 75008 Paris,08e Arrondissement,48.879597,2.3263307
