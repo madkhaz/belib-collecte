@@ -42,3 +42,17 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-30T00:16:16+00:00,2026-12-30T00:15:38+00:00,FR*V75*EPX16*19*4,Occupé (en charge),occupied,1 Avenue Marceau 75016 Paris,16e Arrondissement,48.8655,2.2996
 2026-12-30T00:16:16+00:00,2026-12-30T00:15:37+00:00,FR*V75*EPX12*17*3,Disponible,available,122 ter Rue de Picpus 75012 Paris,12e Arrondissement,48.837315,2.4022446
 2026-12-30T00:16:16+00:00,2026-12-30T00:15:24+00:00,FR*V75*EPX09*06*1,Disponible,available,13 Rue du conservatoire 75009 Paris,09e Arrondissement,48.87359,2.3466527
+2026-12-30T00:21:08+00:00,2026-12-30T00:18:50+00:00,FR*V75*EPX16*39*5*1,Disponible,available,89 Av.Kléber 75016 Paris,16e Arrondissement,48.86408,2.2883
+2026-12-30T00:21:08+00:00,2026-12-30T00:19:45+00:00,FR*V75*EPX09*05*5,Disponible,available,5 Rue de la Chaussée d'Antin 75009 Paris,09e Arrondissement,48.871643,2.3338861
+2026-12-30T00:21:08+00:00,2026-12-30T00:16:04+00:00,FR*V75*EPX20*14*3,Occupé (en charge),occupied,15 Boulevard Mortier 75020 Paris,20e Arrondissement,48.8657,2.4087
+2026-12-30T00:21:08+00:00,2026-12-30T00:20:16+00:00,FR*V75*EPX18*12*1,En maintenance,out_of_service,120 Rue Ordener 75018 Paris,18e Arrondissement,48.893276,2.3395
+2026-12-30T00:21:08+00:00,2026-12-30T00:17:50+00:00,FR*V75*EPX13*19*4,Disponible,available,157 Rue Jeanne D'Arc 75013 Paris,13e Arrondissement,48.83656,2.3592348
+2026-12-30T00:21:08+00:00,2026-12-30T00:19:47+00:00,FR*V75*EPX13*02*2,Occupé (en charge),occupied,131 Rue de Chevaleret 75013 Paris,13e Arrondissement,48.83186,2.372548
+2026-12-30T00:21:08+00:00,2026-12-30T00:20:01+00:00,FR*V75*EPX02*08*5,En maintenance,out_of_service,19 Rue Dalayrac 75002 Paris,Paris centre,48.86818,2.335097
+2026-12-30T00:21:08+00:00,2026-12-30T00:18:45+00:00,FR*V75*EPX16*23*2,Occupé (en charge),occupied,18 Avenue Victor Hugo 75016 Paris,16e Arrondissement,48.87244,2.2915578
+2026-12-30T00:21:08+00:00,2026-12-30T00:16:03+00:00,FR*V75*EPX15*07*3,Disponible,available,65 Avenue Emile Zola 75015 Paris,15e Arrondissement,48.846703,2.2844167
+2026-12-30T00:21:08+00:00,2026-12-30T00:20:12+00:00,FR*V75*EPX18*12*4,En maintenance,out_of_service,120 Rue Ordener 75018 Paris,18e Arrondissement,48.893276,2.3395
+2026-12-30T00:21:08+00:00,2026-12-30T00:16:03+00:00,FR*V75*EPX17*03*4,Occupé (en charge),occupied,22 Place Charles Fillion 75017 Paris,17e Arrondissement,48.888447,2.3160603
+2026-12-30T00:21:08+00:00,2026-12-30T00:16:35+00:00,FR*V75*EPX15*27*2,En maintenance,out_of_service,4 Rue Beaugrenelle 75015 Paris,15e Arrondissement,48.8479,2.2847
+2026-12-30T00:21:08+00:00,2026-12-30T00:17:35+00:00,FR*V75*EPX09*05*2,Disponible,available,5 Rue de la Chaussée d'Antin 75009 Paris,09e Arrondissement,48.871643,2.3338861
+2026-12-30T00:21:08+00:00,2026-12-30T00:18:00+00:00,FR*V75*EPX16*14*1,En maintenance,out_of_service,42 bis Avenue Georges Mandel 75016 Paris,16e Arrondissement,48.864,2.2806
