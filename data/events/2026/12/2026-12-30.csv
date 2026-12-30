@@ -9280,3 +9280,18 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-30T23:06:38+00:00,2026-12-30T23:04:20+00:00,FR*V75*EPX13*13*5,Occupé (en charge),occupied,24 Rue Vulpian 75013 Paris,13e Arrondissement,48.83105,2.3460584
 2026-12-30T23:06:38+00:00,2026-12-30T23:04:36+00:00,FR*V75*EPX12*10*6,Occupé (en charge),occupied,1 Avenue Émile Laurent 75012 Paris,12e Arrondissement,48.84071,2.409631
 2026-12-30T23:06:38+00:00,2026-12-30T23:04:55+00:00,FR*V75*EPX17*02*3,Occupé (en charge),occupied,12 Place du Général Koënig 75017 Paris,17e Arrondissement,48.88112,2.284095
+2026-12-30T23:11:30+00:00,2026-12-30T23:05:23+00:00,FR*V75*EPX01*05*4,Occupé (en charge),occupied,4 Rue des Croix des Petits Champs 75001 Paris,Paris centre,48.862465,2.3393006
+2026-12-30T23:11:30+00:00,2026-12-30T23:08:27+00:00,FR*V75*EPX11*02*5,Disponible,available,162 Rue de la Roquette 75011 Paris,11e Arrondissement,48.858604,2.384125
+2026-12-30T23:11:30+00:00,2026-12-30T23:10:16+00:00,FR*V75*EPX11*08*1,Disponible,available,36 Boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.857258,2.37139
+2026-12-30T23:11:30+00:00,2026-12-30T23:08:33+00:00,FR*V75*EPX12*11*6,Occupé (en charge),occupied,3 Rue Henard 75012 Paris,12e Arrondissement,48.84154,2.389211
+2026-12-30T23:11:30+00:00,2026-12-30T23:05:19+00:00,FR*V75*EPX16*29*4,Occupé (en charge),occupied,8 Rue Rémusat 75016 Paris,16e Arrondissement,48.847847,2.272306
+2026-12-30T23:11:30+00:00,2026-12-30T23:05:49+00:00,FR*V75*E9012*06*3,Disponible,available,4 Rue Changarnier 75012 Paris,12e Arrondissement,48.845264,2.411238
+2026-12-30T23:11:30+00:00,2026-12-30T23:08:44+00:00,FR*V75*EPX13*15*1,Occupé (en charge),occupied,245 Rue de Tolbiac 75013 Paris,13e Arrondissement,48.826233,2.34245
+2026-12-30T23:11:30+00:00,2026-12-30T23:09:05+00:00,FR*V75*EPX18*08*2,Disponible,available,28 Rue Championnet 75018 Paris,18e Arrondissement,48.8954,2.35
+2026-12-30T23:11:30+00:00,2026-12-30T23:06:19+00:00,FR*V75*EPX11*18*3,Disponible,available,105 avenue de la République 75011 Paris,11e Arrondissement,48.86322,2.3862243
+2026-12-30T23:11:30+00:00,2026-12-30T23:08:33+00:00,FR*V75*EPX09*02*3,Occupé (en charge),occupied,21 Rue de Chateaudun 75009 Paris,09e Arrondissement,48.87592,2.3382897
+2026-12-30T23:11:30+00:00,2026-12-30T23:10:08+00:00,FR*V75*EPX09*12*4,Occupé (en charge),occupied,2 Rue Paul Escudier 75009 Paris,09e Arrondissement,48.880642,2.3317475
+2026-12-30T23:11:30+00:00,2026-12-30T23:09:15+00:00,FR*V75*EPX17*20*4,Disponible,available,28 Avenue Carnot 75017 Paris,17e Arrondissement,48.87683,2.2928
+2026-12-30T23:11:30+00:00,2026-12-30T23:05:45+00:00,FR*V75*EPX15*06*2,Disponible,available,11 Rue Gerbert 75015 Paris,15e Arrondissement,48.839577,2.2986453
+2026-12-30T23:11:30+00:00,2026-12-30T23:05:38+00:00,FR*V75*EPX02*01*1,Occupé (en charge),occupied,21 Rue Notre-Dame des Victoires 75002 Paris,Paris centre,48.869698,2.3423247
+2026-12-30T23:11:30+00:00,2026-12-30T23:08:16+00:00,FR*V75*EPX12*19*2,Occupé (en charge),occupied,7 rue Abel 75012 PARIS,12e Arrondissement,48.846645,2.3747718
