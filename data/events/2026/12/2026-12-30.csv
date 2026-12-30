@@ -56,3 +56,12 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-30T00:21:08+00:00,2026-12-30T00:16:35+00:00,FR*V75*EPX15*27*2,En maintenance,out_of_service,4 Rue Beaugrenelle 75015 Paris,15e Arrondissement,48.8479,2.2847
 2026-12-30T00:21:08+00:00,2026-12-30T00:17:35+00:00,FR*V75*EPX09*05*2,Disponible,available,5 Rue de la Chaussée d'Antin 75009 Paris,09e Arrondissement,48.871643,2.3338861
 2026-12-30T00:21:08+00:00,2026-12-30T00:18:00+00:00,FR*V75*EPX16*14*1,En maintenance,out_of_service,42 bis Avenue Georges Mandel 75016 Paris,16e Arrondissement,48.864,2.2806
+2026-12-30T00:26:00+00:00,2026-12-30T00:21:29+00:00,FR*V75*EPX15*27*3,Disponible,available,4 Rue Beaugrenelle 75015 Paris,15e Arrondissement,48.8479,2.2847
+2026-12-30T00:26:00+00:00,2026-12-30T00:22:06+00:00,FR*V75*EPX16*05*2,Disponible,available,112 Avenue de Versailles 75016 Paris,16e Arrondissement,48.843792,2.2698932
+2026-12-30T00:26:00+00:00,2026-12-30T00:25:01+00:00,FR*V75*EPX13*10*2,Occupé (en charge),occupied,21 Rue Fernand Braudel 75013 Paris,13e Arrondissement,48.83623,2.3724644
+2026-12-30T00:26:00+00:00,2026-12-30T00:24:53+00:00,FR*V75*EPX06*02*4,En maintenance,out_of_service,8 Rue Danton 75006 Paris,06e Arrondissement,48.85262,2.342107
+2026-12-30T00:26:00+00:00,2026-12-30T00:22:18+00:00,FR*V75*EPX02*08*5,Disponible,available,19 Rue Dalayrac 75002 Paris,Paris centre,48.86818,2.335097
+2026-12-30T00:26:00+00:00,2026-12-30T00:21:07+00:00,FR*V75*EPX17*03*4,Disponible,available,22 Place Charles Fillion 75017 Paris,17e Arrondissement,48.888447,2.3160603
+2026-12-30T00:26:00+00:00,2026-12-30T00:25:23+00:00,FR*V75*EPX15*29*2,Disponible,available,78 Avenue de Suffren 75015 Paris,15e Arrondissement,48.851833,2.2997985
+2026-12-30T00:26:00+00:00,2026-12-30T00:24:25+00:00,FR*V75*EPX14*12*5,Disponible,available,145 Rue Raymond Losserand 75014 Paris,14e Arrondissement,48.83126,2.313088
+2026-12-30T00:26:00+00:00,2026-12-30T00:25:39+00:00,FR*V75*EPX05*10*4,Occupé (en charge),occupied,7 Rue Paul Painlevé 75005 Paris,05e Arrondissement,48.849903,2.3444285
