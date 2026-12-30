@@ -378,3 +378,10 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-30T04:45:08+00:00,2026-12-30T04:42:44+00:00,FR*V75*EPX13*06*5,Disponible,available,12 Rue Darmesteter 75013 Paris,13e Arrondissement,48.82315,2.3753989
 2026-12-30T04:45:08+00:00,2026-12-30T04:42:15+00:00,FR*V75*EPX08*15*4,Disponible,available,24 Rue de Liège 75008 Paris,08e Arrondissement,48.879597,2.3263307
 2026-12-30T04:45:08+00:00,2026-12-30T04:43:29+00:00,FR*V75*EPX18*13*1,Disponible,available,62 Rue Ramey 75018 Paris,18e Arrondissement,48.891644,2.344978
+2026-12-30T04:50:01+00:00,2026-12-30T04:45:09+00:00,FR*V75*EPX14*14*4,Disponible,available,8 Avenue de la Porte de Montrouge 75014 Paris,14e Arrondissement,48.82306,2.322823
+2026-12-30T04:50:01+00:00,2026-12-30T04:46:46+00:00,FR*V75*EPX08*07*4,Disponible,available,73 Rue de Rome 75008 Paris,08e Arrondissement,48.881832,2.32056
+2026-12-30T04:50:01+00:00,2026-12-30T04:48:30+00:00,FR*V75*EPX11*16*4,Disponible,available,1 Rue Roubo 75011 Paris,11e Arrondissement,48.849968,2.387246
+2026-12-30T04:50:01+00:00,2026-12-30T04:48:48+00:00,FR*V75*EPX16*11*3,Occupé (en charge),occupied,16 Place des États-Unis 75016 Paris,16e Arrondissement,48.8685,2.2927
+2026-12-30T04:50:01+00:00,2026-12-30T04:47:50+00:00,FR*V75*EPX11*01*4,Disponible,available,155 Avenue Ledru Rollin 75011 Paris,11e Arrondissement,48.855328,2.378338
+2026-12-30T04:50:01+00:00,2026-12-30T04:47:49+00:00,FR*V75*EPX11*06*4,En maintenance,out_of_service,63 Boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.86023,2.3719914
+2026-12-30T04:50:01+00:00,2026-12-30T04:48:43+00:00,FR*V75*EPX09*06*1,Disponible,available,13 Rue du conservatoire 75009 Paris,09e Arrondissement,48.87359,2.3466527
