@@ -258,3 +258,5 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-30T02:36:14+00:00,2026-12-30T02:34:28+00:00,FR*V75*EPX16*30*7,Disponible,available,137 Rue de la Pompe 75016 Paris,16e Arrondissement,48.867313,2.280347
 2026-12-30T02:36:14+00:00,2026-12-30T02:35:19+00:00,FR*V75*E9013*02*1,Occupé (en charge),occupied,137 Boulevard Vincent-Auriol 75013 Paris,13e Arrondissement,48.832893,2.363025
 2026-12-30T02:36:14+00:00,2026-12-30T02:35:42+00:00,FR*V75*EPX14*01*5,Occupé (en charge),occupied,32 Rue Broussais 75014 Paris,14e Arrondissement,48.82844,2.336613
+2026-12-30T02:41:06+00:00,2026-12-30T02:37:10+00:00,FR*V75*EPX18*15*3,Occupé (en charge),occupied,220 Rue Marcadet 75018 Paris,18e Arrondissement,48.892082,2.3331354
+2026-12-30T02:41:06+00:00,2026-12-30T02:36:49+00:00,FR*V75*E9013*02*1,Disponible,available,137 Boulevard Vincent-Auriol 75013 Paris,13e Arrondissement,48.832893,2.363025
