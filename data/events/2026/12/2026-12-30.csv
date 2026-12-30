@@ -9334,3 +9334,19 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-30T23:21:16+00:00,2026-12-30T23:18:33+00:00,FR*V75*EPX11*19*2,Occupé (en charge),occupied,86-88 Avenue Philippe Auguste 75011 Paris,11e Arrondissement,48.85526,2.3919823
 2026-12-30T23:21:16+00:00,2026-12-30T23:19:21+00:00,FR*V75*EPX17*19*2,Occupé (en charge),occupied,19 Rue Brémontier 75017 Paris,17e Arrondissement,48.884953,2.3035011
 2026-12-30T23:21:16+00:00,2026-12-30T23:04:44+00:00,FR*V75*E9016*04*3,Inconnu,unknown,4 Avenue Marcel Doret 75016 Paris,16e Arrondissement,48.837055,2.259932
+2026-12-30T23:26:09+00:00,2026-12-30T23:21:22+00:00,FR*V75*EPX09*13*3,Disponible,available,76 Rue de la Victoire 75009 PARIS,09e Arrondissement,48.875435,2.332551
+2026-12-30T23:26:09+00:00,2026-12-30T23:23:43+00:00,FR*V75*EPX11*19*1,Occupé (en charge),occupied,86-88 Avenue Philippe Auguste 75011 Paris,11e Arrondissement,48.85526,2.3919823
+2026-12-30T23:26:09+00:00,2026-12-30T23:24:35+00:00,FR*V75*EPX03*02*1,Occupé (en charge),occupied,17 Place de la République 75003 Paris,Paris centre,48.86745,2.3630073
+2026-12-30T23:26:09+00:00,2026-12-30T23:22:39+00:00,FR*V75*EPX18*06*2,Occupé (en charge),occupied,150 Rue Marcadet 75018 Paris,18e Arrondissement,48.8913,2.3385
+2026-12-30T23:26:09+00:00,2026-12-30T23:22:14+00:00,FR*V75*EPX17*18*2,Occupé (en charge),occupied,77 Avenue de Wagram 75017 Paris,17e Arrondissement,48.88003,2.2995074
+2026-12-30T23:26:09+00:00,2026-12-30T23:22:51+00:00,FR*V75*EPX02*08*5,Occupé (en charge),occupied,19 Rue Dalayrac 75002 Paris,Paris centre,48.86818,2.335097
+2026-12-30T23:26:09+00:00,2026-12-30T23:23:24+00:00,FR*V75*E9018*03*1,En maintenance,out_of_service,150 Rue des Poissonniers 75018 Paris,18e Arrondissement,48.89767,2.352758
+2026-12-30T23:26:09+00:00,2026-12-30T23:24:47+00:00,FR*V75*EPX06*06*6,Occupé (en charge),occupied,2 Rue de Fleurus 75006 Paris,06e Arrondissement,48.847107,2.332121
+2026-12-30T23:26:09+00:00,2026-12-30T23:23:00+00:00,FR*V75*E9012*03*1,Disponible,available,66 Cours de Vincennes 75012 Paris,12e Arrondissement,48.847218,2.404712
+2026-12-30T23:26:09+00:00,2026-12-30T23:21:38+00:00,FR*V75*EPX13*02*7,Disponible,available,131 Rue de Chevaleret 75013 Paris,13e Arrondissement,48.83186,2.372548
+2026-12-30T23:26:09+00:00,2026-12-30T23:21:16+00:00,FR*V75*EPX03*03*6,Occupé (en charge),occupied,87 Boulevard Beaumarchais 75003 Paris,Paris centre,48.858967,2.36738
+2026-12-30T23:26:09+00:00,2026-12-30T23:23:38+00:00,FR*V75*EPX11*07*1,Occupé (en charge),occupied,2 Rue du Commandant Lamy 75011 Paris,11e Arrondissement,48.85579,2.374203
+2026-12-30T23:26:09+00:00,2026-12-30T23:23:33+00:00,FR*V75*EPX15*15*4,Disponible,available,79 Rue de Lourmel 75015 Paris,15e Arrondissement,48.845108,2.287503
+2026-12-30T23:26:09+00:00,2026-12-30T23:25:15+00:00,FR*V75*EPX02*03*2,Disponible,available,43 Rue Vivienne 75002 Paris,Paris centre,48.870564,2.3408933
+2026-12-30T23:26:09+00:00,2026-12-30T23:21:25+00:00,FR*V75*EPX08*07*6,Occupé (en charge),occupied,73 Rue de Rome 75008 Paris,08e Arrondissement,48.881832,2.32056
+2026-12-30T23:26:09+00:00,2026-12-30T23:21:32+00:00,FR*V75*EPX11*19*2,Disponible,available,86-88 Avenue Philippe Auguste 75011 Paris,11e Arrondissement,48.85526,2.3919823
