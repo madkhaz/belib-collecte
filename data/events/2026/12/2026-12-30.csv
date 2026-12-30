@@ -30,3 +30,11 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-30T00:10:54+00:00,2026-12-30T00:09:18+00:00,FR*V75*EPX20*13*6,Occupé (en charge),occupied,5 Rue Frédéric Loliée 75020 Paris,20e Arrondissement,48.8495,2.4062
 2026-12-30T00:10:54+00:00,2026-12-30T00:08:19+00:00,FR*V75*EPX16*05*5,Disponible,available,112 Avenue de Versailles 75016 Paris,16e Arrondissement,48.843792,2.2698932
 2026-12-30T00:10:54+00:00,2026-12-30T00:07:28+00:00,FR*V75*EPX15*06*2,Disponible,available,11 Rue Gerbert 75015 Paris,15e Arrondissement,48.839577,2.2986453
+2026-12-30T00:15:47+00:00,2026-12-30T00:14:34+00:00,FR*V75*EPX16*39*6*1,Occupé (en charge),occupied,89 Av.Kléber 75016 Paris,16e Arrondissement,48.86408,2.2883
+2026-12-30T00:15:47+00:00,2026-12-30T00:09:59+00:00,FR*V75*EPX18*02*6,Occupé (en charge),occupied,48 Rue Henri Huchard 75018 Paris,18e Arrondissement,48.89919,2.330375
+2026-12-30T00:15:47+00:00,2026-12-30T00:14:18+00:00,FR*V75*EPX11*01*6,Disponible,available,155 Avenue Ledru Rollin 75011 Paris,11e Arrondissement,48.855328,2.378338
+2026-12-30T00:15:47+00:00,2026-12-30T00:11:21+00:00,FR*V75*EPX16*17*4,Occupé (en charge),occupied,77 Boulevard Exelmans 75016 Paris,16e Arrondissement,48.8433,2.2595
+2026-12-30T00:15:47+00:00,2026-12-30T00:12:48+00:00,FR*V75*EPX06*05*2,Disponible,available,5 Rue Jacques Callot 75006 Paris,06e Arrondissement,48.855206,2.337108
+2026-12-30T00:15:47+00:00,2026-12-30T00:12:02+00:00,FR*V75*EPX14*10*1,Disponible,available,66 Rue Henri Barbusse 75014 Paris,14e Arrondissement,48.83912,2.337229
+2026-12-30T00:15:47+00:00,2026-12-30T00:13:37+00:00,FR*V75*EPX12*04*5,Disponible,available,251 Rue de Charenton 75012 Paris,12e Arrondissement,48.83641,2.3922555
+2026-12-30T00:15:47+00:00,2026-12-30T00:14:30+00:00,FR*V75*EPX09*12*2,Disponible,available,2 Rue Paul Escudier 75009 Paris,09e Arrondissement,48.880642,2.3317475
