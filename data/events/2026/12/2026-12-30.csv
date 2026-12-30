@@ -9368,3 +9368,14 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-30T23:31:18+00:00,2026-12-30T23:30:32+00:00,FR*V75*E9011*04*1,Disponible,available,94 Rue Saint-Maur 75011 Paris,11e Arrondissement,48.865356,2.377939
 2026-12-30T23:31:18+00:00,2026-12-30T23:29:15+00:00,FR*V75*EPX11*19*3,Disponible,available,86-88 Avenue Philippe Auguste 75011 Paris,11e Arrondissement,48.85526,2.3919823
 2026-12-30T23:31:18+00:00,2026-12-30T23:25:45+00:00,FR*V75*EPX16*16*2,Disponible,available,1 Avenue Georges Mandel 75016 Paris,16e Arrondissement,48.863,2.2858
+2026-12-30T23:36:11+00:00,2026-12-30T23:33:35+00:00,FR*V75*EPX11*02*5,Occupé (en charge),occupied,162 Rue de la Roquette 75011 Paris,11e Arrondissement,48.858604,2.384125
+2026-12-30T23:36:11+00:00,2026-12-30T23:33:21+00:00,FR*V75*EPX16*20*1,Disponible,available,70 Avenue Henri Martin 75016 Paris,16e Arrondissement,48.8646,2.2754
+2026-12-30T23:36:11+00:00,2026-12-30T23:31:15+00:00,FR*V75*EPX20*15*4,Disponible,available,356 Rue des Pyrénées 75020 Paris,20e Arrondissement,48.87387,2.3864658
+2026-12-30T23:36:11+00:00,2026-12-30T23:35:42+00:00,FR*V75*E9016*04*2,Disponible,available,4 Avenue Marcel Doret 75016 Paris,16e Arrondissement,48.837055,2.259932
+2026-12-30T23:36:11+00:00,2026-12-30T23:32:17+00:00,FR*V75*EPX09*11*6,Disponible,available,12 Rue Milton 75009 Paris,09e Arrondissement,48.87772,2.3409176
+2026-12-30T23:36:11+00:00,2026-12-30T23:35:42+00:00,FR*V75*E9016*04*1,Disponible,available,4 Avenue Marcel Doret 75016 Paris,16e Arrondissement,48.837055,2.259932
+2026-12-30T23:36:11+00:00,2026-12-30T23:35:21+00:00,FR*V75*EPX08*21*4,Disponible,available,19 Rue Tronchet 75008 Paris,08e Arrondissement,48.87236,2.326167
+2026-12-30T23:36:11+00:00,2026-12-30T23:32:05+00:00,FR*V75*EPX13*20*2,Occupé (en charge),occupied,10 Rue du Docteur Leray 75013 Paris,13e Arrondissement,48.82325,2.354296
+2026-12-30T23:36:11+00:00,2026-12-30T23:32:45+00:00,FR*V75*EPX06*06*4,Disponible,available,2 Rue de Fleurus 75006 Paris,06e Arrondissement,48.847107,2.332121
+2026-12-30T23:36:11+00:00,2026-12-30T23:31:39+00:00,FR*V75*EPX17*11*6,Occupé (en charge),occupied,210 Rue de Courcelles 75017 Paris,17e Arrondissement,48.8867,2.2955
+2026-12-30T23:36:11+00:00,2026-12-30T23:35:42+00:00,FR*V75*E9016*04*3,Disponible,available,4 Avenue Marcel Doret 75016 Paris,16e Arrondissement,48.837055,2.259932
