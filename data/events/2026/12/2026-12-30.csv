@@ -368,3 +368,13 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-30T04:40:15+00:00,2026-12-30T04:36:30+00:00,FR*V75*EPX08*15*4,En maintenance,out_of_service,24 Rue de Liège 75008 Paris,08e Arrondissement,48.879597,2.3263307
 2026-12-30T04:40:15+00:00,2026-12-30T04:35:23+00:00,FR*V75*EPX14*07*4,Disponible,available,41 Rue Didot 75014 Paris,14e Arrondissement,48.831856,2.3202972
 2026-12-30T04:40:15+00:00,2026-12-30T04:23:40+00:00,FR*V75*EPX08*16*5,Occupé (en charge),occupied,12 Avenue de Messine 75008 Paris,08e Arrondissement,48.87593,2.314194
+2026-12-30T04:45:08+00:00,2026-12-30T04:40:23+00:00,FR*V75*EPX13*18*3,Occupé (en charge),occupied,143 boulevard Vincent Auriol 75013 Paris,13e Arrondissement,48.832825,2.36241
+2026-12-30T04:45:08+00:00,2026-12-30T04:40:41+00:00,FR*V75*EPX17*09*2,Disponible,available,27 Rue des Batignolles 75017 Paris,17e Arrondissement,48.8847,2.3213
+2026-12-30T04:45:08+00:00,2026-12-30T04:41:53+00:00,FR*V75*EPX18*16*4,Disponible,available,16 Rue Sofia 75018 Paris,18e Arrondissement,48.885006,2.3475914
+2026-12-30T04:45:08+00:00,2026-12-30T04:42:28+00:00,FR*V75*EPX15*20*2,Disponible,available,43 Rue du Docteur Finlay 75015 Paris,15e Arrondissement,48.8512,2.2913
+2026-12-30T04:45:08+00:00,2026-12-30T04:41:29+00:00,FR*V75*EPX13*19*2,Disponible,available,157 Rue Jeanne D'Arc 75013 Paris,13e Arrondissement,48.83656,2.3592348
+2026-12-30T04:45:08+00:00,2026-12-30T04:43:07+00:00,FR*V75*EPX10*03*6,Occupé (en charge),occupied,11 Avenue Richerand 75010 Paris,10e Arrondissement,48.87237,2.366288
+2026-12-30T04:45:08+00:00,2026-12-30T04:40:15+00:00,FR*V75*EPX11*06*2,Disponible,available,63 Boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.86023,2.3719914
+2026-12-30T04:45:08+00:00,2026-12-30T04:42:44+00:00,FR*V75*EPX13*06*5,Disponible,available,12 Rue Darmesteter 75013 Paris,13e Arrondissement,48.82315,2.3753989
+2026-12-30T04:45:08+00:00,2026-12-30T04:42:15+00:00,FR*V75*EPX08*15*4,Disponible,available,24 Rue de Liège 75008 Paris,08e Arrondissement,48.879597,2.3263307
+2026-12-30T04:45:08+00:00,2026-12-30T04:43:29+00:00,FR*V75*EPX18*13*1,Disponible,available,62 Rue Ramey 75018 Paris,18e Arrondissement,48.891644,2.344978
