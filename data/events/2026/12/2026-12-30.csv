@@ -9180,3 +9180,7 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-30T22:46:49+00:00,2026-12-30T22:44:41+00:00,FR*V75*E9015*01*1,Occupé (en charge),occupied,18 Avenue Emile Zola 75015 Paris,15e Arrondissement,48.846214,2.279884
 2026-12-30T22:46:49+00:00,2026-12-30T22:42:35+00:00,FR*V75*EPX16*42*2*1,Disponible,available,5-7 Boulevard Murat 75016 Paris,16e Arrondissement,48.847607,2.2590032
 2026-12-30T22:46:49+00:00,2026-12-30T22:45:24+00:00,FR*V75*EPX16*14*2,En maintenance,out_of_service,42 bis Avenue Georges Mandel 75016 Paris,16e Arrondissement,48.864,2.2806
+2026-12-30T22:47:06+00:00,2026-12-30T22:45:45+00:00,FR*V75*EPX09*07*4,Disponible,available,8 boulevard de la Madeleine 75009 Paris,09e Arrondissement,48.86972,2.326691
+2026-12-30T22:47:06+00:00,2026-12-30T22:46:36+00:00,FR*V75*EPX13*01*1,Occupé (en charge),occupied,77 Rue Nationale 75013 Paris,13e Arrondissement,48.826855,2.3665764
+2026-12-30T22:47:06+00:00,2026-12-30T22:45:55+00:00,FR*V75*EPX08*14*2,En maintenance,out_of_service,44 Avenue George V 75008 Paris,08e Arrondissement,48.87057,2.301121
+2026-12-30T22:47:06+00:00,2026-12-30T22:45:49+00:00,FR*V75*E9015*01*1,Disponible,available,18 Avenue Emile Zola 75015 Paris,15e Arrondissement,48.846214,2.279884
