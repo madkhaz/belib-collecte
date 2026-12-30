@@ -9116,3 +9116,25 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-30T22:32:12+00:00,2026-12-30T22:30:47+00:00,FR*V75*EPX16*32*3,Disponible,available,5 Rue du Lieutenant-Colonel Déport 75016 Paris,16e Arrondissement,48.83897,2.255749
 2026-12-30T22:32:12+00:00,2026-12-30T22:30:18+00:00,FR*V75*EPX11*07*2,Occupé (en charge),occupied,2 Rue du Commandant Lamy 75011 Paris,11e Arrondissement,48.85579,2.374203
 2026-12-30T22:32:12+00:00,2026-12-30T22:31:23+00:00,FR*V75*EPX17*02*6,Disponible,available,12 Place du Général Koënig 75017 Paris,17e Arrondissement,48.88112,2.284095
+2026-12-30T22:37:04+00:00,2026-12-30T22:35:40+00:00,FR*V75*EPX01*05*4,Disponible,available,4 Rue des Croix des Petits Champs 75001 Paris,Paris centre,48.862465,2.3393006
+2026-12-30T22:37:04+00:00,2026-12-30T22:36:34+00:00,FR*V75*EPX07*15*3,Occupé (en charge),occupied,21 Boulevard des Invalides 75007 Paris,07e Arrondissement,48.85582,2.3152447
+2026-12-30T22:37:04+00:00,2026-12-30T22:35:39+00:00,FR*V75*EPX18*15*6,Occupé (en charge),occupied,220 Rue Marcadet 75018 Paris,18e Arrondissement,48.892082,2.3331354
+2026-12-30T22:37:04+00:00,2026-12-30T22:35:26+00:00,FR*V75*EPX18*14*1,Occupé (en charge),occupied,1 Avenue Rachel 75018 Paris,18e Arrondissement,48.884415,2.3305461
+2026-12-30T22:37:04+00:00,2026-12-30T22:35:44+00:00,FR*V75*EPX16*26*1,Occupé (en charge),occupied,33 Rue du Ranelagh 75016 Paris,16e Arrondissement,48.853813,2.2768772
+2026-12-30T22:37:04+00:00,2026-12-30T22:31:56+00:00,FR*V75*EPX16*29*4,En maintenance,out_of_service,8 Rue Rémusat 75016 Paris,16e Arrondissement,48.847847,2.272306
+2026-12-30T22:37:04+00:00,2026-12-30T22:32:10+00:00,FR*V75*EPX12*08*5,Disponible,available,2 Rue Fabre d'Églantine 75012 Paris,12e Arrondissement,48.845577,2.3953738
+2026-12-30T22:37:04+00:00,2026-12-30T22:34:26+00:00,FR*V75*EPX08*53*5*1,Disponible,available,422 Rue Saint-Honoré 75008 Paris,08e Arrondissement,48.86832,2.323689
+2026-12-30T22:37:04+00:00,2026-12-30T22:35:21+00:00,FR*V75*EPX17*21*4,Disponible,available,42 Rue Brunel 75017 Paris,17e Arrondissement,48.878845,2.2878556
+2026-12-30T22:37:04+00:00,2026-12-30T22:36:29+00:00,FR*V75*EPX08*13*1,Occupé (en charge),occupied,38 Rue François 1er 75008 Paris,08e Arrondissement,48.86821,2.3046348
+2026-12-30T22:37:04+00:00,2026-12-30T22:34:11+00:00,FR*V75*EPX15*10*5,Occupé (en charge),occupied,26 Place Etienne Pernet 75015 Paris,15e Arrondissement,48.842594,2.2920513
+2026-12-30T22:37:04+00:00,2026-12-30T22:34:35+00:00,FR*V75*EPX15*07*4,Occupé (en charge),occupied,65 Avenue Emile Zola 75015 Paris,15e Arrondissement,48.846703,2.2844167
+2026-12-30T22:37:04+00:00,2026-12-30T22:36:36+00:00,FR*V75*E9016*06*3,Disponible,available,45 Avenue Victor Hugo 75016 Paris,16e Arrondissement,48.871464,2.289894
+2026-12-30T22:37:04+00:00,2026-12-30T22:32:34+00:00,FR*V75*EPX15*07*1,Occupé (en charge),occupied,65 Avenue Emile Zola 75015 Paris,15e Arrondissement,48.846703,2.2844167
+2026-12-30T22:37:04+00:00,2026-12-30T22:35:59+00:00,FR*V75*EPX15*23*1,Disponible,available,16 Rue de l'Arrivée 75015 Paris,15e Arrondissement,48.8432,2.3217
+2026-12-30T22:37:04+00:00,2026-12-30T22:32:43+00:00,FR*V75*E9015*07*1,Disponible,available,21 Rue Theophraste Renaudot 75015 Paris,15e Arrondissement,48.841286,2.296744
+2026-12-30T22:37:04+00:00,2026-12-30T22:32:42+00:00,FR*V75*EPX16*05*5,Occupé (en charge),occupied,112 Avenue de Versailles 75016 Paris,16e Arrondissement,48.843792,2.2698932
+2026-12-30T22:37:04+00:00,2026-12-30T22:33:53+00:00,FR*V75*EPX09*06*1,Disponible,available,13 Rue du conservatoire 75009 Paris,09e Arrondissement,48.87359,2.3466527
+2026-12-30T22:37:04+00:00,2026-12-30T22:35:52+00:00,FR*V75*EPX15*31*1,Occupé (en charge),occupied,44 Rue Sébastien Mercier 75015 Paris,15e Arrondissement,48.84391,2.279693
+2026-12-30T22:37:04+00:00,2026-12-30T22:36:25+00:00,FR*V75*EPX13*25*4,Disponible,available,9 Rue Rungis 75013 Paris,13e Arrondissement,48.8218,2.3456943
+2026-12-30T22:37:04+00:00,2026-12-30T22:31:52+00:00,FR*V75*EPX14*07*3,Disponible,available,41 Rue Didot 75014 Paris,14e Arrondissement,48.831856,2.3202972
+2026-12-30T22:37:04+00:00,2026-12-30T22:35:44+00:00,FR*V75*EPX16*14*2,Disponible,available,42 bis Avenue Georges Mandel 75016 Paris,16e Arrondissement,48.864,2.2806
