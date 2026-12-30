@@ -293,3 +293,8 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-30T03:19:01+00:00,2026-12-30T03:15:44+00:00,FR*V75*EPX15*33*2,Disponible,available,47 Rue de Vouillé 75015 Paris,15e Arrondissement,48.83389,2.3081343
 2026-12-30T03:19:01+00:00,2026-12-30T03:14:37+00:00,FR*V75*EPX08*15*4,Disponible,available,24 Rue de Liège 75008 Paris,08e Arrondissement,48.879597,2.3263307
 2026-12-30T03:19:01+00:00,2026-12-30T03:14:23+00:00,FR*V75*EPX09*06*1,En maintenance,out_of_service,13 Rue du conservatoire 75009 Paris,09e Arrondissement,48.87359,2.3466527
+2026-12-30T03:23:54+00:00,2026-12-30T03:19:26+00:00,FR*V75*EPX17*13*4,Disponible,available,181 quater Avenue de Clichy 75017 Paris,17e Arrondissement,48.8935,2.3148
+2026-12-30T03:23:54+00:00,2026-12-30T03:19:06+00:00,FR*V75*EPX20*04*5,Disponible,available,5 bis Rue du Capitaine Ferber 75020 Paris,20e Arrondissement,48.86536,2.405207
+2026-12-30T03:23:54+00:00,2026-12-30T03:22:37+00:00,FR*V75*EPX18*12*4,Disponible,available,120 Rue Ordener 75018 Paris,18e Arrondissement,48.893276,2.3395
+2026-12-30T03:23:54+00:00,2026-12-30T03:20:34+00:00,FR*V75*EPX16*14*1,Disponible,available,42 bis Avenue Georges Mandel 75016 Paris,16e Arrondissement,48.864,2.2806
+2026-12-30T03:23:54+00:00,2026-12-30T03:22:41+00:00,FR*V75*EPX16*15*1,En maintenance,out_of_service,20 Boulevard Émile Augier 75016 Paris,16e Arrondissement,48.8603,2.274
