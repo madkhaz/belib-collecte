@@ -427,3 +427,10 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-30T05:09:32+00:00,2026-12-30T05:04:13+00:00,FR*V75*EPX20*13*1,Occupé (en charge),occupied,5 Rue Frédéric Loliée 75020 Paris,20e Arrondissement,48.8495,2.4062
 2026-12-30T05:09:32+00:00,2026-12-30T05:04:28+00:00,FR*V75*EPX16*14*1,Disponible,available,42 bis Avenue Georges Mandel 75016 Paris,16e Arrondissement,48.864,2.2806
 2026-12-30T05:09:32+00:00,2026-12-30T05:07:26+00:00,FR*V75*EPX16*15*1,En maintenance,out_of_service,20 Boulevard Émile Augier 75016 Paris,16e Arrondissement,48.8603,2.274
+2026-12-30T05:14:25+00:00,2026-12-30T05:12:17+00:00,FR*V75*EPX20*03*4,Disponible,available,14 Rue Sorbier 75020 Paris,20e Arrondissement,48.86732,2.3906963
+2026-12-30T05:14:25+00:00,2026-12-30T05:11:41+00:00,FR*V75*EPX20*10*1,En maintenance,out_of_service,2 Rue des Couronnes 75020 Paris,20e Arrondissement,48.8692,2.3809
+2026-12-30T05:14:25+00:00,2026-12-30T05:11:10+00:00,FR*V75*EPX12*19*4,Disponible,available,7 rue Abel 75012 PARIS,12e Arrondissement,48.846645,2.3747718
+2026-12-30T05:14:25+00:00,2026-12-30T05:11:55+00:00,FR*V75*EPX01*03*4,En maintenance,out_of_service,14 Rue Bertin Poirée 75001 Paris,Paris centre,48.85881,2.3449502
+2026-12-30T05:14:25+00:00,2026-12-30T05:09:40+00:00,FR*V75*EPX16*13*2,Disponible,available,115 Avenue de Malakoff 75016 Paris,16e Arrondissement,48.8735,2.2843
+2026-12-30T05:14:25+00:00,2026-12-30T05:08:55+00:00,FR*V75*EPX11*06*4,En maintenance,out_of_service,63 Boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.86023,2.3719914
+2026-12-30T05:14:25+00:00,2026-12-30T05:10:59+00:00,FR*V75*EPX12*05*3,Disponible,available,73 Boulevard Diderot 75012 Paris,12e Arrondissement,48.84733,2.3856323
