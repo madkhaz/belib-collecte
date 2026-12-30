@@ -9350,3 +9350,6 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-30T23:26:09+00:00,2026-12-30T23:25:15+00:00,FR*V75*EPX02*03*2,Disponible,available,43 Rue Vivienne 75002 Paris,Paris centre,48.870564,2.3408933
 2026-12-30T23:26:09+00:00,2026-12-30T23:21:25+00:00,FR*V75*EPX08*07*6,Occupé (en charge),occupied,73 Rue de Rome 75008 Paris,08e Arrondissement,48.881832,2.32056
 2026-12-30T23:26:09+00:00,2026-12-30T23:21:32+00:00,FR*V75*EPX11*19*2,Disponible,available,86-88 Avenue Philippe Auguste 75011 Paris,11e Arrondissement,48.85526,2.3919823
+2026-12-30T23:26:25+00:00,2026-12-30T23:25:23+00:00,FR*V75*EPX20*04*4,Occupé (en charge),occupied,5 bis Rue du Capitaine Ferber 75020 Paris,20e Arrondissement,48.86536,2.405207
+2026-12-30T23:26:25+00:00,2026-12-30T23:25:41+00:00,FR*V75*EPX11*19*1,Disponible,available,86-88 Avenue Philippe Auguste 75011 Paris,11e Arrondissement,48.85526,2.3919823
+2026-12-30T23:26:25+00:00,2026-12-30T23:25:32+00:00,FR*V75*E9011*04*1,Occupé (en charge),occupied,94 Rue Saint-Maur 75011 Paris,11e Arrondissement,48.865356,2.377939
