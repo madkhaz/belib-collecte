@@ -8716,3 +8716,11 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-30T21:26:45+00:00,2026-12-30T21:24:32+00:00,FR*V75*EPX15*02*1,Occupé (en charge),occupied,56 Rue Lacordaire 75015 Paris,15e Arrondissement,48.841404,2.28136
 2026-12-30T21:26:45+00:00,2026-12-30T21:22:12+00:00,FR*V75*EPX17*06*4,Disponible,available,1 Rue Navier 75017 Paris,18e Arrondissement,48.8955,2.3283
 2026-12-30T21:26:45+00:00,2026-12-30T21:24:32+00:00,FR*V75*EPX04*08*3,Disponible,available,37 Rue Sainte-Croix de la Bretonnerie 75004 Paris,Paris centre,48.858505,2.3543751
+2026-12-30T21:27:02+00:00,2026-12-30T21:26:24+00:00,FR*V75*EPX13*21*5,Disponible,available,58 Avenue D'Ivry 75013 Paris,13e Arrondissement,48.824066,2.364308
+2026-12-30T21:27:02+00:00,2026-12-30T21:25:03+00:00,FR*V75*EPX07*06*1,Occupé (en charge),occupied,5 Rue de Bellechasse 75007 Paris,07e Arrondissement,48.85988,2.3245049
+2026-12-30T21:27:02+00:00,2026-12-30T21:25:24+00:00,FR*V75*EPX07*14*1,Disponible,available,2 Rue de Martignac 75007 Paris,07e Arrondissement,48.859367,2.3195393
+2026-12-30T21:27:02+00:00,2026-12-30T21:26:06+00:00,FR*V75*EPX17*21*2,Disponible,available,42 Rue Brunel 75017 Paris,17e Arrondissement,48.878845,2.2878556
+2026-12-30T21:27:02+00:00,2026-12-30T21:25:21+00:00,FR*V75*EPX11*01*4,Disponible,available,155 Avenue Ledru Rollin 75011 Paris,11e Arrondissement,48.855328,2.378338
+2026-12-30T21:27:02+00:00,2026-12-30T21:24:55+00:00,FR*V75*EPX16*05*1,Disponible,available,112 Avenue de Versailles 75016 Paris,16e Arrondissement,48.843792,2.2698932
+2026-12-30T21:27:02+00:00,2026-12-30T21:25:46+00:00,FR*V75*E9001*02*1,Disponible,available,1 Rue de L'Amiral De Coligny 75001 Paris,Paris centre,48.86003,2.34046
+2026-12-30T21:27:02+00:00,2026-12-30T21:26:15+00:00,FR*V75*EPX16*14*2,Disponible,available,42 bis Avenue Georges Mandel 75016 Paris,16e Arrondissement,48.864,2.2806
