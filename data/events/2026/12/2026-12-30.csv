@@ -486,3 +486,11 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-30T05:43:49+00:00,2026-12-30T05:39:17+00:00,FR*V75*EPX12*04*5,Occupé (en charge),occupied,251 Rue de Charenton 75012 Paris,12e Arrondissement,48.83641,2.3922555
 2026-12-30T05:43:49+00:00,2026-12-30T05:40:44+00:00,FR*V75*E9016*02*1,Occupé (en charge),occupied,37 Avenue d'Iéna 75016 Paris,16e Arrondissement,48.86851,2.295469
 2026-12-30T05:43:49+00:00,2026-12-30T05:41:23+00:00,FR*V75*EPX08*16*5,En maintenance,out_of_service,12 Avenue de Messine 75008 Paris,08e Arrondissement,48.87593,2.314194
+2026-12-30T05:48:41+00:00,2026-12-30T05:43:14+00:00,FR*V75*EPX19*05*4,Disponible,available,126 Rue d'Aubervilliers 75019 Paris,19e Arrondissement,48.8917,2.3691
+2026-12-30T05:48:41+00:00,2026-12-30T05:47:26+00:00,FR*V75*EPX05*45*4*1,Occupé (en charge),occupied,14 rue Censier 75005 Paris,05e Arrondissement,48.84107,2.3543854
+2026-12-30T05:48:41+00:00,2026-12-30T05:44:28+00:00,FR*V75*EPX15*18*6,Occupé (en charge),occupied,10 Rue de la Fédération 75015 Paris,15e Arrondissement,48.85482,2.2904053
+2026-12-30T05:48:41+00:00,2026-12-30T05:44:33+00:00,FR*V75*EPX13*17*1,Disponible,available,41 Rue de Tolbiac 75013 Paris,13e Arrondissement,48.827972,2.372195
+2026-12-30T05:48:41+00:00,2026-12-30T05:44:54+00:00,FR*V75*EPX08*02*4,Occupé (en charge),occupied,19 Rue du Chateaubriand 75008 Paris,08e Arrondissement,48.873478,2.3008885
+2026-12-30T05:48:41+00:00,2026-12-30T05:42:28+00:00,FR*V75*EPX05*08*4,Occupé (en charge),occupied,66 Rue Gay-Lussac 75005 Paris,05e Arrondissement,48.842007,2.3430684
+2026-12-30T05:48:41+00:00,2026-12-30T05:42:49+00:00,FR*V75*EPX08*16*5,Occupé (en charge),occupied,12 Avenue de Messine 75008 Paris,08e Arrondissement,48.87593,2.314194
+2026-12-30T05:48:41+00:00,2026-12-30T05:45:53+00:00,FR*V75*EPX20*15*2,Disponible,available,356 Rue des Pyrénées 75020 Paris,20e Arrondissement,48.87387,2.3864658
