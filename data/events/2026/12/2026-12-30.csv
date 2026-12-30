@@ -289,3 +289,7 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-30T03:14:08+00:00,2026-12-30T03:08:34+00:00,FR*V75*EPX15*10*1,Disponible,available,26 Place Etienne Pernet 75015 Paris,15e Arrondissement,48.842594,2.2920513
 2026-12-30T03:14:08+00:00,2026-12-30T03:10:58+00:00,FR*V75*EPX17*02*5,Disponible,available,12 Place du Général Koënig 75017 Paris,17e Arrondissement,48.88112,2.284095
 2026-12-30T03:14:08+00:00,2026-12-30T03:08:30+00:00,FR*V75*EPX16*14*1,En maintenance,out_of_service,42 bis Avenue Georges Mandel 75016 Paris,16e Arrondissement,48.864,2.2806
+2026-12-30T03:19:01+00:00,2026-12-30T03:17:41+00:00,FR*V75*EPX11*17*5,Occupé (en charge),occupied,110 Boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.864063,2.3713984
+2026-12-30T03:19:01+00:00,2026-12-30T03:15:44+00:00,FR*V75*EPX15*33*2,Disponible,available,47 Rue de Vouillé 75015 Paris,15e Arrondissement,48.83389,2.3081343
+2026-12-30T03:19:01+00:00,2026-12-30T03:14:37+00:00,FR*V75*EPX08*15*4,Disponible,available,24 Rue de Liège 75008 Paris,08e Arrondissement,48.879597,2.3263307
+2026-12-30T03:19:01+00:00,2026-12-30T03:14:23+00:00,FR*V75*EPX09*06*1,En maintenance,out_of_service,13 Rue du conservatoire 75009 Paris,09e Arrondissement,48.87359,2.3466527
