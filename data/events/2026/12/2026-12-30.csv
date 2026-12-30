@@ -243,3 +243,10 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-30T02:21:36+00:00,2026-12-30T02:19:30+00:00,FR*V75*EPX01*05*1,En maintenance,out_of_service,4 Rue des Croix des Petits Champs 75001 Paris,Paris centre,48.862465,2.3393006
 2026-12-30T02:21:36+00:00,2026-12-30T02:17:16+00:00,FR*V75*EPX20*18*5,Disponible,available,40 Rue Sorbier 75020 Paris,20e Arrondissement,48.865685,2.392972
 2026-12-30T02:21:36+00:00,2026-12-30T02:19:21+00:00,FR*V75*EPX01*03*4,En maintenance,out_of_service,14 Rue Bertin Poirée 75001 Paris,Paris centre,48.85881,2.3449502
+2026-12-30T02:26:29+00:00,2026-12-30T02:22:24+00:00,FR*V75*EPX15*05*3,Occupé (en charge),occupied,192 Rue de la Croix Nivert 75015 Paris,15e Arrondissement,48.838886,2.2892983
+2026-12-30T02:26:29+00:00,2026-12-30T02:22:06+00:00,FR*V75*EPX01*05*1,Disponible,available,4 Rue des Croix des Petits Champs 75001 Paris,Paris centre,48.862465,2.3393006
+2026-12-30T02:26:29+00:00,2026-12-30T02:22:15+00:00,FR*V75*EPX10*13*4,Disponible,available,64 Rue du Faubourg Poissonnière 75010 Paris,10e Arrondissement,48.87517,2.348162
+2026-12-30T02:26:29+00:00,2026-12-30T02:25:27+00:00,FR*V75*EPX11*18*3,Disponible,available,105 avenue de la République 75011 Paris,11e Arrondissement,48.86322,2.3862243
+2026-12-30T02:26:29+00:00,2026-12-30T02:23:54+00:00,FR*V75*EPX01*03*4,Disponible,available,14 Rue Bertin Poirée 75001 Paris,Paris centre,48.85881,2.3449502
+2026-12-30T02:26:29+00:00,2026-12-30T02:25:05+00:00,FR*V75*EPX11*02*6,Occupé (en charge),occupied,162 Rue de la Roquette 75011 Paris,11e Arrondissement,48.858604,2.384125
+2026-12-30T02:26:29+00:00,2026-12-30T02:23:25+00:00,FR*V75*EPX11*18*2,Occupé (en charge),occupied,105 avenue de la République 75011 Paris,11e Arrondissement,48.86322,2.3862243
