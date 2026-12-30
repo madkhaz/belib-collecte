@@ -344,3 +344,5 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-30T04:09:32+00:00,2026-12-30T04:04:37+00:00,FR*V75*EPX15*25*2,Disponible,available,2 Rue de Cronstadt 75015 Paris,15e Arrondissement,48.8349,2.3026
 2026-12-30T04:09:32+00:00,2026-12-30T04:05:23+00:00,FR*V75*E9012*03*1,Disponible,available,66 Cours de Vincennes 75012 Paris,12e Arrondissement,48.847218,2.404712
 2026-12-30T04:09:32+00:00,2026-12-30T04:05:23+00:00,FR*V75*E9012*03*3,Disponible,available,66 Cours de Vincennes 75012 Paris,12e Arrondissement,48.847218,2.404712
+2026-12-30T04:14:24+00:00,2026-12-30T04:12:24+00:00,FR*V75*EPX13*01*1,Disponible,available,77 Rue Nationale 75013 Paris,13e Arrondissement,48.826855,2.3665764
+2026-12-30T04:14:24+00:00,2026-12-30T04:10:37+00:00,FR*V75*EPX06*06*6,En maintenance,out_of_service,2 Rue de Fleurus 75006 Paris,06e Arrondissement,48.847107,2.332121
