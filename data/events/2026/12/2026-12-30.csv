@@ -569,3 +569,12 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-30T06:08:09+00:00,2026-12-30T06:07:09+00:00,FR*V75*EPX20*04*2,Disponible,available,5 bis Rue du Capitaine Ferber 75020 Paris,20e Arrondissement,48.86536,2.405207
 2026-12-30T06:08:09+00:00,2026-12-30T06:06:56+00:00,FR*V75*EPX16*14*2,Disponible,available,42 bis Avenue Georges Mandel 75016 Paris,16e Arrondissement,48.864,2.2806
 2026-12-30T06:08:09+00:00,2026-12-30T06:07:23+00:00,FR*V75*EPX08*14*6,Disponible,available,44 Avenue George V 75008 Paris,08e Arrondissement,48.87057,2.301121
+2026-12-30T06:13:01+00:00,2026-12-30T06:09:33+00:00,FR*V75*EPX10*09*5,Disponible,available,55 boulevard de la Villette 75010 Paris,10e Arrondissement,48.87565,2.372715
+2026-12-30T06:13:01+00:00,2026-12-30T06:10:25+00:00,FR*V75*EPX09*11*4,En maintenance,out_of_service,12 Rue Milton 75009 Paris,09e Arrondissement,48.87772,2.3409176
+2026-12-30T06:13:01+00:00,2026-12-30T06:10:43+00:00,FR*V75*EPX11*06*2,Disponible,available,63 Boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.86023,2.3719914
+2026-12-30T06:13:01+00:00,2026-12-30T06:08:21+00:00,FR*V75*E9018*04*2,Disponible,available,110 Rue Ordener 75018 Paris,18e Arrondissement,48.89311,2.34066
+2026-12-30T06:13:01+00:00,2026-12-30T06:08:25+00:00,FR*V75*E9005*02*3,Occupé (en charge),occupied,55 Rue Monge 75005 Paris,05e Arrondissement,48.84477,2.35242
+2026-12-30T06:13:01+00:00,2026-12-30T06:10:05+00:00,FR*V75*EPX12*07*3,Occupé (en charge),occupied,20 Boulevard de la Bastille 75012 Paris,12e Arrondissement,48.84837,2.367915
+2026-12-30T06:13:01+00:00,2026-12-30T06:10:05+00:00,FR*V75*EPX18*05*5,Occupé (en charge),occupied,17 Rue Custine 75018 Paris,18e Arrondissement,48.88836,2.3480344
+2026-12-30T06:13:01+00:00,2026-12-30T06:08:18+00:00,FR*V75*E9005*02*2,Disponible,available,55 Rue Monge 75005 Paris,05e Arrondissement,48.84477,2.35242
+2026-12-30T06:13:01+00:00,2026-12-30T06:10:22+00:00,FR*V75*EPX14*14*1,Disponible,available,8 Avenue de la Porte de Montrouge 75014 Paris,14e Arrondissement,48.82306,2.322823
