@@ -311,3 +311,12 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-30T03:33:39+00:00,2026-12-30T03:32:56+00:00,FR*V75*EPX20*07*6,Disponible,available,142 Rue de Bagnolet 75020 Paris,20e Arrondissement,48.86143,2.4056437
 2026-12-30T03:33:39+00:00,2026-12-30T03:30:10+00:00,FR*V75*EPX17*21*1,Occupé (en charge),occupied,42 Rue Brunel 75017 Paris,17e Arrondissement,48.878845,2.2878556
 2026-12-30T03:33:39+00:00,2026-12-30T03:30:10+00:00,FR*V75*EPX19*02*7,Occupé (en charge),occupied,61 Avenue de Flandre 75019 Paris,19e Arrondissement,48.888195,2.37308
+2026-12-30T03:45:12+00:00,2026-12-30T03:40:20+00:00,FR*V75*E9020*04*1,Disponible,available,127 Rue des Pyrénées 75020 Paris,20e Arrondissement,48.857094,2.403802
+2026-12-30T03:45:12+00:00,2026-12-30T03:38:20+00:00,FR*V75*E9012*08*3,Occupé (en charge),occupied,10 Rue Villiot 75012 Paris,12e Arrondissement,48.841206,2.3748827
+2026-12-30T03:45:12+00:00,2026-12-30T03:38:50+00:00,FR*V75*EPX09*04*4,Disponible,available,35 Rue Victor Massé 75009 Paris,09e Arrondissement,48.88109,2.336666
+2026-12-30T03:45:12+00:00,2026-12-30T03:37:25+00:00,FR*V75*EPX01*03*4,Disponible,available,14 Rue Bertin Poirée 75001 Paris,Paris centre,48.85881,2.3449502
+2026-12-30T03:45:12+00:00,2026-12-30T03:42:00+00:00,FR*V75*EPX18*18*4,Disponible,available,65 Rue Ordener 75018 Paris,18e Arrondissement,48.891403,2.3505678
+2026-12-30T03:45:12+00:00,2026-12-30T03:37:24+00:00,FR*V75*EPX18*12*4,Disponible,available,120 Rue Ordener 75018 Paris,18e Arrondissement,48.893276,2.3395
+2026-12-30T03:45:12+00:00,2026-12-30T03:41:02+00:00,FR*V75*EPX16*14*1,Disponible,available,42 bis Avenue Georges Mandel 75016 Paris,16e Arrondissement,48.864,2.2806
+2026-12-30T03:45:12+00:00,2026-12-30T03:38:15+00:00,FR*V75*EPX16*14*2,Disponible,available,42 bis Avenue Georges Mandel 75016 Paris,16e Arrondissement,48.864,2.2806
+2026-12-30T03:45:12+00:00,2026-12-30T03:40:09+00:00,FR*V75*E9015*01*1,Disponible,available,18 Avenue Emile Zola 75015 Paris,15e Arrondissement,48.846214,2.279884
