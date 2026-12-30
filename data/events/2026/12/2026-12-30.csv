@@ -276,3 +276,5 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-30T02:54:38+00:00,2026-12-30T02:43:44+00:00,FR*V75*EPX13*12*2,Disponible,available,12 Rue Gouthière 75013 Paris,13e Arrondissement,48.820423,2.3512075
 2026-12-30T02:54:38+00:00,2026-12-30T02:50:30+00:00,FR*V75*EPX16*14*1,Disponible,available,42 bis Avenue Georges Mandel 75016 Paris,16e Arrondissement,48.864,2.2806
 2026-12-30T02:54:38+00:00,2026-12-30T02:51:53+00:00,FR*V75*EPX03*01*2,Occupé (en charge),occupied,204 Rue Saint-Martin 75003 Paris,Paris centre,48.86334,2.3526978
+2026-12-30T02:59:31+00:00,2026-12-30T02:56:01+00:00,FR*V75*EPX10*05*5,Disponible,available,31 Rue Beaurepaire 75010 Paris,10e Arrondissement,48.87119,2.364206
+2026-12-30T02:59:31+00:00,2026-12-30T02:55:57+00:00,FR*V75*EPX01*03*4,En maintenance,out_of_service,14 Rue Bertin Poirée 75001 Paris,Paris centre,48.85881,2.3449502
