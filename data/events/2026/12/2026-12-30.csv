@@ -285,3 +285,7 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-30T03:09:16+00:00,2026-12-30T03:06:43+00:00,FR*V75*EPX20*04*5,Occupé (en charge),occupied,5 bis Rue du Capitaine Ferber 75020 Paris,20e Arrondissement,48.86536,2.405207
 2026-12-30T03:09:16+00:00,2026-12-30T03:06:58+00:00,FR*V75*EPX08*15*4,En maintenance,out_of_service,24 Rue de Liège 75008 Paris,08e Arrondissement,48.879597,2.3263307
 2026-12-30T03:09:16+00:00,2026-12-30T03:06:24+00:00,FR*V75*EPX09*06*1,Disponible,available,13 Rue du conservatoire 75009 Paris,09e Arrondissement,48.87359,2.3466527
+2026-12-30T03:14:08+00:00,2026-12-30T03:08:25+00:00,FR*V75*EPX16*39*6*1,Occupé (en charge),occupied,89 Av.Kléber 75016 Paris,16e Arrondissement,48.86408,2.2883
+2026-12-30T03:14:08+00:00,2026-12-30T03:08:34+00:00,FR*V75*EPX15*10*1,Disponible,available,26 Place Etienne Pernet 75015 Paris,15e Arrondissement,48.842594,2.2920513
+2026-12-30T03:14:08+00:00,2026-12-30T03:10:58+00:00,FR*V75*EPX17*02*5,Disponible,available,12 Place du Général Koënig 75017 Paris,17e Arrondissement,48.88112,2.284095
+2026-12-30T03:14:08+00:00,2026-12-30T03:08:30+00:00,FR*V75*EPX16*14*1,En maintenance,out_of_service,42 bis Avenue Georges Mandel 75016 Paris,16e Arrondissement,48.864,2.2806
