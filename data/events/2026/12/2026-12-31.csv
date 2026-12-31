@@ -378,3 +378,12 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-31T04:38:31+00:00,2026-12-31T04:35:33+00:00,FR*V75*EPX09*02*3,En maintenance,out_of_service,21 Rue de Chateaudun 75009 Paris,09e Arrondissement,48.87592,2.3382897
 2026-12-31T04:38:31+00:00,2026-12-31T04:34:50+00:00,FR*V75*EPX16*14*2,Disponible,available,42 bis Avenue Georges Mandel 75016 Paris,16e Arrondissement,48.864,2.2806
 2026-12-31T04:38:31+00:00,2026-12-31T04:35:16+00:00,FR*V75*EPX07*50*4*1,Disponible,available,15 Av.Emile Deschanel 75007 Paris,07e Arrondissement,48.855835,2.3022223
+2026-12-31T04:43:24+00:00,2026-12-31T04:40:51+00:00,FR*V75*EPX02*05*1,Occupé (en charge),occupied,36 Rue Etienne Marcel 75002 Paris,Paris centre,48.86502,2.344388
+2026-12-31T04:43:24+00:00,2026-12-31T04:40:05+00:00,FR*V75*EPX11*06*3,Disponible,available,63 Boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.86023,2.3719914
+2026-12-31T04:43:24+00:00,2026-12-31T04:39:53+00:00,FR*V75*EPX11*18*3,Occupé (en charge),occupied,105 avenue de la République 75011 Paris,11e Arrondissement,48.86322,2.3862243
+2026-12-31T04:43:24+00:00,2026-12-31T04:41:55+00:00,FR*V75*EPX08*02*5,Disponible,available,19 Rue du Chateaubriand 75008 Paris,08e Arrondissement,48.873478,2.3008885
+2026-12-31T04:43:24+00:00,2026-12-31T04:42:19+00:00,FR*V75*EPX11*06*2,Occupé (en charge),occupied,63 Boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.86023,2.3719914
+2026-12-31T04:43:24+00:00,2026-12-31T04:40:06+00:00,FR*V75*EPX02*01*4,Disponible,available,21 Rue Notre-Dame des Victoires 75002 Paris,Paris centre,48.869698,2.3423247
+2026-12-31T04:43:24+00:00,2026-12-31T04:40:38+00:00,FR*V75*EPX13*02*7,En maintenance,out_of_service,131 Rue de Chevaleret 75013 Paris,13e Arrondissement,48.83186,2.372548
+2026-12-31T04:43:24+00:00,2026-12-31T04:41:23+00:00,FR*V75*EPX09*02*3,Occupé (en charge),occupied,21 Rue de Chateaudun 75009 Paris,09e Arrondissement,48.87592,2.3382897
+2026-12-31T04:43:24+00:00,2026-12-31T04:39:27+00:00,FR*V75*EPX18*13*2,Disponible,available,62 Rue Ramey 75018 Paris,18e Arrondissement,48.891644,2.344978
