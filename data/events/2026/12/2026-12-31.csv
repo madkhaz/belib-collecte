@@ -189,3 +189,5 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-31T01:56:19+00:00,2026-12-31T01:54:23+00:00,FR*V75*EPX11*16*4,Disponible,available,1 Rue Roubo 75011 Paris,11e Arrondissement,48.849968,2.387246
 2026-12-31T01:56:19+00:00,2026-12-31T01:55:33+00:00,FR*V75*EPX19*06*5,Disponible,available,8 Rue Adolphe Mille 75019 Paris,19e Arrondissement,48.8886,2.3888
 2026-12-31T01:56:19+00:00,2026-12-31T01:52:11+00:00,FR*V75*EPX10*09*1,Disponible,available,55 boulevard de la Villette 75010 Paris,10e Arrondissement,48.87565,2.372715
+2026-12-31T02:01:11+00:00,2026-12-31T01:58:16+00:00,FR*V75*EPX20*15*4,En maintenance,out_of_service,356 Rue des Pyrénées 75020 Paris,20e Arrondissement,48.87387,2.3864658
+2026-12-31T02:01:11+00:00,2026-12-31T01:59:36+00:00,FR*V75*EPX16*08*6,Occupé (en charge),occupied,14 Avenue Théophile Gauthier 75016 Paris,16e Arrondissement,48.850754,2.2739246
