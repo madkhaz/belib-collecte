@@ -751,3 +751,38 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-31T06:50:51+00:00,2026-12-31T06:49:20+00:00,FR*V75*EPX19*13*5,Disponible,available,159 Rue Manin 75019 Paris,19e Arrondissement,48.886097,2.3936
 2026-12-31T06:50:51+00:00,2026-12-31T06:46:47+00:00,FR*V75*EPX11*06*6,En maintenance,out_of_service,63 Boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.86023,2.3719914
 2026-12-31T06:50:51+00:00,2026-12-31T06:48:13+00:00,FR*V75*EPX14*07*3,Disponible,available,41 Rue Didot 75014 Paris,14e Arrondissement,48.831856,2.3202972
+2026-12-31T06:55:44+00:00,2026-12-31T06:51:36+00:00,FR*V75*EPX17*12*4,Occupé (en charge),occupied,40 Avenue de la Grande Armée 75017 Paris,17e Arrondissement,48.876,2.2884
+2026-12-31T06:55:44+00:00,2026-12-31T06:51:53+00:00,FR*V75*EPX15*16*5,Disponible,available,171 Rue de la Convention 75015 Paris,15e Arrondissement,48.838314,2.2943442
+2026-12-31T06:55:44+00:00,2026-12-31T06:50:43+00:00,FR*V75*EPX15*03*2,Disponible,available,21 Rue Miollis 75015 Paris,15e Arrondissement,48.845806,2.3038075
+2026-12-31T06:55:44+00:00,2026-12-31T06:54:14+00:00,FR*V75*EPX08*16*2,Occupé (en charge),occupied,12 Avenue de Messine 75008 Paris,08e Arrondissement,48.87593,2.314194
+2026-12-31T06:55:44+00:00,2026-12-31T06:50:52+00:00,FR*V75*EPX18*15*6,Disponible,available,220 Rue Marcadet 75018 Paris,18e Arrondissement,48.892082,2.3331354
+2026-12-31T06:55:44+00:00,2026-12-31T06:54:01+00:00,FR*V75*EPX20*16*5,Disponible,available,16 Rue du Télégraphe 75020 Paris,20e Arrondissement,48.87233,2.39951
+2026-12-31T06:55:44+00:00,2026-12-31T06:54:58+00:00,FR*V75*EPX16*28*2,Disponible,available,23 Boulevard Delessert 75016 Paris,16e Arrondissement,48.85857,2.2851212
+2026-12-31T06:55:44+00:00,2026-12-31T06:53:31+00:00,FR*V75*EPX20*01*6,Disponible,available,25 Rue de la Plaine 75020 Paris,20e Arrondissement,48.85006,2.4019644
+2026-12-31T06:55:44+00:00,2026-12-31T06:52:13+00:00,FR*V75*EPX20*12*3,Disponible,available,52 Boulevard de Charonne 75020 Paris,20e Arrondissement,48.8519,2.3982
+2026-12-31T06:55:44+00:00,2026-12-31T06:53:24+00:00,FR*V75*EPX20*10*1,Disponible,available,2 Rue des Couronnes 75020 Paris,20e Arrondissement,48.8692,2.3809
+2026-12-31T06:55:44+00:00,2026-12-31T06:54:10+00:00,FR*V75*EPX11*06*3,En maintenance,out_of_service,63 Boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.86023,2.3719914
+2026-12-31T06:55:44+00:00,2026-12-31T06:52:34+00:00,FR*V75*EPX06*05*2,Disponible,available,5 Rue Jacques Callot 75006 Paris,06e Arrondissement,48.855206,2.337108
+2026-12-31T06:55:44+00:00,2026-12-31T06:53:24+00:00,FR*V75*EPX04*04*6,Disponible,available,9 Boulevard Bourdon 75004 Paris,Paris centre,48.848423,2.366004
+2026-12-31T06:55:44+00:00,2026-12-31T06:53:51+00:00,FR*V75*EPX11*09*5,Occupé (en charge),occupied,2 Avenue de Taillebourg 75011 Paris,11e Arrondissement,48.84948,2.397761
+2026-12-31T06:55:44+00:00,2026-12-31T06:52:28+00:00,FR*V75*EPX20*19*2,Disponible,available,137 Rue des Pyrénées 75020 Paris,20e Arrondissement,48.85844,2.402911
+2026-12-31T06:55:44+00:00,2026-12-31T06:51:18+00:00,FR*V75*EPX13*17*1,Disponible,available,41 Rue de Tolbiac 75013 Paris,13e Arrondissement,48.827972,2.372195
+2026-12-31T06:55:44+00:00,2026-12-31T06:50:47+00:00,FR*V75*EPX11*15*3,Occupé (en charge),occupied,104 Avenue Ledru Rollin 75011 Paris,11e Arrondissement,48.85189,2.376434
+2026-12-31T06:55:44+00:00,2026-12-31T06:50:17+00:00,FR*V75*EPX14*06*6,Disponible,available,23 Rue du Départ 75014 Paris,14e Arrondissement,48.842175,2.323305
+2026-12-31T06:55:44+00:00,2026-12-31T06:55:03+00:00,FR*V75*EPX06*47*3*1,Disponible,available,39 rue Notre-Dame des Champs 75006 Paris,06e Arrondissement,48.844933,2.3292086
+2026-12-31T06:55:44+00:00,2026-12-31T06:55:11+00:00,FR*V75*EPX01*03*3,Occupé (en charge),occupied,14 Rue Bertin Poirée 75001 Paris,Paris centre,48.85881,2.3449502
+2026-12-31T06:55:44+00:00,2026-12-31T06:55:06+00:00,FR*V75*EPX16*04*2,Disponible,available,42 Rue Jean de la Fontaine 75016 Paris,16e Arrondissement,48.850998,2.2719011
+2026-12-31T06:55:44+00:00,2026-12-31T06:52:00+00:00,FR*V75*EPX15*16*2,Disponible,available,171 Rue de la Convention 75015 Paris,15e Arrondissement,48.838314,2.2943442
+2026-12-31T06:55:44+00:00,2026-12-31T06:53:41+00:00,FR*V75*EPX17*20*4,Occupé (en charge),occupied,28 Avenue Carnot 75017 Paris,17e Arrondissement,48.87683,2.2928
+2026-12-31T06:55:44+00:00,2026-12-31T06:54:42+00:00,FR*V75*EPX08*53*1*1,Occupé (en charge),occupied,422 Rue Saint-Honoré 75008 Paris,08e Arrondissement,48.86832,2.323689
+2026-12-31T06:55:44+00:00,2026-12-31T06:55:08+00:00,FR*V75*EPX12*11*3,Occupé (en charge),occupied,3 Rue Henard 75012 Paris,12e Arrondissement,48.84154,2.389211
+2026-12-31T06:55:44+00:00,2026-12-31T06:54:06+00:00,FR*V75*EPX13*26*4,Disponible,available,35 Rue de Croulebarbe 75013 Paris,13e Arrondissement,48.832615,2.3511407
+2026-12-31T06:55:44+00:00,2026-12-31T06:50:51+00:00,FR*V75*EPX06*02*5,Occupé (en charge),occupied,8 Rue Danton 75006 Paris,06e Arrondissement,48.85262,2.342107
+2026-12-31T06:55:44+00:00,2026-12-31T06:50:03+00:00,FR*V75*EPX15*02*1,Disponible,available,56 Rue Lacordaire 75015 Paris,15e Arrondissement,48.841404,2.28136
+2026-12-31T06:55:44+00:00,2026-12-31T06:54:20+00:00,FR*V75*EPX16*15*1,Disponible,available,20 Boulevard Émile Augier 75016 Paris,16e Arrondissement,48.8603,2.274
+2026-12-31T06:55:44+00:00,2026-12-31T06:54:50+00:00,FR*V75*EPX17*03*4,Disponible,available,22 Place Charles Fillion 75017 Paris,17e Arrondissement,48.888447,2.3160603
+2026-12-31T06:55:44+00:00,2026-12-31T06:51:30+00:00,FR*V75*EPX14*02*6,Occupé (en charge),occupied,97 Boulevard de Port-Royal 75014 Paris,14e Arrondissement,48.838314,2.3408663
+2026-12-31T06:55:44+00:00,2026-12-31T06:50:09+00:00,FR*V75*EPX11*06*6,Disponible,available,63 Boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.86023,2.3719914
+2026-12-31T06:55:44+00:00,2026-12-31T06:52:00+00:00,FR*V75*EPX13*22*3,Disponible,available,67 Avenue Edisson 75013 PARIS,13e Arrondissement,48.829895,2.3587494
+2026-12-31T06:55:44+00:00,2026-12-31T06:50:49+00:00,FR*V75*EPX17*21*1,Disponible,available,42 Rue Brunel 75017 Paris,17e Arrondissement,48.878845,2.2878556
+2026-12-31T06:55:44+00:00,2026-12-31T06:54:52+00:00,FR*V75*EPX19*11*3,En maintenance,out_of_service,82 Rue de Crimée 75019 Paris,19e Arrondissement,48.8824,2.3866
