@@ -276,3 +276,12 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-31T03:16:33+00:00,2026-12-31T03:11:13+00:00,FR*V75*EPX19*04*5,En maintenance,out_of_service,60 Boulevard Sérurier 75019 Paris,19e Arrondissement,48.88101,2.3978
 2026-12-31T03:16:33+00:00,2026-12-31T03:11:32+00:00,FR*V75*EPX11*01*4,Occupé (en charge),occupied,155 Avenue Ledru Rollin 75011 Paris,11e Arrondissement,48.855328,2.378338
 2026-12-31T03:16:33+00:00,2026-12-31T03:11:59+00:00,FR*V75*EPX15*04*4,Disponible,available,19 Rue Leblanc 75015 Paris,15e Arrondissement,48.83984,2.273328
+2026-12-31T03:21:25+00:00,2026-12-31T03:16:15+00:00,FR*V75*EPX19*04*1,Occupé (en charge),occupied,60 Boulevard Sérurier 75019 Paris,19e Arrondissement,48.88101,2.3978
+2026-12-31T03:21:25+00:00,2026-12-31T03:16:16+00:00,FR*V75*EPX19*04*3,Disponible,available,60 Boulevard Sérurier 75019 Paris,19e Arrondissement,48.88101,2.3978
+2026-12-31T03:21:25+00:00,2026-12-31T03:17:00+00:00,FR*V75*EPX11*06*3,En maintenance,out_of_service,63 Boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.86023,2.3719914
+2026-12-31T03:21:25+00:00,2026-12-31T03:17:46+00:00,FR*V75*EPX06*02*4,Disponible,available,8 Rue Danton 75006 Paris,06e Arrondissement,48.85262,2.342107
+2026-12-31T03:21:25+00:00,2026-12-31T03:19:36+00:00,FR*V75*EPX10*11*3,Disponible,available,15 Rue Rocroy 75010 Paris,10e Arrondissement,48.880123,2.3509617
+2026-12-31T03:21:25+00:00,2026-12-31T03:16:02+00:00,FR*V75*EPX19*04*2,Occupé (en charge),occupied,60 Boulevard Sérurier 75019 Paris,19e Arrondissement,48.88101,2.3978
+2026-12-31T03:21:25+00:00,2026-12-31T03:16:18+00:00,FR*V75*EPX19*04*5,Disponible,available,60 Boulevard Sérurier 75019 Paris,19e Arrondissement,48.88101,2.3978
+2026-12-31T03:21:25+00:00,2026-12-31T03:18:39+00:00,FR*V75*EPX15*04*4,En maintenance,out_of_service,19 Rue Leblanc 75015 Paris,15e Arrondissement,48.83984,2.273328
+2026-12-31T03:21:25+00:00,2026-12-31T03:19:32+00:00,FR*V75*EPX11*06*6,En maintenance,out_of_service,63 Boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.86023,2.3719914
