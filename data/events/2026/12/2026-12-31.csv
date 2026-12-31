@@ -342,3 +342,12 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-31T04:05:07+00:00,2026-12-31T03:59:41+00:00,FR*V75*EPX17*05*5,Disponible,available,66 Rue de la Jonquière 75017 Paris,17e Arrondissement,48.894165,2.3211582
 2026-12-31T04:05:07+00:00,2026-12-31T04:01:06+00:00,FR*V75*EPX11*06*4,En maintenance,out_of_service,63 Boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.86023,2.3719914
 2026-12-31T04:05:07+00:00,2026-12-31T04:04:04+00:00,FR*V75*EPX11*06*6,Occupé (en charge),occupied,63 Boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.86023,2.3719914
+2026-12-31T04:09:59+00:00,2026-12-31T04:09:29+00:00,FR*V75*EPX16*32*1,Occupé (en charge),occupied,5 Rue du Lieutenant-Colonel Déport 75016 Paris,16e Arrondissement,48.83897,2.255749
+2026-12-31T04:09:59+00:00,2026-12-31T04:06:39+00:00,FR*V75*EPX05*12*6,Occupé (en charge),occupied,18 Rue Linnée 75005 Paris,05e Arrondissement,48.845257,2.3548336
+2026-12-31T04:09:59+00:00,2026-12-31T04:07:24+00:00,FR*V75*EPX11*06*3,En maintenance,out_of_service,63 Boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.86023,2.3719914
+2026-12-31T04:09:59+00:00,2026-12-31T04:09:40+00:00,FR*V75*EPX06*02*4,En maintenance,out_of_service,8 Rue Danton 75006 Paris,06e Arrondissement,48.85262,2.342107
+2026-12-31T04:09:59+00:00,2026-12-31T04:08:19+00:00,FR*V75*EPX11*09*5,Disponible,available,2 Avenue de Taillebourg 75011 Paris,11e Arrondissement,48.84948,2.397761
+2026-12-31T04:09:59+00:00,2026-12-31T04:06:03+00:00,FR*V75*EPX11*06*2,Occupé (en charge),occupied,63 Boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.86023,2.3719914
+2026-12-31T04:09:59+00:00,2026-12-31T04:06:27+00:00,FR*V75*EPX05*12*7,Disponible,available,18 Rue Linnée 75005 Paris,05e Arrondissement,48.845257,2.3548336
+2026-12-31T04:09:59+00:00,2026-12-31T04:05:11+00:00,FR*V75*EPX11*06*4,Disponible,available,63 Boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.86023,2.3719914
+2026-12-31T04:09:59+00:00,2026-12-31T04:05:57+00:00,FR*V75*EPX16*14*2,En maintenance,out_of_service,42 bis Avenue Georges Mandel 75016 Paris,16e Arrondissement,48.864,2.2806
