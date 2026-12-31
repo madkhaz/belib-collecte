@@ -238,3 +238,5 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-31T02:42:28+00:00,2026-12-31T02:31:58+00:00,FR*V75*E9012*06*1,Occupé (en charge),occupied,4 Rue Changarnier 75012 Paris,12e Arrondissement,48.845264,2.411238
 2026-12-31T02:42:28+00:00,2026-12-31T02:31:27+00:00,FR*V75*EPX05*12*7,Occupé (en charge),occupied,18 Rue Linnée 75005 Paris,05e Arrondissement,48.845257,2.3548336
 2026-12-31T02:42:28+00:00,2026-12-31T02:42:03+00:00,FR*V75*EPX15*04*4,En maintenance,out_of_service,19 Rue Leblanc 75015 Paris,15e Arrondissement,48.83984,2.273328
+2026-12-31T02:47:21+00:00,2026-12-31T02:43:28+00:00,FR*V75*EPX05*08*3,Disponible,available,66 Rue Gay-Lussac 75005 Paris,05e Arrondissement,48.842007,2.3430684
+2026-12-31T02:47:21+00:00,2026-12-31T02:45:53+00:00,FR*V75*EPX20*15*4,En maintenance,out_of_service,356 Rue des Pyrénées 75020 Paris,20e Arrondissement,48.87387,2.3864658
