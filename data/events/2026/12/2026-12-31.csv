@@ -88,3 +88,16 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-31T00:44:42+00:00,2026-12-31T00:43:45+00:00,FR*V75*EPX20*14*5,Occupé (en charge),occupied,15 Boulevard Mortier 75020 Paris,20e Arrondissement,48.8657,2.4087
 2026-12-31T00:44:42+00:00,2026-12-31T00:44:11+00:00,FR*V75*EPX17*20*2,Disponible,available,28 Avenue Carnot 75017 Paris,17e Arrondissement,48.87683,2.2928
 2026-12-31T00:44:42+00:00,2026-12-31T00:41:09+00:00,FR*V75*EPX18*11*3,Occupé (en charge),occupied,1bis Rue Ravignan 75018 Paris,18e Arrondissement,48.88508,2.3375535
+2026-12-31T00:50:57+00:00,2026-12-31T00:46:32+00:00,FR*V75*EPX18*14*5,Disponible,available,1 Avenue Rachel 75018 Paris,18e Arrondissement,48.884415,2.3305461
+2026-12-31T00:50:57+00:00,2026-12-31T00:44:52+00:00,FR*V75*EPX20*15*4,En maintenance,out_of_service,356 Rue des Pyrénées 75020 Paris,20e Arrondissement,48.87387,2.3864658
+2026-12-31T00:50:57+00:00,2026-12-31T00:49:57+00:00,FR*V75*EPX15*27*5,Occupé (en charge),occupied,4 Rue Beaugrenelle 75015 Paris,15e Arrondissement,48.8479,2.2847
+2026-12-31T00:50:57+00:00,2026-12-31T00:44:59+00:00,FR*V75*EPX05*07*1,Disponible,available,1 Rue Dante 75005 Paris,05e Arrondissement,48.851387,2.3472476
+2026-12-31T00:50:57+00:00,2026-12-31T00:46:16+00:00,FR*V75*EPX06*02*6,En maintenance,out_of_service,8 Rue Danton 75006 Paris,06e Arrondissement,48.85262,2.342107
+2026-12-31T00:50:57+00:00,2026-12-31T00:49:59+00:00,FR*V75*EHBSAG*LOB*05*1,Occupé (en charge),occupied,4 Rue de Lobau 75004 Paris,Paris centre,48.856796,2.3538697
+2026-12-31T00:50:57+00:00,2026-12-30T22:50:40+00:00,FR*V75*EPX20*11*2,En maintenance,out_of_service,117 Rue de Lagny 75020 Paris,20e Arrondissement,48.8492,2.4133
+2026-12-31T00:50:57+00:00,2026-12-31T00:46:38+00:00,FR*V75*EPX11*04*1,Disponible,available,126 Avenue Philippe Auguste 75011 Paris,11e Arrondissement,48.857796,2.390264
+2026-12-31T00:50:57+00:00,2026-12-31T00:45:33+00:00,FR*V75*EPX20*19*6,Occupé (en charge),occupied,137 Rue des Pyrénées 75020 Paris,20e Arrondissement,48.85844,2.402911
+2026-12-31T00:50:57+00:00,2026-12-31T00:44:58+00:00,FR*V75*EPX15*33*4,Occupé (en charge),occupied,47 Rue de Vouillé 75015 Paris,15e Arrondissement,48.83389,2.3081343
+2026-12-31T00:50:57+00:00,2026-12-31T00:49:03+00:00,FR*V75*EPX11*19*5,Disponible,available,86-88 Avenue Philippe Auguste 75011 Paris,11e Arrondissement,48.85526,2.3919823
+2026-12-31T00:50:57+00:00,2026-12-31T00:44:38+00:00,FR*V75*EPX18*11*6,Disponible,available,1bis Rue Ravignan 75018 Paris,18e Arrondissement,48.88508,2.3375535
+2026-12-31T00:50:57+00:00,2026-12-31T00:46:51+00:00,FR*V75*EPX12*11*2,Disponible,available,3 Rue Henard 75012 Paris,12e Arrondissement,48.84154,2.389211
