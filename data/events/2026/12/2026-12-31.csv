@@ -483,3 +483,23 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-31T05:35:43+00:00,2026-12-31T05:31:29+00:00,FR*V75*EPX08*02*1,Occupé (en charge),occupied,19 Rue du Chateaubriand 75008 Paris,08e Arrondissement,48.873478,2.3008885
 2026-12-31T05:35:43+00:00,2026-12-31T05:30:25+00:00,FR*V75*EPX11*06*4,En maintenance,out_of_service,63 Boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.86023,2.3719914
 2026-12-31T05:35:43+00:00,2026-12-31T05:32:43+00:00,FR*V75*EPX12*19*2,Disponible,available,7 rue Abel 75012 PARIS,12e Arrondissement,48.846645,2.3747718
+2026-12-31T05:40:35+00:00,2026-12-31T05:36:36+00:00,FR*V75*EPX20*05*1,Occupé (en charge),occupied,158 Boulevard de Charonne 75020 Paris,20e Arrondissement,48.856915,2.3941433
+2026-12-31T05:40:35+00:00,2026-12-31T05:38:39+00:00,FR*V75*EPX14*06*4,Disponible,available,23 Rue du Départ 75014 Paris,14e Arrondissement,48.842175,2.323305
+2026-12-31T05:40:35+00:00,2026-12-31T04:52:07+00:00,FR*V75*EPX19*11*4,En maintenance,out_of_service,82 Rue de Crimée 75019 Paris,19e Arrondissement,48.8824,2.3866
+2026-12-31T05:40:35+00:00,2026-12-31T05:21:53+00:00,FR*V75*EPX19*11*6,En maintenance,out_of_service,82 Rue de Crimée 75019 Paris,19e Arrondissement,48.8824,2.3866
+2026-12-31T05:40:35+00:00,2026-12-31T05:39:28+00:00,FR*V75*EPX16*33*3,En maintenance,out_of_service,55 Rue Cortambert 75016 Paris,16e Arrondissement,48.860096,2.2781284
+2026-12-31T05:40:35+00:00,2026-12-31T05:35:31+00:00,FR*V75*EPX19*05*6,Disponible,available,126 Rue d'Aubervilliers 75019 Paris,19e Arrondissement,48.8917,2.3691
+2026-12-31T05:40:35+00:00,2026-12-31T00:10:59+00:00,FR*V75*EPX19*11*2,En maintenance,out_of_service,82 Rue de Crimée 75019 Paris,19e Arrondissement,48.8824,2.3866
+2026-12-31T05:40:35+00:00,2026-12-31T05:35:07+00:00,FR*V75*EPX15*10*6,Disponible,available,26 Place Etienne Pernet 75015 Paris,15e Arrondissement,48.842594,2.2920513
+2026-12-31T05:40:35+00:00,2026-12-31T05:35:15+00:00,FR*V75*EPX05*05*6,Occupé (en charge),occupied,2 bis Rue Valette 75005 Paris,05e Arrondissement,48.848,2.3469365
+2026-12-31T05:40:35+00:00,2026-12-31T05:35:30+00:00,FR*V75*EPX11*16*1,Disponible,available,1 Rue Roubo 75011 Paris,11e Arrondissement,48.849968,2.387246
+2026-12-31T05:40:35+00:00,2026-12-30T23:29:56+00:00,FR*V75*EPX19*11*1,En maintenance,out_of_service,82 Rue de Crimée 75019 Paris,19e Arrondissement,48.8824,2.3866
+2026-12-31T05:40:35+00:00,2026-12-31T05:35:24+00:00,FR*V75*EPX13*11*6,Occupé (en charge),occupied,24 Rue des Frigos 75013 Paris,13e Arrondissement,48.83171,2.379246
+2026-12-31T05:40:35+00:00,2026-12-31T03:45:18+00:00,FR*V75*EPX19*11*5,En maintenance,out_of_service,82 Rue de Crimée 75019 Paris,19e Arrondissement,48.8824,2.3866
+2026-12-31T05:40:35+00:00,2026-12-31T05:36:57+00:00,FR*V75*EPX20*19*5,Occupé (en charge),occupied,137 Rue des Pyrénées 75020 Paris,20e Arrondissement,48.85844,2.402911
+2026-12-31T05:40:35+00:00,2026-12-31T05:35:52+00:00,FR*V75*EPX07*10*5,Occupé (en charge),occupied,26 Avenue Duquesne 75007 Paris,07e Arrondissement,48.851128,2.3106372
+2026-12-31T05:40:35+00:00,2026-12-31T05:40:11+00:00,FR*V75*EPX14*14*3,Disponible,available,8 Avenue de la Porte de Montrouge 75014 Paris,14e Arrondissement,48.82306,2.322823
+2026-12-31T05:40:35+00:00,2026-12-31T05:38:47+00:00,FR*V75*EPX12*20*5,Disponible,available,88 Rue de Bercy 75012 Paris,12e Arrondissement,48.838615,2.3818836
+2026-12-31T05:40:35+00:00,2026-12-31T05:35:51+00:00,FR*V75*EPX11*06*4,Disponible,available,63 Boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.86023,2.3719914
+2026-12-31T05:40:35+00:00,2026-12-31T05:38:11+00:00,FR*V75*EPX15*35*2,Occupé (en charge),occupied,4 Avenue du Maine 75015 Paris,15e Arrondissement,48.844707,2.3198109
+2026-12-31T05:40:35+00:00,2026-12-31T00:08:54+00:00,FR*V75*EPX19*11*3,En maintenance,out_of_service,82 Rue de Crimée 75019 Paris,19e Arrondissement,48.8824,2.3866
