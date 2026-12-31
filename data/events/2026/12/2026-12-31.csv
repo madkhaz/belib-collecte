@@ -6468,3 +6468,14 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-31T21:37:28+00:00,2026-12-31T21:34:57+00:00,FR*V75*EPX15*31*4,Disponible,available,44 Rue Sébastien Mercier 75015 Paris,15e Arrondissement,48.84391,2.279693
 2026-12-31T21:37:28+00:00,2026-12-31T21:32:58+00:00,FR*V75*EPX11*06*6,Disponible,available,63 Boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.86023,2.3719914
 2026-12-31T21:37:28+00:00,2026-12-31T21:33:45+00:00,FR*V75*EPX11*10*4,Disponible,available,36 Rue Saint-Maur 75011 Paris,11e Arrondissement,48.861534,2.3809278
+2026-12-31T21:42:20+00:00,2026-12-31T21:38:20+00:00,FR*V75*EPX05*01*1,Disponible,available,21 Quai de la Tournelle 75005 Paris,05e Arrondissement,48.850033,2.354431
+2026-12-31T21:42:20+00:00,2026-12-31T21:40:17+00:00,FR*V75*EPX04*09*5,Disponible,available,2 Rue Neuve Saint-Pierre 75004 Paris,Paris centre,48.853573,2.363958
+2026-12-31T21:42:20+00:00,2026-12-31T21:38:07+00:00,FR*V75*EPX16*40*2*1,Disponible,available,93 Avenue Victor Hugo 75016 Paris,16e Arrondissement,48.86919,2.284743
+2026-12-31T21:42:20+00:00,2026-12-31T21:38:28+00:00,FR*V75*EPX19*06*6,Occupé (en charge),occupied,8 Rue Adolphe Mille 75019 Paris,19e Arrondissement,48.8886,2.3888
+2026-12-31T21:42:20+00:00,2026-12-31T21:39:13+00:00,FR*V75*EPX20*10*4,Disponible,available,2 Rue des Couronnes 75020 Paris,20e Arrondissement,48.8692,2.3809
+2026-12-31T21:42:20+00:00,2026-12-31T21:39:15+00:00,FR*V75*EPX15*20*2,Disponible,available,43 Rue du Docteur Finlay 75015 Paris,15e Arrondissement,48.8512,2.2913
+2026-12-31T21:42:20+00:00,2026-12-31T21:37:18+00:00,FR*V75*EPX16*25*1,Disponible,available,2 Rue Pétrarque 75016 Paris,16e Arrondissement,48.861294,2.28423
+2026-12-31T21:42:20+00:00,2026-12-31T21:40:33+00:00,FR*V75*EPX20*15*6,Occupé (en charge),occupied,356 Rue des Pyrénées 75020 Paris,20e Arrondissement,48.87387,2.3864658
+2026-12-31T21:42:20+00:00,2026-12-31T21:37:33+00:00,FR*V75*EPX11*06*2,Disponible,available,63 Boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.86023,2.3719914
+2026-12-31T21:42:20+00:00,2026-12-31T21:39:13+00:00,FR*V75*EPX14*08*1,Disponible,available,2 Boulevard Edgar Quinet 75014 Paris,14e Arrondissement,48.83951,2.3301675
+2026-12-31T21:42:20+00:00,2026-12-31T21:40:22+00:00,FR*V75*EPX07*06*3,Occupé (en charge),occupied,5 Rue de Bellechasse 75007 Paris,07e Arrondissement,48.85988,2.3245049
