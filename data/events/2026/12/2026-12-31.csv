@@ -182,3 +182,10 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-31T01:51:27+00:00,2026-12-31T01:33:37+00:00,FR*V75*EPX08*09*3,Disponible,available,7 Rue Francois 1er 75008 Paris,08e Arrondissement,48.865772,2.308419
 2026-12-31T01:51:27+00:00,2026-12-31T01:34:56+00:00,FR*V75*EPX08*10*5,Disponible,available,69 Rue de Courcelles 75008 Paris,08e Arrondissement,48.87835,2.3044934
 2026-12-31T01:51:27+00:00,2026-12-31T01:40:19+00:00,FR*V75*EHBSAG*LOB*02*2,Disponible,available,4 Rue de Lobau 75004 Paris,Paris centre,48.856796,2.3538697
+2026-12-31T01:56:19+00:00,2026-12-31T01:52:31+00:00,FR*V75*EPX02*07*4,Occupé (en charge),occupied,1 Rue d'Uzès 75002 Paris,Paris centre,48.870422,2.3454537
+2026-12-31T01:56:19+00:00,2026-12-31T01:55:20+00:00,FR*V75*EPX12*17*1,Disponible,available,122 ter Rue de Picpus 75012 Paris,12e Arrondissement,48.837315,2.4022446
+2026-12-31T01:56:19+00:00,2026-12-31T01:54:40+00:00,FR*V75*EPX16*18*4,En maintenance,out_of_service,157 Boulevard Murat 75016 Paris,16e Arrondissement,48.8379,2.2628
+2026-12-31T01:56:19+00:00,2026-12-31T01:50:51+00:00,FR*V75*EPX18*11*1,Occupé (en charge),occupied,1bis Rue Ravignan 75018 Paris,18e Arrondissement,48.88508,2.3375535
+2026-12-31T01:56:19+00:00,2026-12-31T01:54:23+00:00,FR*V75*EPX11*16*4,Disponible,available,1 Rue Roubo 75011 Paris,11e Arrondissement,48.849968,2.387246
+2026-12-31T01:56:19+00:00,2026-12-31T01:55:33+00:00,FR*V75*EPX19*06*5,Disponible,available,8 Rue Adolphe Mille 75019 Paris,19e Arrondissement,48.8886,2.3888
+2026-12-31T01:56:19+00:00,2026-12-31T01:52:11+00:00,FR*V75*EPX10*09*1,Disponible,available,55 boulevard de la Villette 75010 Paris,10e Arrondissement,48.87565,2.372715
