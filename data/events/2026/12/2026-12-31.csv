@@ -302,3 +302,10 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-31T03:40:45+00:00,2026-12-31T03:35:58+00:00,FR*V75*EPX11*06*2,Occupé (en charge),occupied,63 Boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.86023,2.3719914
 2026-12-31T03:40:45+00:00,2026-12-31T03:37:32+00:00,FR*V75*EPX15*04*4,Disponible,available,19 Rue Leblanc 75015 Paris,15e Arrondissement,48.83984,2.273328
 2026-12-31T03:40:45+00:00,2026-12-31T03:36:41+00:00,FR*V75*EPX11*06*6,Occupé (en charge),occupied,63 Boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.86023,2.3719914
+2026-12-31T03:45:37+00:00,2026-12-31T03:20:45+00:00,FR*V75*EPX19*04*3,Inconnu,unknown,60 Boulevard Sérurier 75019 Paris,19e Arrondissement,48.88101,2.3978
+2026-12-31T03:45:37+00:00,2026-12-31T03:20:10+00:00,FR*V75*EPX19*04*1,Inconnu,unknown,60 Boulevard Sérurier 75019 Paris,19e Arrondissement,48.88101,2.3978
+2026-12-31T03:45:37+00:00,2026-12-31T03:40:44+00:00,FR*V75*EPX11*06*3,Disponible,available,63 Boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.86023,2.3719914
+2026-12-31T03:45:37+00:00,2026-12-31T03:42:31+00:00,FR*V75*EPX08*16*3,Disponible,available,12 Avenue de Messine 75008 Paris,08e Arrondissement,48.87593,2.314194
+2026-12-31T03:45:37+00:00,2026-12-31T03:42:31+00:00,FR*V75*EPX09*03*3,En maintenance,out_of_service,28 Rue d'Aumale 75009 Paris,09e Arrondissement,48.878643,2.3347774
+2026-12-31T03:45:37+00:00,2026-12-31T03:20:10+00:00,FR*V75*EPX19*04*5,Inconnu,unknown,60 Boulevard Sérurier 75019 Paris,19e Arrondissement,48.88101,2.3978
+2026-12-31T03:45:37+00:00,2026-12-31T03:20:11+00:00,FR*V75*EPX19*04*2,Inconnu,unknown,60 Boulevard Sérurier 75019 Paris,19e Arrondissement,48.88101,2.3978
