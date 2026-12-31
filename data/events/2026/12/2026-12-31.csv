@@ -1,0 +1,14 @@
+collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arrondissement,lat,lon
+2026-12-31T00:00:34+00:00,2026-12-30T23:59:14+00:00,FR*V75*EPX15*27*4,Occupé (en charge),occupied,4 Rue Beaugrenelle 75015 Paris,15e Arrondissement,48.8479,2.2847
+2026-12-31T00:00:34+00:00,2026-12-30T23:58:46+00:00,FR*V75*EPX17*11*5,Occupé (en charge),occupied,210 Rue de Courcelles 75017 Paris,17e Arrondissement,48.8867,2.2955
+2026-12-31T00:00:34+00:00,2026-12-30T23:58:47+00:00,FR*V75*EPX11*17*3,Occupé (en charge),occupied,110 Boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.864063,2.3713984
+2026-12-31T00:00:34+00:00,2026-12-30T23:59:31+00:00,FR*V75*EPX13*21*5,Disponible,available,58 Avenue D'Ivry 75013 Paris,13e Arrondissement,48.824066,2.364308
+2026-12-31T00:00:34+00:00,2026-12-30T23:57:58+00:00,FR*V75*EPX07*05*4,Disponible,available,2 Rue Duroc 75007 Paris,07e Arrondissement,48.84828,2.315725
+2026-12-31T00:00:34+00:00,2026-12-30T23:56:17+00:00,FR*V75*EPX12*14*3,Occupé (en charge),occupied,7 boulevard de Picpus 75012 Paris,12e Arrondissement,48.840687,2.400428
+2026-12-31T00:00:34+00:00,2026-12-30T23:56:44+00:00,FR*V75*EPX11*55*5*1,Disponible,available,8 boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.85447,2.37017
+2026-12-31T00:00:34+00:00,2026-12-30T23:56:35+00:00,FR*V75*EPX16*30*6,Disponible,available,137 Rue de la Pompe 75016 Paris,16e Arrondissement,48.867313,2.280347
+2026-12-31T00:00:34+00:00,2026-12-30T23:59:45+00:00,FR*V75*EPX10*02*1,Disponible,available,2 Rue Sibour 75010 Paris,10e Arrondissement,48.875076,2.3587236
+2026-12-31T00:00:34+00:00,2026-12-30T23:55:31+00:00,FR*V75*EPX15*04*4,En maintenance,out_of_service,19 Rue Leblanc 75015 Paris,15e Arrondissement,48.83984,2.273328
+2026-12-31T00:00:34+00:00,2026-12-30T23:56:02+00:00,FR*V75*EPX06*47*2*1,Disponible,available,39 rue Notre-Dame des Champs 75006 Paris,06e Arrondissement,48.844933,2.3292086
+2026-12-31T00:00:34+00:00,2026-12-30T23:58:11+00:00,FR*V75*EPX15*15*3,Occupé (en charge),occupied,79 Rue de Lourmel 75015 Paris,15e Arrondissement,48.845108,2.287503
+2026-12-31T00:00:34+00:00,2026-12-30T23:58:40+00:00,FR*V75*EPX16*05*6,Occupé (en charge),occupied,112 Avenue de Versailles 75016 Paris,16e Arrondissement,48.843792,2.2698932
