@@ -258,3 +258,8 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-31T03:01:57+00:00,2026-12-31T02:18:39+00:00,FR*V75*EPX19*04*2,En maintenance,out_of_service,60 Boulevard Sérurier 75019 Paris,19e Arrondissement,48.88101,2.3978
 2026-12-31T03:01:57+00:00,2026-12-31T02:40:12+00:00,FR*V75*E9007*04*3,Inconnu,unknown,35 Rue du Bac 75007 Paris,07e Arrondissement,48.857124,2.327753
 2026-12-31T03:01:57+00:00,2026-12-31T02:40:12+00:00,FR*V75*E9007*04*2,Inconnu,unknown,35 Rue du Bac 75007 Paris,07e Arrondissement,48.857124,2.327753
+2026-12-31T03:06:49+00:00,2026-12-31T03:02:54+00:00,FR*V75*EPX18*12*1,En maintenance,out_of_service,120 Rue Ordener 75018 Paris,18e Arrondissement,48.893276,2.3395
+2026-12-31T03:06:49+00:00,2026-12-31T03:03:27+00:00,FR*V75*EPX16*18*4,Occupé (en charge),occupied,157 Boulevard Murat 75016 Paris,16e Arrondissement,48.8379,2.2628
+2026-12-31T03:06:49+00:00,2026-12-31T03:04:40+00:00,FR*V75*EPX13*18*4,Disponible,available,143 boulevard Vincent Auriol 75013 Paris,13e Arrondissement,48.832825,2.36241
+2026-12-31T03:06:49+00:00,2026-12-31T03:03:15+00:00,FR*V75*EPX11*06*2,En maintenance,out_of_service,63 Boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.86023,2.3719914
+2026-12-31T03:06:49+00:00,2026-12-31T03:03:54+00:00,FR*V75*EPX08*07*6,Occupé (en charge),occupied,73 Rue de Rome 75008 Paris,08e Arrondissement,48.881832,2.32056
