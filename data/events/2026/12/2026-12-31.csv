@@ -249,3 +249,5 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-31T02:52:12+00:00,2026-12-31T02:48:45+00:00,FR*V75*EPX13*02*7,Disponible,available,131 Rue de Chevaleret 75013 Paris,13e Arrondissement,48.83186,2.372548
 2026-12-31T02:52:12+00:00,2026-12-31T02:51:17+00:00,FR*V75*EPX15*24*2,Occupé (en charge),occupied,139 Boulevard de Grenelle 75015 Paris,15e Arrondissement,48.8483,2.301
 2026-12-31T02:52:12+00:00,2026-12-31T02:51:11+00:00,FR*V75*EPX15*27*1,Disponible,available,4 Rue Beaugrenelle 75015 Paris,15e Arrondissement,48.8479,2.2847
+2026-12-31T02:57:05+00:00,2026-12-31T02:56:05+00:00,FR*V75*EPX02*08*5,En maintenance,out_of_service,19 Rue Dalayrac 75002 Paris,Paris centre,48.86818,2.335097
+2026-12-31T02:57:05+00:00,2026-12-31T02:54:17+00:00,FR*V75*EPX08*07*6,En maintenance,out_of_service,73 Rue de Rome 75008 Paris,08e Arrondissement,48.881832,2.32056
