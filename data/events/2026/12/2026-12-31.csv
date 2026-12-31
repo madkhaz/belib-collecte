@@ -373,3 +373,8 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-31T04:33:39+00:00,2026-12-31T04:14:13+00:00,FR*V75*EPX17*17*4,Occupé (en charge),occupied,50 Boulevard Pereire 75017 Paris,17e Arrondissement,48.887695,2.3050365
 2026-12-31T04:33:39+00:00,2026-12-31T04:29:22+00:00,FR*V75*EPX11*06*6,En maintenance,out_of_service,63 Boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.86023,2.3719914
 2026-12-31T04:33:39+00:00,2026-12-31T04:16:12+00:00,FR*V75*E9007*04*2,Occupé (en charge),occupied,35 Rue du Bac 75007 Paris,07e Arrondissement,48.857124,2.327753
+2026-12-31T04:38:31+00:00,2026-12-31T04:37:18+00:00,FR*V75*EPX03*02*1,Disponible,available,17 Place de la République 75003 Paris,Paris centre,48.86745,2.3630073
+2026-12-31T04:38:31+00:00,2026-12-31T04:35:01+00:00,FR*V75*EPX15*12*6,Occupé (en charge),occupied,44 Rue Paul Barruel 75015 Paris,15e Arrondissement,48.837364,2.3059905
+2026-12-31T04:38:31+00:00,2026-12-31T04:35:33+00:00,FR*V75*EPX09*02*3,En maintenance,out_of_service,21 Rue de Chateaudun 75009 Paris,09e Arrondissement,48.87592,2.3382897
+2026-12-31T04:38:31+00:00,2026-12-31T04:34:50+00:00,FR*V75*EPX16*14*2,Disponible,available,42 bis Avenue Georges Mandel 75016 Paris,16e Arrondissement,48.864,2.2806
+2026-12-31T04:38:31+00:00,2026-12-31T04:35:16+00:00,FR*V75*EPX07*50*4*1,Disponible,available,15 Av.Emile Deschanel 75007 Paris,07e Arrondissement,48.855835,2.3022223
