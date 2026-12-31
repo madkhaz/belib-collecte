@@ -334,3 +334,11 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-31T04:00:14+00:00,2026-12-31T03:58:35+00:00,FR*V75*EPX11*06*6,En maintenance,out_of_service,63 Boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.86023,2.3719914
 2026-12-31T04:00:14+00:00,2026-12-31T03:55:33+00:00,FR*V75*EPX16*14*2,Disponible,available,42 bis Avenue Georges Mandel 75016 Paris,16e Arrondissement,48.864,2.2806
 2026-12-31T04:00:14+00:00,2026-12-31T03:55:50+00:00,FR*V75*EPX14*12*5,Disponible,available,145 Rue Raymond Losserand 75014 Paris,14e Arrondissement,48.83126,2.313088
+2026-12-31T04:05:07+00:00,2026-12-31T04:04:11+00:00,FR*V75*EPX16*33*4,Disponible,available,55 Rue Cortambert 75016 Paris,16e Arrondissement,48.860096,2.2781284
+2026-12-31T04:05:07+00:00,2026-12-31T04:00:46+00:00,FR*V75*EPX14*05*5,Occupé (en charge),occupied,1 Rue Boulard 75014 Paris,14e Arrondissement,48.834854,2.3297832
+2026-12-31T04:05:07+00:00,2026-12-31T04:01:53+00:00,FR*V75*EPX15*29*1,En maintenance,out_of_service,78 Avenue de Suffren 75015 Paris,15e Arrondissement,48.851833,2.2997985
+2026-12-31T04:05:07+00:00,2026-12-31T03:59:14+00:00,FR*V75*EPX13*27*1,Disponible,available,189 Rue Tolbiac 75013 Paris,13e Arrondissement,48.82583,2.35127
+2026-12-31T04:05:07+00:00,2026-12-31T04:03:39+00:00,FR*V75*EPX11*06*2,En maintenance,out_of_service,63 Boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.86023,2.3719914
+2026-12-31T04:05:07+00:00,2026-12-31T03:59:41+00:00,FR*V75*EPX17*05*5,Disponible,available,66 Rue de la Jonquière 75017 Paris,17e Arrondissement,48.894165,2.3211582
+2026-12-31T04:05:07+00:00,2026-12-31T04:01:06+00:00,FR*V75*EPX11*06*4,En maintenance,out_of_service,63 Boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.86023,2.3719914
+2026-12-31T04:05:07+00:00,2026-12-31T04:04:04+00:00,FR*V75*EPX11*06*6,Occupé (en charge),occupied,63 Boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.86023,2.3719914
