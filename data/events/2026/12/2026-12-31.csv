@@ -122,3 +122,11 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-31T01:00:43+00:00,2026-12-31T00:57:57+00:00,FR*V75*EPX16*20*3,Occupé (en charge),occupied,70 Avenue Henri Martin 75016 Paris,16e Arrondissement,48.8646,2.2754
 2026-12-31T01:00:43+00:00,2026-12-31T00:55:26+00:00,FR*V75*EPX12*06*6,Disponible,available,94 Avenue de Saint-Mandé 75012 Paris,12e Arrondissement,48.8444,2.407044
 2026-12-31T01:00:43+00:00,2026-12-31T00:58:36+00:00,FR*V75*EPX14*12*2,Disponible,available,145 Rue Raymond Losserand 75014 Paris,14e Arrondissement,48.83126,2.313088
+2026-12-31T01:05:35+00:00,2026-12-31T01:00:10+00:00,FR*V75*EPX20*15*4,Disponible,available,356 Rue des Pyrénées 75020 Paris,20e Arrondissement,48.87387,2.3864658
+2026-12-31T01:05:35+00:00,2026-12-31T01:00:42+00:00,FR*V75*EPX06*02*6,Occupé (en charge),occupied,8 Rue Danton 75006 Paris,06e Arrondissement,48.85262,2.342107
+2026-12-31T01:05:35+00:00,2026-12-31T01:03:07+00:00,FR*V75*EPX15*32*5,Disponible,available,15 Rue Olier 75015 Paris,15e Arrondissement,48.835197,2.2914295
+2026-12-31T01:05:35+00:00,2026-12-31T01:04:31+00:00,FR*V75*EPX16*16*3,Disponible,available,1 Avenue Georges Mandel 75016 Paris,16e Arrondissement,48.863,2.2858
+2026-12-31T01:05:35+00:00,2026-12-31T01:02:45+00:00,FR*V75*EPX11*55*4*1,Disponible,available,8 boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.85447,2.37017
+2026-12-31T01:05:35+00:00,2026-12-31T01:04:10+00:00,FR*V75*EPX15*14*2,Disponible,available,95 Rue des Morillons 75015 Paris,15e Arrondissement,48.831997,2.3048475
+2026-12-31T01:05:35+00:00,2026-12-31T01:00:39+00:00,FR*V75*EPX16*14*2,Disponible,available,42 bis Avenue Georges Mandel 75016 Paris,16e Arrondissement,48.864,2.2806
+2026-12-31T01:05:35+00:00,2026-12-31T01:04:42+00:00,FR*V75*EPX16*24*6,Occupé (en charge),occupied,51 Avenue Raymond Poincaré 75016 Paris,16e Arrondissement,48.86697,2.2858796
