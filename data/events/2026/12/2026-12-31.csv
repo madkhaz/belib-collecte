@@ -113,3 +113,12 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-31T00:55:50+00:00,2026-12-31T00:54:17+00:00,FR*V75*EPX16*18*6,Disponible,available,157 Boulevard Murat 75016 Paris,16e Arrondissement,48.8379,2.2628
 2026-12-31T00:55:50+00:00,2026-12-31T00:52:45+00:00,FR*V75*EPX09*06*1,En maintenance,out_of_service,13 Rue du conservatoire 75009 Paris,09e Arrondissement,48.87359,2.3466527
 2026-12-31T00:55:50+00:00,2026-12-31T00:50:40+00:00,FR*V75*EPX15*17*6,Occupé (en charge),occupied,112 Avenue de Suffren 75015 Paris,15e Arrondissement,48.848923,2.3045475
+2026-12-31T01:00:43+00:00,2026-12-31T00:58:38+00:00,FR*V75*EPX11*11*2,Occupé (en charge),occupied,27 Rue Faidherbe 75011 Paris,11e Arrondissement,48.852573,2.3830369
+2026-12-31T01:00:43+00:00,2026-12-31T00:55:45+00:00,FR*V75*EPX12*07*6,Disponible,available,20 Boulevard de la Bastille 75012 Paris,12e Arrondissement,48.84837,2.367915
+2026-12-31T01:00:43+00:00,2026-12-31T00:58:01+00:00,FR*V75*EPX17*16*4,Occupé (en charge),occupied,47 Rue Navier 75017 Paris,17e Arrondissement,48.895756,2.3242009
+2026-12-31T01:00:43+00:00,2026-12-31T00:58:47+00:00,FR*V75*EPX16*08*3,Disponible,available,14 Avenue Théophile Gauthier 75016 Paris,16e Arrondissement,48.850754,2.2739246
+2026-12-31T01:00:43+00:00,2026-12-31T00:59:01+00:00,FR*V75*EPX20*15*4,En maintenance,out_of_service,356 Rue des Pyrénées 75020 Paris,20e Arrondissement,48.87387,2.3864658
+2026-12-31T01:00:43+00:00,2026-12-31T00:58:55+00:00,FR*V75*EPX06*02*6,En maintenance,out_of_service,8 Rue Danton 75006 Paris,06e Arrondissement,48.85262,2.342107
+2026-12-31T01:00:43+00:00,2026-12-31T00:57:57+00:00,FR*V75*EPX16*20*3,Occupé (en charge),occupied,70 Avenue Henri Martin 75016 Paris,16e Arrondissement,48.8646,2.2754
+2026-12-31T01:00:43+00:00,2026-12-31T00:55:26+00:00,FR*V75*EPX12*06*6,Disponible,available,94 Avenue de Saint-Mandé 75012 Paris,12e Arrondissement,48.8444,2.407044
+2026-12-31T01:00:43+00:00,2026-12-31T00:58:36+00:00,FR*V75*EPX14*12*2,Disponible,available,145 Rue Raymond Losserand 75014 Paris,14e Arrondissement,48.83126,2.313088
