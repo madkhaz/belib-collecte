@@ -19,3 +19,4 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-31T00:05:27+00:00,2026-12-31T00:02:15+00:00,FR*V75*EPX17*20*2,Disponible,available,28 Avenue Carnot 75017 Paris,17e Arrondissement,48.87683,2.2928
 2026-12-31T00:05:27+00:00,2026-12-31T00:02:24+00:00,FR*V75*EPX08*11*3,En maintenance,out_of_service,37 Rue la Boétie 75008 Paris,08e Arrondissement,48.8737,2.314663
 2026-12-31T00:05:27+00:00,2026-12-31T00:03:32+00:00,FR*V75*EPX09*06*1,En maintenance,out_of_service,13 Rue du conservatoire 75009 Paris,09e Arrondissement,48.87359,2.3466527
+2026-12-31T00:05:44+00:00,2026-12-31T00:05:12+00:00,FR*V75*EPX11*17*3,Disponible,available,110 Boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.864063,2.3713984
