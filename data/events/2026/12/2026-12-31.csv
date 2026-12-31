@@ -587,3 +587,10 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-31T06:04:57+00:00,2026-12-31T06:03:53+00:00,FR*V75*EPX17*04*1,Disponible,available,6 Avenue de la Porte Pouchet 75017 Paris,17e Arrondissement,48.897976,2.323452
 2026-12-31T06:04:57+00:00,2026-12-31T06:03:51+00:00,FR*V75*EPX17*04*2,Disponible,available,6 Avenue de la Porte Pouchet 75017 Paris,17e Arrondissement,48.897976,2.323452
 2026-12-31T06:04:57+00:00,2026-12-31T06:03:20+00:00,FR*V75*EPX11*06*4,Disponible,available,63 Boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.86023,2.3719914
+2026-12-31T06:09:49+00:00,2026-12-31T06:04:55+00:00,FR*V75*E9011*03*3,En maintenance,out_of_service,26 Rue Léon Frot 75011 Paris,11e Arrondissement,48.854664,2.387548
+2026-12-31T06:09:49+00:00,2026-12-31T06:06:17+00:00,FR*V75*EPX17*22*1,Disponible,available,28 Avenue de Niel 75017 Paris,17e Arrondissement,48.88103,2.2956283
+2026-12-31T06:09:49+00:00,2026-12-31T06:05:05+00:00,FR*V75*EPX20*10*1,En maintenance,out_of_service,2 Rue des Couronnes 75020 Paris,20e Arrondissement,48.8692,2.3809
+2026-12-31T06:09:49+00:00,2026-12-31T06:06:48+00:00,FR*V75*EPX06*02*4,Occupé (en charge),occupied,8 Rue Danton 75006 Paris,06e Arrondissement,48.85262,2.342107
+2026-12-31T06:09:49+00:00,2026-12-31T06:07:09+00:00,FR*V75*EPX13*21*1,Occupé (en charge),occupied,58 Avenue D'Ivry 75013 Paris,13e Arrondissement,48.824066,2.364308
+2026-12-31T06:09:49+00:00,2026-12-31T06:07:35+00:00,FR*V75*EPX12*14*7,Occupé (en charge),occupied,7 boulevard de Picpus 75012 Paris,12e Arrondissement,48.840687,2.400428
+2026-12-31T06:09:49+00:00,2026-12-31T06:06:39+00:00,FR*V75*EPX06*07*3,Occupé (en charge),occupied,38 Rue du Four 75006 Paris,06e Arrondissement,48.85245,2.3314662
