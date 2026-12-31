@@ -387,3 +387,11 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-31T04:43:24+00:00,2026-12-31T04:40:38+00:00,FR*V75*EPX13*02*7,En maintenance,out_of_service,131 Rue de Chevaleret 75013 Paris,13e Arrondissement,48.83186,2.372548
 2026-12-31T04:43:24+00:00,2026-12-31T04:41:23+00:00,FR*V75*EPX09*02*3,Occupé (en charge),occupied,21 Rue de Chateaudun 75009 Paris,09e Arrondissement,48.87592,2.3382897
 2026-12-31T04:43:24+00:00,2026-12-31T04:39:27+00:00,FR*V75*EPX18*13*2,Disponible,available,62 Rue Ramey 75018 Paris,18e Arrondissement,48.891644,2.344978
+2026-12-31T04:48:16+00:00,2026-12-31T04:47:59+00:00,FR*V75*EPX14*05*3,Disponible,available,1 Rue Boulard 75014 Paris,14e Arrondissement,48.834854,2.3297832
+2026-12-31T04:48:16+00:00,2026-12-31T04:46:17+00:00,FR*V75*EPX03*02*1,En maintenance,out_of_service,17 Place de la République 75003 Paris,Paris centre,48.86745,2.3630073
+2026-12-31T04:48:16+00:00,2026-12-31T04:43:31+00:00,FR*V75*EPX16*32*4,Disponible,available,5 Rue du Lieutenant-Colonel Déport 75016 Paris,16e Arrondissement,48.83897,2.255749
+2026-12-31T04:48:16+00:00,2026-12-31T04:46:25+00:00,FR*V75*EPX06*02*4,En maintenance,out_of_service,8 Rue Danton 75006 Paris,06e Arrondissement,48.85262,2.342107
+2026-12-31T04:48:16+00:00,2026-12-31T04:46:45+00:00,FR*V75*EPX11*06*3,En maintenance,out_of_service,63 Boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.86023,2.3719914
+2026-12-31T04:48:16+00:00,2026-12-31T04:47:54+00:00,FR*V75*EPX13*01*1,En maintenance,out_of_service,77 Rue Nationale 75013 Paris,13e Arrondissement,48.826855,2.3665764
+2026-12-31T04:48:16+00:00,2026-12-31T04:47:12+00:00,FR*V75*EPX04*04*1,Disponible,available,9 Boulevard Bourdon 75004 Paris,Paris centre,48.848423,2.366004
+2026-12-31T04:48:16+00:00,2026-12-31T04:44:51+00:00,FR*V75*EPX16*14*2,En maintenance,out_of_service,42 bis Avenue Georges Mandel 75016 Paris,16e Arrondissement,48.864,2.2806
