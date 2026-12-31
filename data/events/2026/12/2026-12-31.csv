@@ -20,3 +20,13 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-31T00:05:27+00:00,2026-12-31T00:02:24+00:00,FR*V75*EPX08*11*3,En maintenance,out_of_service,37 Rue la Boétie 75008 Paris,08e Arrondissement,48.8737,2.314663
 2026-12-31T00:05:27+00:00,2026-12-31T00:03:32+00:00,FR*V75*EPX09*06*1,En maintenance,out_of_service,13 Rue du conservatoire 75009 Paris,09e Arrondissement,48.87359,2.3466527
 2026-12-31T00:05:44+00:00,2026-12-31T00:05:12+00:00,FR*V75*EPX11*17*3,Disponible,available,110 Boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.864063,2.3713984
+2026-12-31T00:10:36+00:00,2026-12-31T00:06:41+00:00,FR*V75*EPX10*09*5,Disponible,available,55 boulevard de la Villette 75010 Paris,10e Arrondissement,48.87565,2.372715
+2026-12-31T00:10:36+00:00,2026-12-31T00:05:41+00:00,FR*V75*EPX10*03*3,Disponible,available,11 Avenue Richerand 75010 Paris,10e Arrondissement,48.87237,2.366288
+2026-12-31T00:10:36+00:00,2026-12-31T00:08:08+00:00,FR*V75*EPX20*13*4,Occupé (en charge),occupied,5 Rue Frédéric Loliée 75020 Paris,20e Arrondissement,48.8495,2.4062
+2026-12-31T00:10:36+00:00,2026-12-31T00:08:28+00:00,FR*V75*EPX02*01*4,Occupé (en charge),occupied,21 Rue Notre-Dame des Victoires 75002 Paris,Paris centre,48.869698,2.3423247
+2026-12-31T00:10:36+00:00,2026-12-31T00:09:43+00:00,FR*V75*EPX13*11*2,Disponible,available,24 Rue des Frigos 75013 Paris,13e Arrondissement,48.83171,2.379246
+2026-12-31T00:10:36+00:00,2026-12-31T00:05:49+00:00,FR*V75*EPX16*23*1,Disponible,available,18 Avenue Victor Hugo 75016 Paris,16e Arrondissement,48.87244,2.2915578
+2026-12-31T00:10:36+00:00,2026-12-31T00:09:31+00:00,FR*V75*EPX16*42*4*1,Disponible,available,5-7 Boulevard Murat 75016 Paris,16e Arrondissement,48.847607,2.2590032
+2026-12-31T00:10:36+00:00,2026-12-31T00:09:42+00:00,FR*V75*EPX15*06*2,Occupé (en charge),occupied,11 Rue Gerbert 75015 Paris,15e Arrondissement,48.839577,2.2986453
+2026-12-31T00:10:36+00:00,2026-12-31T00:05:45+00:00,FR*V75*EPX16*14*2,Disponible,available,42 bis Avenue Georges Mandel 75016 Paris,16e Arrondissement,48.864,2.2806
+2026-12-31T00:10:36+00:00,2026-12-31T00:08:54+00:00,FR*V75*EPX19*11*3,Disponible,available,82 Rue de Crimée 75019 Paris,19e Arrondissement,48.8824,2.3866
