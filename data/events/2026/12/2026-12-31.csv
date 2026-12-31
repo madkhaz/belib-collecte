@@ -146,3 +146,8 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-31T01:15:21+00:00,2026-12-31T01:11:16+00:00,FR*V75*EPX09*08*2,Disponible,available,31 boulevard Rochechouart 75009 Paris,09e Arrondissement,48.882973,2.345487
 2026-12-31T01:15:21+00:00,2026-12-31T01:14:05+00:00,FR*V75*EPX15*04*4,En maintenance,out_of_service,19 Rue Leblanc 75015 Paris,15e Arrondissement,48.83984,2.273328
 2026-12-31T01:15:21+00:00,2026-12-31T01:10:59+00:00,FR*V75*EPX19*13*6,Occupé (en charge),occupied,159 Rue Manin 75019 Paris,19e Arrondissement,48.886097,2.3936
+2026-12-31T01:20:14+00:00,2026-12-31T01:16:51+00:00,FR*V75*EPX17*20*5,Occupé (en charge),occupied,28 Avenue Carnot 75017 Paris,17e Arrondissement,48.87683,2.2928
+2026-12-31T01:20:14+00:00,2026-12-31T01:15:13+00:00,FR*V75*EPX19*03*6,Occupé (en charge),occupied,1 Rue Jacques Duchesne 75019 Paris,19e Arrondissement,48.898933,2.3740363
+2026-12-31T01:20:14+00:00,2026-12-31T01:15:54+00:00,FR*V75*EPX18*18*3,Disponible,available,65 Rue Ordener 75018 Paris,18e Arrondissement,48.891403,2.3505678
+2026-12-31T01:20:14+00:00,2026-12-31T01:17:20+00:00,FR*V75*EPX16*27*2,Occupé (en charge),occupied,180 Avenue Victor Hugo 75016 Paris,16e Arrondissement,48.865818,2.2762194
+2026-12-31T01:20:14+00:00,2026-12-31T01:15:40+00:00,FR*V75*EPX16*14*2,En maintenance,out_of_service,42 bis Avenue Georges Mandel 75016 Paris,16e Arrondissement,48.864,2.2806
