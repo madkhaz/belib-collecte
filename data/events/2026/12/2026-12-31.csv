@@ -6373,3 +6373,16 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-31T21:13:06+00:00,2026-12-31T21:12:01+00:00,FR*V75*EPX05*08*4,Disponible,available,66 Rue Gay-Lussac 75005 Paris,05e Arrondissement,48.842007,2.3430684
 2026-12-31T21:13:06+00:00,2026-12-31T21:08:00+00:00,FR*V75*EPX11*06*6,Disponible,available,63 Boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.86023,2.3719914
 2026-12-31T21:13:06+00:00,2026-12-31T21:11:16+00:00,FR*V75*EPX13*22*2,Occupé (en charge),occupied,67 Avenue Edisson 75013 PARIS,13e Arrondissement,48.829895,2.3587494
+2026-12-31T21:17:58+00:00,2026-12-31T21:15:29+00:00,FR*V75*EPX07*15*3,Disponible,available,21 Boulevard des Invalides 75007 Paris,07e Arrondissement,48.85582,2.3152447
+2026-12-31T21:17:58+00:00,2026-12-31T21:13:42+00:00,FR*V75*EPX05*08*3,Disponible,available,66 Rue Gay-Lussac 75005 Paris,05e Arrondissement,48.842007,2.3430684
+2026-12-31T21:17:58+00:00,2026-12-31T21:15:17+00:00,FR*V75*EPX17*02*2,Disponible,available,12 Place du Général Koënig 75017 Paris,17e Arrondissement,48.88112,2.284095
+2026-12-31T21:17:58+00:00,2026-12-31T21:13:59+00:00,FR*V75*EPX16*30*5,Disponible,available,137 Rue de la Pompe 75016 Paris,16e Arrondissement,48.867313,2.280347
+2026-12-31T21:17:58+00:00,2026-12-31T21:14:23+00:00,FR*V75*EPX04*04*6,Occupé (en charge),occupied,9 Boulevard Bourdon 75004 Paris,Paris centre,48.848423,2.366004
+2026-12-31T21:17:58+00:00,2026-12-31T21:13:25+00:00,FR*V75*EPX11*06*2,Disponible,available,63 Boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.86023,2.3719914
+2026-12-31T21:17:58+00:00,2026-12-31T21:13:35+00:00,FR*V75*EPX13*20*3,Disponible,available,10 Rue du Docteur Leray 75013 Paris,13e Arrondissement,48.82325,2.354296
+2026-12-31T21:17:58+00:00,2026-12-31T21:14:18+00:00,FR*V75*EPX16*01*1,Occupé (en charge),occupied,16 Rue Molitor 75016 Paris,16e Arrondissement,48.845284,2.2640333
+2026-12-31T21:17:58+00:00,2026-12-31T21:14:04+00:00,FR*V75*EPX11*02*2,Occupé (en charge),occupied,162 Rue de la Roquette 75011 Paris,11e Arrondissement,48.858604,2.384125
+2026-12-31T21:17:58+00:00,2026-12-31T21:14:56+00:00,FR*V75*EPX17*06*5,Occupé (en charge),occupied,1 Rue Navier 75017 Paris,18e Arrondissement,48.8955,2.3283
+2026-12-31T21:17:58+00:00,2026-12-31T21:13:33+00:00,FR*V75*EPX16*42*4*1,Disponible,available,5-7 Boulevard Murat 75016 Paris,16e Arrondissement,48.847607,2.2590032
+2026-12-31T21:17:58+00:00,2026-12-31T21:15:41+00:00,FR*V75*EPX04*04*2,Occupé (en charge),occupied,9 Boulevard Bourdon 75004 Paris,Paris centre,48.848423,2.366004
+2026-12-31T21:17:58+00:00,2026-12-31T21:13:21+00:00,FR*V75*EPX17*02*6,Disponible,available,12 Place du Général Koënig 75017 Paris,17e Arrondissement,48.88112,2.284095
