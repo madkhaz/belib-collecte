@@ -157,3 +157,8 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2026-12-31T01:25:06+00:00,2026-12-31T01:23:32+00:00,FR*V75*E9016*03*3,Occupé (en charge),occupied,101 Avenue Henri Martin 75016 Paris,16e Arrondissement,48.8636,2.27153
 2026-12-31T01:25:06+00:00,2026-12-31T01:24:09+00:00,FR*V75*EPX15*04*4,Disponible,available,19 Rue Leblanc 75015 Paris,15e Arrondissement,48.83984,2.273328
 2026-12-31T01:25:06+00:00,2026-12-31T01:22:31+00:00,FR*V75*EPX15*14*2,Occupé (en charge),occupied,95 Rue des Morillons 75015 Paris,15e Arrondissement,48.831997,2.3048475
+2026-12-31T01:29:59+00:00,2026-12-31T01:24:43+00:00,FR*V75*E9016*03*3,Disponible,available,101 Avenue Henri Martin 75016 Paris,16e Arrondissement,48.8636,2.27153
+2026-12-31T01:29:59+00:00,2026-12-31T01:26:58+00:00,FR*V75*EPX06*02*6,Occupé (en charge),occupied,8 Rue Danton 75006 Paris,06e Arrondissement,48.85262,2.342107
+2026-12-31T01:29:59+00:00,2026-12-31T01:28:37+00:00,FR*V75*EPX11*09*4,Occupé (en charge),occupied,2 Avenue de Taillebourg 75011 Paris,11e Arrondissement,48.84948,2.397761
+2026-12-31T01:29:59+00:00,2026-12-31T01:25:55+00:00,FR*V75*EPX16*33*3,Occupé (en charge),occupied,55 Rue Cortambert 75016 Paris,16e Arrondissement,48.860096,2.2781284
+2026-12-31T01:29:59+00:00,2026-12-31T01:25:56+00:00,FR*V75*EPX02*08*5,Occupé (en charge),occupied,19 Rue Dalayrac 75002 Paris,Paris centre,48.86818,2.335097
