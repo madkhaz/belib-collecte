@@ -1771,3 +1771,25 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2027-01-01T17:51:34+00:00,2027-01-01T17:44:56+00:00,FR*V75*EPX12*19*2,Disponible,available,7 rue Abel 75012 PARIS,12e Arrondissement,48.846645,2.3747718
 2027-01-01T17:51:34+00:00,2027-01-01T17:49:05+00:00,FR*V75*EPX11*07*2,Disponible,available,2 Rue du Commandant Lamy 75011 Paris,11e Arrondissement,48.85579,2.374203
 2027-01-01T17:51:34+00:00,2027-01-01T17:49:55+00:00,FR*V75*EPX12*20*4,Disponible,available,88 Rue de Bercy 75012 Paris,12e Arrondissement,48.838615,2.3818836
+2027-01-01T17:56:27+00:00,2027-01-01T17:51:40+00:00,FR*V75*EPX15*03*4,Disponible,available,21 Rue Miollis 75015 Paris,15e Arrondissement,48.845806,2.3038075
+2027-01-01T17:56:27+00:00,2027-01-01T17:51:25+00:00,FR*V75*EPX17*02*2,Occupé (en charge),occupied,12 Place du Général Koënig 75017 Paris,17e Arrondissement,48.88112,2.284095
+2027-01-01T17:56:27+00:00,2027-01-01T17:51:47+00:00,FR*V75*EPX10*13*2,Occupé (en charge),occupied,64 Rue du Faubourg Poissonnière 75010 Paris,10e Arrondissement,48.87517,2.348162
+2027-01-01T17:56:27+00:00,2027-01-01T17:53:46+00:00,FR*V75*EPX07*05*5,Disponible,available,2 Rue Duroc 75007 Paris,07e Arrondissement,48.84828,2.315725
+2027-01-01T17:56:27+00:00,2027-01-01T17:53:44+00:00,FR*V75*E9015*02*1,Disponible,available,16/18 Avenue du Maine 75015 Paris,15e Arrondissement,48.843754,2.320272
+2027-01-01T17:56:27+00:00,2027-01-01T17:51:39+00:00,FR*V75*E9015*06*3,Occupé (en charge),occupied,55 Rue Desnouettes 75015 Paris,15e Arrondissement,48.83571,2.286912
+2027-01-01T17:56:27+00:00,2027-01-01T17:51:23+00:00,FR*V75*EPX16*24*2,Occupé (en charge),occupied,51 Avenue Raymond Poincaré 75016 Paris,16e Arrondissement,48.86697,2.2858796
+2027-01-01T17:56:27+00:00,2027-01-01T17:51:10+00:00,FR*V75*EPX12*07*1,Disponible,available,20 Boulevard de la Bastille 75012 Paris,12e Arrondissement,48.84837,2.367915
+2027-01-01T17:56:27+00:00,2027-01-01T17:52:17+00:00,FR*V75*EPX19*05*5,Disponible,available,126 Rue d'Aubervilliers 75019 Paris,19e Arrondissement,48.8917,2.3691
+2027-01-01T17:56:27+00:00,2027-01-01T17:52:07+00:00,FR*V75*EPX11*01*7,Occupé (en charge),occupied,155 Avenue Ledru Rollin 75011 Paris,11e Arrondissement,48.855328,2.378338
+2027-01-01T17:56:27+00:00,2027-01-01T17:52:48+00:00,FR*V75*EPX07*05*6,Occupé (en charge),occupied,2 Rue Duroc 75007 Paris,07e Arrondissement,48.84828,2.315725
+2027-01-01T17:56:27+00:00,2027-01-01T17:53:30+00:00,FR*V75*EPX15*12*1,Occupé (en charge),occupied,44 Rue Paul Barruel 75015 Paris,15e Arrondissement,48.837364,2.3059905
+2027-01-01T17:56:27+00:00,2027-01-01T17:54:46+00:00,FR*V75*EPX20*03*1,Occupé (en charge),occupied,14 Rue Sorbier 75020 Paris,20e Arrondissement,48.86732,2.3906963
+2027-01-01T17:56:27+00:00,2027-01-01T17:53:32+00:00,FR*V75*EPX15*14*6,Occupé (en charge),occupied,95 Rue des Morillons 75015 Paris,15e Arrondissement,48.831997,2.3048475
+2027-01-01T17:56:27+00:00,2027-01-01T17:52:16+00:00,FR*V75*EPX05*01*4,Occupé (en charge),occupied,21 Quai de la Tournelle 75005 Paris,05e Arrondissement,48.850033,2.354431
+2027-01-01T17:56:27+00:00,2027-01-01T17:53:36+00:00,FR*V75*E9007*06*3,En maintenance,out_of_service,2 Rue Pérignon 75007 Paris,07e Arrondissement,48.84793,2.309952
+2027-01-01T17:56:27+00:00,2027-01-01T17:50:01+00:00,FR*V75*EPX17*11*6,Disponible,available,210 Rue de Courcelles 75017 Paris,17e Arrondissement,48.8867,2.2955
+2027-01-01T17:56:27+00:00,2027-01-01T17:50:16+00:00,FR*V75*E9015*06*1,Disponible,available,55 Rue Desnouettes 75015 Paris,15e Arrondissement,48.83571,2.286912
+2027-01-01T17:56:27+00:00,2027-01-01T17:50:25+00:00,FR*V75*EPX19*15*6,Occupé (en charge),occupied,10 Avenue de la Porte d'Aubervilliers 75019 Paris,19e Arrondissement,48.899334,2.371162
+2027-01-01T17:56:27+00:00,2027-01-01T17:50:30+00:00,FR*V75*EPX01*02*4,Disponible,available,62 Jean-Jacques Rousseau 75001 Paris,Paris centre,48.86409,2.3437343
+2027-01-01T17:56:27+00:00,2027-01-01T17:53:22+00:00,FR*V75*EPX09*06*1,En maintenance,out_of_service,13 Rue du conservatoire 75009 Paris,09e Arrondissement,48.87359,2.3466527
+2027-01-01T17:56:27+00:00,2027-01-01T17:54:46+00:00,FR*V75*EPX10*01*4,Occupé (en charge),occupied,1 Rue Pierre Chausson 75010 Paris,10e Arrondissement,48.87026,2.3600461
