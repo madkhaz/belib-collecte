@@ -560,3 +560,19 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2027-01-01T01:52:56+00:00,2027-01-01T01:32:58+00:00,FR*V75*EPX09*03*1,Occupé (en charge),occupied,28 Rue d'Aumale 75009 Paris,09e Arrondissement,48.878643,2.3347774
 2027-01-01T01:52:56+00:00,2027-01-01T01:46:37+00:00,FR*V75*EPX19*11*3,En maintenance,out_of_service,82 Rue de Crimée 75019 Paris,19e Arrondissement,48.8824,2.3866
 2027-01-01T01:52:56+00:00,2027-01-01T01:48:24+00:00,FR*V75*EPX07*12*6,Disponible,available,6 place du Président Mithouard 75007 Paris,07e Arrondissement,48.851284,2.312916
+2027-01-01T01:57:49+00:00,2027-01-01T01:52:56+00:00,FR*V75*EPX04*09*5,Disponible,available,2 Rue Neuve Saint-Pierre 75004 Paris,Paris centre,48.853573,2.363958
+2027-01-01T01:57:49+00:00,2027-01-01T01:53:26+00:00,FR*V75*EPX06*03*2,Occupé (en charge),occupied,2 Rue Mayet 75006 Paris,06e Arrondissement,48.84737,2.3182092
+2027-01-01T01:57:49+00:00,2027-01-01T01:53:42+00:00,FR*V75*EPX11*55*2*1,Occupé (en charge),occupied,8 boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.85447,2.37017
+2027-01-01T01:57:49+00:00,2027-01-01T01:54:24+00:00,FR*V75*EPX09*11*6,Occupé (en charge),occupied,12 Rue Milton 75009 Paris,09e Arrondissement,48.87772,2.3409176
+2027-01-01T01:57:49+00:00,2027-01-01T01:53:32+00:00,FR*V75*EPX15*09*3,Occupé (en charge),occupied,74 Rue Vasco de Gama 75015 Paris,15e Arrondissement,48.835426,2.2851648
+2027-01-01T01:57:49+00:00,2027-01-01T01:55:36+00:00,FR*V75*EPX19*10*1,Disponible,available,8 Rue de Crimée 75019 Paris,19e Arrondissement,48.8777,2.3916
+2027-01-01T01:57:49+00:00,2027-01-01T01:56:02+00:00,FR*V75*E9002*03*3,En maintenance,out_of_service,52 Rue Étienne Marcel 75002 Paris,Paris centre,48.865788,2.342244
+2027-01-01T01:57:49+00:00,2027-01-01T01:56:14+00:00,FR*V75*EPX06*09*4,Disponible,available,105 Rue de Rennes 75006 Paris,06e Arrondissement,48.84896,2.328735
+2027-01-01T01:57:49+00:00,2027-01-01T01:57:09+00:00,FR*V75*EPX15*02*5,Occupé (en charge),occupied,56 Rue Lacordaire 75015 Paris,15e Arrondissement,48.841404,2.28136
+2027-01-01T01:57:49+00:00,2027-01-01T01:56:02+00:00,FR*V75*E9002*03*2,Disponible,available,52 Rue Étienne Marcel 75002 Paris,Paris centre,48.865788,2.342244
+2027-01-01T01:57:49+00:00,2027-01-01T01:53:01+00:00,FR*V75*EPX16*34*1,En maintenance,out_of_service,39 Avenue Paul Doumer 75016 Paris,16e Arrondissement,48.860744,2.2825365
+2027-01-01T01:57:49+00:00,2027-01-01T01:54:13+00:00,FR*V75*EPX11*16*4,Occupé (en charge),occupied,1 Rue Roubo 75011 Paris,11e Arrondissement,48.849968,2.387246
+2027-01-01T01:57:49+00:00,2027-01-01T01:54:20+00:00,FR*V75*EPX07*16*3,Disponible,available,10 Rue jean Nicot 75007 Paris,07e Arrondissement,48.86113,2.3069868
+2027-01-01T01:57:49+00:00,2027-01-01T01:54:01+00:00,FR*V75*EPX20*16*2,Disponible,available,16 Rue du Télégraphe 75020 Paris,20e Arrondissement,48.87233,2.39951
+2027-01-01T01:57:49+00:00,2027-01-01T01:56:02+00:00,FR*V75*E9002*03*1,Disponible,available,52 Rue Étienne Marcel 75002 Paris,Paris centre,48.865788,2.342244
+2027-01-01T01:57:49+00:00,2027-01-01T01:52:55+00:00,FR*V75*E9015*01*3,Disponible,available,18 Avenue Emile Zola 75015 Paris,15e Arrondissement,48.846214,2.279884
