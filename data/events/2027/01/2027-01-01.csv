@@ -623,3 +623,12 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2027-01-01T02:17:19+00:00,2027-01-01T02:15:51+00:00,FR*V75*EPX06*06*1,En maintenance,out_of_service,2 Rue de Fleurus 75006 Paris,06e Arrondissement,48.847107,2.332121
 2027-01-01T02:17:19+00:00,2027-01-01T02:15:45+00:00,FR*V75*EPX16*02*4,En maintenance,out_of_service,20 Avenue Raphaël 75016 Paris,16e Arrondissement,48.85926,2.267881
 2027-01-01T02:17:19+00:00,2027-01-01T02:15:27+00:00,FR*V75*EPX14*07*3,Disponible,available,41 Rue Didot 75014 Paris,14e Arrondissement,48.831856,2.3202972
+2027-01-01T02:22:11+00:00,2027-01-01T02:18:54+00:00,FR*V75*EPX17*17*1,Occupé (en charge),occupied,50 Boulevard Pereire 75017 Paris,17e Arrondissement,48.887695,2.3050365
+2027-01-01T02:22:11+00:00,2027-01-01T02:17:48+00:00,FR*V75*EPX11*02*5,Disponible,available,162 Rue de la Roquette 75011 Paris,11e Arrondissement,48.858604,2.384125
+2027-01-01T02:22:11+00:00,2027-01-01T02:21:35+00:00,FR*V75*EPX16*39*2*1,Disponible,available,89 Av.Kléber 75016 Paris,16e Arrondissement,48.86408,2.2883
+2027-01-01T02:22:11+00:00,2027-01-01T02:20:58+00:00,FR*V75*EPX10*13*4,Disponible,available,64 Rue du Faubourg Poissonnière 75010 Paris,10e Arrondissement,48.87517,2.348162
+2027-01-01T02:22:11+00:00,2027-01-01T02:18:41+00:00,FR*V75*EPX06*02*6,En maintenance,out_of_service,8 Rue Danton 75006 Paris,06e Arrondissement,48.85262,2.342107
+2027-01-01T02:22:11+00:00,2027-01-01T02:21:16+00:00,FR*V75*EPX16*17*4,En maintenance,out_of_service,77 Boulevard Exelmans 75016 Paris,16e Arrondissement,48.8433,2.2595
+2027-01-01T02:22:11+00:00,2027-01-01T02:20:34+00:00,FR*V75*EPX20*03*1,Occupé (en charge),occupied,14 Rue Sorbier 75020 Paris,20e Arrondissement,48.86732,2.3906963
+2027-01-01T02:22:11+00:00,2027-01-01T02:16:57+00:00,FR*V75*EPX14*07*2,Occupé (en charge),occupied,41 Rue Didot 75014 Paris,14e Arrondissement,48.831856,2.3202972
+2027-01-01T02:22:11+00:00,2027-01-01T02:21:38+00:00,FR*V75*EPX16*02*4,Occupé (en charge),occupied,20 Avenue Raphaël 75016 Paris,16e Arrondissement,48.85926,2.267881
