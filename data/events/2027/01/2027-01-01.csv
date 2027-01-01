@@ -615,3 +615,11 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2027-01-01T02:12:26+00:00,2027-01-01T02:06:48+00:00,FR*V75*EPX16*34*1,Disponible,available,39 Avenue Paul Doumer 75016 Paris,16e Arrondissement,48.860744,2.2825365
 2027-01-01T02:12:26+00:00,2027-01-01T02:11:21+00:00,FR*V75*EPX20*07*6,Disponible,available,142 Rue de Bagnolet 75020 Paris,20e Arrondissement,48.86143,2.4056437
 2027-01-01T02:12:26+00:00,2027-01-01T02:11:44+00:00,FR*V75*EPX08*09*5,Disponible,available,7 Rue Francois 1er 75008 Paris,08e Arrondissement,48.865772,2.308419
+2027-01-01T02:17:19+00:00,2027-01-01T02:12:34+00:00,FR*V75*EPX15*35*6,Disponible,available,4 Avenue du Maine 75015 Paris,15e Arrondissement,48.844707,2.3198109
+2027-01-01T02:17:19+00:00,2027-01-01T02:11:50+00:00,FR*V75*EPX06*02*6,Disponible,available,8 Rue Danton 75006 Paris,06e Arrondissement,48.85262,2.342107
+2027-01-01T02:17:19+00:00,2027-01-01T02:14:37+00:00,FR*V75*EPX20*13*5,Disponible,available,5 Rue Frédéric Loliée 75020 Paris,20e Arrondissement,48.8495,2.4062
+2027-01-01T02:17:19+00:00,2027-01-01T02:13:50+00:00,FR*V75*EPX10*03*6,Disponible,available,11 Avenue Richerand 75010 Paris,10e Arrondissement,48.87237,2.366288
+2027-01-01T02:17:19+00:00,2027-01-01T02:14:32+00:00,FR*V75*EPX17*18*5,Disponible,available,77 Avenue de Wagram 75017 Paris,17e Arrondissement,48.88003,2.2995074
+2027-01-01T02:17:19+00:00,2027-01-01T02:15:51+00:00,FR*V75*EPX06*06*1,En maintenance,out_of_service,2 Rue de Fleurus 75006 Paris,06e Arrondissement,48.847107,2.332121
+2027-01-01T02:17:19+00:00,2027-01-01T02:15:45+00:00,FR*V75*EPX16*02*4,En maintenance,out_of_service,20 Avenue Raphaël 75016 Paris,16e Arrondissement,48.85926,2.267881
+2027-01-01T02:17:19+00:00,2027-01-01T02:15:27+00:00,FR*V75*EPX14*07*3,Disponible,available,41 Rue Didot 75014 Paris,14e Arrondissement,48.831856,2.3202972
