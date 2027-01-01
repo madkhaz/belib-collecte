@@ -2472,3 +2472,12 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2027-01-01T22:52:17+00:00,2027-01-01T22:08:20+00:00,FR*V75*EPX14*04*7,Occupé (en charge),occupied,10 Rue Castagnou 75014 Paris,14e Arrondissement,48.83273,2.32608
 2027-01-01T22:52:17+00:00,2027-01-01T22:32:21+00:00,FR*V75*EPX15*05*4,Disponible,available,192 Rue de la Croix Nivert 75015 Paris,15e Arrondissement,48.838886,2.2892983
 2027-01-01T22:52:17+00:00,2027-01-01T22:35:03+00:00,FR*V75*EPX09*12*2,Occupé (en charge),occupied,2 Rue Paul Escudier 75009 Paris,09e Arrondissement,48.880642,2.3317475
+2027-01-01T22:57:10+00:00,2027-01-01T22:52:36+00:00,FR*V75*EPX17*20*6,Disponible,available,28 Avenue Carnot 75017 Paris,17e Arrondissement,48.87683,2.2928
+2027-01-01T22:57:10+00:00,2027-01-01T22:55:54+00:00,FR*V75*EPX15*28*2,Disponible,available,108 Rue Balard 75015 Paris,15e Arrondissement,48.8373,2.2787
+2027-01-01T22:57:10+00:00,2027-01-01T22:55:36+00:00,FR*V75*EPX06*05*2,Disponible,available,5 Rue Jacques Callot 75006 Paris,06e Arrondissement,48.855206,2.337108
+2027-01-01T22:57:10+00:00,2027-01-01T22:53:20+00:00,FR*V75*EPX14*02*4,Occupé (en charge),occupied,97 Boulevard de Port-Royal 75014 Paris,14e Arrondissement,48.838314,2.3408663
+2027-01-01T22:57:10+00:00,2027-01-01T22:53:33+00:00,FR*V75*EPX13*11*1,Disponible,available,24 Rue des Frigos 75013 Paris,13e Arrondissement,48.83171,2.379246
+2027-01-01T22:57:10+00:00,2027-01-01T22:53:11+00:00,FR*V75*EPX14*12*3,Occupé (en charge),occupied,145 Rue Raymond Losserand 75014 Paris,14e Arrondissement,48.83126,2.313088
+2027-01-01T22:57:10+00:00,2027-01-01T22:54:56+00:00,FR*V75*EPX08*02*4,En maintenance,out_of_service,19 Rue du Chateaubriand 75008 Paris,08e Arrondissement,48.873478,2.3008885
+2027-01-01T22:57:10+00:00,2027-01-01T22:53:51+00:00,FR*V75*EPX03*01*1,Occupé (en charge),occupied,204 Rue Saint-Martin 75003 Paris,Paris centre,48.86334,2.3526978
+2027-01-01T22:57:10+00:00,2027-01-01T22:54:57+00:00,FR*V75*EPX11*10*4,Occupé (en charge),occupied,36 Rue Saint-Maur 75011 Paris,11e Arrondissement,48.861534,2.3809278
