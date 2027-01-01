@@ -2553,3 +2553,17 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2027-01-01T23:21:32+00:00,2027-01-01T23:16:23+00:00,FR*V75*EPX18*12*3,Disponible,available,120 Rue Ordener 75018 Paris,18e Arrondissement,48.893276,2.3395
 2027-01-01T23:21:32+00:00,2027-01-01T23:16:42+00:00,FR*V75*EPX16*14*2,Disponible,available,42 bis Avenue Georges Mandel 75016 Paris,16e Arrondissement,48.864,2.2806
 2027-01-01T23:21:32+00:00,2027-01-01T23:17:58+00:00,FR*V75*EPX05*10*4,Occupé (en charge),occupied,7 Rue Paul Painlevé 75005 Paris,05e Arrondissement,48.849903,2.3444285
+2027-01-01T23:26:24+00:00,2027-01-01T23:22:01+00:00,FR*V75*EPX16*16*4,Disponible,available,1 Avenue Georges Mandel 75016 Paris,16e Arrondissement,48.863,2.2858
+2027-01-01T23:26:24+00:00,2027-01-01T23:23:09+00:00,FR*V75*EPX05*01*1,Disponible,available,21 Quai de la Tournelle 75005 Paris,05e Arrondissement,48.850033,2.354431
+2027-01-01T23:26:24+00:00,2027-01-01T23:25:12+00:00,FR*V75*EPX16*04*3,Disponible,available,42 Rue Jean de la Fontaine 75016 Paris,16e Arrondissement,48.850998,2.2719011
+2027-01-01T23:26:24+00:00,2027-01-01T23:21:35+00:00,FR*V75*E9012*05*1,Occupé (en charge),occupied,53 Rue Baron le Roy 75012 Paris,12e Arrondissement,48.833603,2.389173
+2027-01-01T23:26:24+00:00,2027-01-01T23:22:27+00:00,FR*V75*EPX11*19*1,Disponible,available,86-88 Avenue Philippe Auguste 75011 Paris,11e Arrondissement,48.85526,2.3919823
+2027-01-01T23:26:24+00:00,2027-01-01T23:24:48+00:00,FR*V75*EPX17*07*5,Occupé (en charge),occupied,11 Rue Marguerite Long 75017 Paris,17e Arrondissement,48.8914,2.304
+2027-01-01T23:26:24+00:00,2027-01-01T23:22:30+00:00,FR*V75*EPX16*27*1,Disponible,available,180 Avenue Victor Hugo 75016 Paris,16e Arrondissement,48.865818,2.2762194
+2027-01-01T23:26:24+00:00,2027-01-01T23:23:23+00:00,FR*V75*EPX10*10*2,Disponible,available,28 Rue de Paradis 75010 Paris,10e Arrondissement,48.875076,2.352321
+2027-01-01T23:26:24+00:00,2027-01-01T23:24:13+00:00,FR*V75*EPX06*02*4,Disponible,available,8 Rue Danton 75006 Paris,06e Arrondissement,48.85262,2.342107
+2027-01-01T23:26:24+00:00,2027-01-01T23:22:35+00:00,FR*V75*EPX16*29*4,Disponible,available,8 Rue Rémusat 75016 Paris,16e Arrondissement,48.847847,2.272306
+2027-01-01T23:26:24+00:00,2027-01-01T23:25:08+00:00,FR*V75*EPX10*08*3,Disponible,available,6 Rue de Metz 75010 Paris,10e Arrondissement,48.87081,2.354076
+2027-01-01T23:26:24+00:00,2027-01-01T23:22:38+00:00,FR*V75*EPX07*11*4,Occupé (en charge),occupied,13 Rue Ernest Psichari 75007 Paris,07e Arrondissement,48.85617,2.308076
+2027-01-01T23:26:24+00:00,2027-01-01T23:22:53+00:00,FR*V75*EPX10*07*4,Disponible,available,24 Rue du Château Landon 75010 Paris,10e Arrondissement,48.881493,2.362957
+2027-01-01T23:26:24+00:00,2027-01-01T23:25:18+00:00,FR*V75*EPX09*03*1,Occupé (en charge),occupied,28 Rue d'Aumale 75009 Paris,09e Arrondissement,48.878643,2.3347774
