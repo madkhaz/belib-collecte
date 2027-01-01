@@ -649,3 +649,10 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2027-01-01T02:27:04+00:00,2027-01-01T02:24:29+00:00,FR*V75*EPX15*16*3,Disponible,available,171 Rue de la Convention 75015 Paris,15e Arrondissement,48.838314,2.2943442
 2027-01-01T02:27:04+00:00,2027-01-01T02:26:26+00:00,FR*V75*EPX12*09*4,Disponible,available,20 Avenue Ledru Rollin 75012 Paris,12e Arrondissement,48.84652,2.3692153
 2027-01-01T02:27:04+00:00,2027-01-01T02:22:30+00:00,FR*V75*EPX08*08*4,Disponible,available,9 Boulevard des Batignolles 75008 Paris,08e Arrondissement,48.883015,2.325922
+2027-01-01T02:31:56+00:00,2027-01-01T02:30:19+00:00,FR*V75*EPX19*15*2,Occupé (en charge),occupied,10 Avenue de la Porte d'Aubervilliers 75019 Paris,19e Arrondissement,48.899334,2.371162
+2027-01-01T02:31:56+00:00,2027-01-01T02:28:11+00:00,FR*V75*EPX15*23*2,Disponible,available,16 Rue de l'Arrivée 75015 Paris,15e Arrondissement,48.8432,2.3217
+2027-01-01T02:31:56+00:00,2027-01-01T02:29:18+00:00,FR*V75*EPX15*15*1,Disponible,available,79 Rue de Lourmel 75015 Paris,15e Arrondissement,48.845108,2.287503
+2027-01-01T02:31:56+00:00,2027-01-01T02:26:59+00:00,FR*V75*EPX15*21*6,Occupé (en charge),occupied,1 Rue Jean Sicard 75015 Paris,15e Arrondissement,48.8287,2.2989
+2027-01-01T02:31:56+00:00,2027-01-01T02:30:12+00:00,FR*V75*EPX17*18*5,Disponible,available,77 Avenue de Wagram 75017 Paris,17e Arrondissement,48.88003,2.2995074
+2027-01-01T02:31:56+00:00,2027-01-01T02:29:31+00:00,FR*V75*EPX12*58*1*1,Disponible,available,80 rue de Reuilly 75012 Paris,12e Arrondissement,48.843143,2.3912842
+2027-01-01T02:31:56+00:00,2027-01-01T02:27:56+00:00,FR*V75*EPX16*40*6*1,Disponible,available,93 Avenue Victor Hugo 75016 Paris,16e Arrondissement,48.86919,2.284743
