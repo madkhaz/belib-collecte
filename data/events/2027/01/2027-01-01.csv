@@ -610,3 +610,8 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2027-01-01T02:07:33+00:00,2027-01-01T02:06:11+00:00,FR*V75*EPX15*24*1,Occupé (en charge),occupied,139 Boulevard de Grenelle 75015 Paris,15e Arrondissement,48.8483,2.301
 2027-01-01T02:07:33+00:00,2027-01-01T02:05:12+00:00,FR*V75*EPX08*15*2,Disponible,available,24 Rue de Liège 75008 Paris,08e Arrondissement,48.879597,2.3263307
 2027-01-01T02:07:33+00:00,2027-01-01T02:02:34+00:00,FR*V75*EPX08*15*6,Disponible,available,24 Rue de Liège 75008 Paris,08e Arrondissement,48.879597,2.3263307
+2027-01-01T02:12:26+00:00,2027-01-01T02:07:50+00:00,FR*V75*EPX14*05*3,Occupé (en charge),occupied,1 Rue Boulard 75014 Paris,14e Arrondissement,48.834854,2.3297832
+2027-01-01T02:12:26+00:00,2027-01-01T02:10:35+00:00,FR*V75*EPX05*08*3,En maintenance,out_of_service,66 Rue Gay-Lussac 75005 Paris,05e Arrondissement,48.842007,2.3430684
+2027-01-01T02:12:26+00:00,2027-01-01T02:06:48+00:00,FR*V75*EPX16*34*1,Disponible,available,39 Avenue Paul Doumer 75016 Paris,16e Arrondissement,48.860744,2.2825365
+2027-01-01T02:12:26+00:00,2027-01-01T02:11:21+00:00,FR*V75*EPX20*07*6,Disponible,available,142 Rue de Bagnolet 75020 Paris,20e Arrondissement,48.86143,2.4056437
+2027-01-01T02:12:26+00:00,2027-01-01T02:11:44+00:00,FR*V75*EPX08*09*5,Disponible,available,7 Rue Francois 1er 75008 Paris,08e Arrondissement,48.865772,2.308419
