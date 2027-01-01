@@ -1904,3 +1904,22 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2027-01-01T18:11:05+00:00,2027-01-01T18:05:49+00:00,FR*V75*EPX09*05*3,Occupé (en charge),occupied,5 Rue de la Chaussée d'Antin 75009 Paris,09e Arrondissement,48.871643,2.3338861
 2027-01-01T18:11:05+00:00,2027-01-01T18:08:44+00:00,FR*V75*EPX15*17*6,Occupé (en charge),occupied,112 Avenue de Suffren 75015 Paris,15e Arrondissement,48.848923,2.3045475
 2027-01-01T18:11:05+00:00,2027-01-01T18:09:25+00:00,FR*V75*EPX02*03*4,Disponible,available,43 Rue Vivienne 75002 Paris,Paris centre,48.870564,2.3408933
+2027-01-01T18:15:58+00:00,2027-01-01T18:12:05+00:00,FR*V75*EPX12*05*4,Disponible,available,73 Boulevard Diderot 75012 Paris,12e Arrondissement,48.84733,2.3856323
+2027-01-01T18:15:58+00:00,2027-01-01T18:13:50+00:00,FR*V75*EPX03*02*2,En maintenance,out_of_service,17 Place de la République 75003 Paris,Paris centre,48.86745,2.3630073
+2027-01-01T18:15:58+00:00,2027-01-01T18:11:44+00:00,FR*V75*EPX19*16*1,Disponible,available,1 Rue Manin 75019 Paris,19e Arrondissement,48.8766,2.3790176
+2027-01-01T18:15:58+00:00,2027-01-01T18:13:39+00:00,FR*V75*EPX10*13*3,Occupé (en charge),occupied,64 Rue du Faubourg Poissonnière 75010 Paris,10e Arrondissement,48.87517,2.348162
+2027-01-01T18:15:58+00:00,2027-01-01T18:14:19+00:00,FR*V75*EPX16*30*4,Occupé (en charge),occupied,137 Rue de la Pompe 75016 Paris,16e Arrondissement,48.867313,2.280347
+2027-01-01T18:15:58+00:00,2027-01-01T18:13:20+00:00,FR*V75*EPX09*06*4,Occupé (en charge),occupied,13 Rue du conservatoire 75009 Paris,09e Arrondissement,48.87359,2.3466527
+2027-01-01T18:15:58+00:00,2027-01-01T18:10:52+00:00,FR*V75*EPX02*06*2,Disponible,available,24 Rue de la Paix 75002 Paris,Paris centre,48.869926,2.3320835
+2027-01-01T18:15:58+00:00,2027-01-01T18:11:00+00:00,FR*V75*EPX17*04*4,Disponible,available,6 Avenue de la Porte Pouchet 75017 Paris,17e Arrondissement,48.897976,2.323452
+2027-01-01T18:15:58+00:00,2027-01-01T18:12:35+00:00,FR*V75*EPX11*10*1,Occupé (en charge),occupied,36 Rue Saint-Maur 75011 Paris,11e Arrondissement,48.861534,2.3809278
+2027-01-01T18:15:58+00:00,2027-01-01T18:12:46+00:00,FR*V75*EPX11*06*2,En maintenance,out_of_service,63 Boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.86023,2.3719914
+2027-01-01T18:15:58+00:00,2027-01-01T18:11:41+00:00,FR*V75*EPX07*13*6,Disponible,available,152 Rue de Grenelle 75007 Paris,07e Arrondissement,48.85806,2.310588
+2027-01-01T18:15:58+00:00,2027-01-01T18:14:32+00:00,FR*V75*EPX08*15*1,Disponible,available,24 Rue de Liège 75008 Paris,08e Arrondissement,48.879597,2.3263307
+2027-01-01T18:15:58+00:00,2027-01-01T18:11:08+00:00,FR*V75*E9015*02*3,Occupé (en charge),occupied,16/18 Avenue du Maine 75015 Paris,15e Arrondissement,48.843754,2.320272
+2027-01-01T18:15:58+00:00,2027-01-01T18:13:50+00:00,FR*V75*EPX15*22*6,En maintenance,out_of_service,2 Rue Houdart de Lamotte 75015 Paris,15e Arrondissement,48.8407,2.2876
+2027-01-01T18:15:58+00:00,2027-01-01T18:10:51+00:00,FR*V75*EPX09*13*4,Disponible,available,76 Rue de la Victoire 75009 PARIS,09e Arrondissement,48.875435,2.332551
+2027-01-01T18:15:58+00:00,2027-01-01T18:12:20+00:00,FR*V75*EPX15*06*2,Occupé (en charge),occupied,11 Rue Gerbert 75015 Paris,15e Arrondissement,48.839577,2.2986453
+2027-01-01T18:15:58+00:00,2027-01-01T18:13:10+00:00,FR*V75*EPX05*01*2,Occupé (en charge),occupied,21 Quai de la Tournelle 75005 Paris,05e Arrondissement,48.850033,2.354431
+2027-01-01T18:15:58+00:00,2027-01-01T18:11:55+00:00,FR*V75*EPX07*12*6,Occupé (en charge),occupied,6 place du Président Mithouard 75007 Paris,07e Arrondissement,48.851284,2.312916
+2027-01-01T18:15:58+00:00,2027-01-01T18:14:50+00:00,FR*V75*EPX16*24*6,Disponible,available,51 Avenue Raymond Poincaré 75016 Paris,16e Arrondissement,48.86697,2.2858796
