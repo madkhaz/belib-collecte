@@ -2515,3 +2515,13 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2027-01-01T23:06:55+00:00,2027-01-01T23:05:33+00:00,FR*V75*EPX15*29*2,Occupé (en charge),occupied,78 Avenue de Suffren 75015 Paris,15e Arrondissement,48.851833,2.2997985
 2027-01-01T23:06:55+00:00,2027-01-01T23:03:36+00:00,FR*V75*EPX14*14*5,Occupé (en charge),occupied,8 Avenue de la Porte de Montrouge 75014 Paris,14e Arrondissement,48.82306,2.322823
 2027-01-01T23:06:55+00:00,2027-01-01T23:01:33+00:00,FR*V75*EPX16*14*2,Disponible,available,42 bis Avenue Georges Mandel 75016 Paris,16e Arrondissement,48.864,2.2806
+2027-01-01T23:11:47+00:00,2027-01-01T23:09:00+00:00,FR*V75*E9020*01*1,Occupé (en charge),occupied,13 Avenue du Père Lachaise 75020 Paris,20e Arrondissement,48.86424,2.397724
+2027-01-01T23:11:47+00:00,2027-01-01T23:09:31+00:00,FR*V75*EPX16*11*4,Disponible,available,16 Place des États-Unis 75016 Paris,16e Arrondissement,48.8685,2.2927
+2027-01-01T23:11:47+00:00,2027-01-01T23:10:09+00:00,FR*V75*EPX06*02*6,En maintenance,out_of_service,8 Rue Danton 75006 Paris,06e Arrondissement,48.85262,2.342107
+2027-01-01T23:11:47+00:00,2027-01-01T23:10:37+00:00,FR*V75*EPX14*10*3,Disponible,available,66 Rue Henri Barbusse 75014 Paris,14e Arrondissement,48.83912,2.337229
+2027-01-01T23:11:47+00:00,2027-01-01T23:07:42+00:00,FR*V75*EPX19*02*5,Occupé (en charge),occupied,61 Avenue de Flandre 75019 Paris,19e Arrondissement,48.888195,2.37308
+2027-01-01T23:11:47+00:00,2027-01-01T23:07:47+00:00,FR*V75*EPX16*16*1,Disponible,available,1 Avenue Georges Mandel 75016 Paris,16e Arrondissement,48.863,2.2858
+2027-01-01T23:11:47+00:00,2027-01-01T23:08:39+00:00,FR*V75*EPX08*13*3,Occupé (en charge),occupied,38 Rue François 1er 75008 Paris,08e Arrondissement,48.86821,2.3046348
+2027-01-01T23:11:47+00:00,2027-01-01T23:05:55+00:00,FR*V75*EPX11*18*2,Disponible,available,105 avenue de la République 75011 Paris,11e Arrondissement,48.86322,2.3862243
+2027-01-01T23:11:47+00:00,2027-01-01T23:06:02+00:00,FR*V75*EPX14*04*5,Occupé (en charge),occupied,10 Rue Castagnou 75014 Paris,14e Arrondissement,48.83273,2.32608
+2027-01-01T23:11:47+00:00,2027-01-01T23:06:08+00:00,FR*V75*EPX17*07*1,Occupé (en charge),occupied,11 Rue Marguerite Long 75017 Paris,17e Arrondissement,48.8914,2.304
