@@ -1046,3 +1046,16 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2027-01-01T09:33:31+00:00,2027-01-01T09:28:41+00:00,FR*V75*E9020*01*2,Disponible,available,13 Avenue du Père Lachaise 75020 Paris,20e Arrondissement,48.86424,2.397724
 2027-01-01T09:33:31+00:00,2027-01-01T09:31:10+00:00,FR*V75*EPX05*10*4,Occupé (en charge),occupied,7 Rue Paul Painlevé 75005 Paris,05e Arrondissement,48.849903,2.3444285
 2027-01-01T09:33:31+00:00,2027-01-01T09:32:08+00:00,FR*V75*EPX09*03*2,Disponible,available,28 Rue d'Aumale 75009 Paris,09e Arrondissement,48.878643,2.3347774
+2027-01-01T09:38:24+00:00,2027-01-01T09:35:37+00:00,FR*V75*EPX16*21*1,Disponible,available,55 Rue d'Auteuil 75016 Paris,16e Arrondissement,48.8478,2.2636
+2027-01-01T09:38:24+00:00,2027-01-01T09:37:54+00:00,FR*V75*EPX19*01*2,Occupé (en charge),occupied,76 Rue Botzaris 75019 Paris,19e Arrondissement,48.879482,2.388647
+2027-01-01T09:38:24+00:00,2027-01-01T09:36:46+00:00,FR*V75*EPX10*02*3,Occupé (en charge),occupied,2 Rue Sibour 75010 Paris,10e Arrondissement,48.875076,2.3587236
+2027-01-01T09:38:24+00:00,2027-01-01T09:34:05+00:00,FR*V75*EPX16*30*4,Occupé (en charge),occupied,137 Rue de la Pompe 75016 Paris,16e Arrondissement,48.867313,2.280347
+2027-01-01T09:38:24+00:00,2027-01-01T09:37:22+00:00,FR*V75*EPX17*19*5,Disponible,available,19 Rue Brémontier 75017 Paris,17e Arrondissement,48.884953,2.3035011
+2027-01-01T09:38:24+00:00,2027-01-01T09:33:43+00:00,FR*V75*EPX17*19*6,Occupé (en charge),occupied,19 Rue Brémontier 75017 Paris,17e Arrondissement,48.884953,2.3035011
+2027-01-01T09:38:24+00:00,2027-01-01T09:38:04+00:00,FR*V75*EPX11*09*5,Disponible,available,2 Avenue de Taillebourg 75011 Paris,11e Arrondissement,48.84948,2.397761
+2027-01-01T09:38:24+00:00,2027-01-01T09:36:41+00:00,FR*V75*EPX15*11*4,Occupé (en charge),occupied,75 Rue de la Convention 75015 Paris,15e Arrondissement,48.842567,2.2848904
+2027-01-01T09:38:24+00:00,2027-01-01T09:37:57+00:00,FR*V75*EPX16*11*3,En maintenance,out_of_service,16 Place des États-Unis 75016 Paris,16e Arrondissement,48.8685,2.2927
+2027-01-01T09:38:24+00:00,2027-01-01T09:34:25+00:00,FR*V75*EPX07*06*3,Disponible,available,5 Rue de Bellechasse 75007 Paris,07e Arrondissement,48.85988,2.3245049
+2027-01-01T09:38:24+00:00,2027-01-01T09:34:05+00:00,FR*V75*EPX16*27*6,Disponible,available,180 Avenue Victor Hugo 75016 Paris,16e Arrondissement,48.865818,2.2762194
+2027-01-01T09:38:24+00:00,2027-01-01T09:33:46+00:00,FR*V75*EPX08*09*7,Occupé (en charge),occupied,7 Rue Francois 1er 75008 Paris,08e Arrondissement,48.865772,2.308419
+2027-01-01T09:38:24+00:00,2027-01-01T09:33:11+00:00,FR*V75*EPX17*23*6,Disponible,available,28 Avenue de la Porte de Villiers 75017 Paris,17e Arrondissement,48.885426,2.2849722
