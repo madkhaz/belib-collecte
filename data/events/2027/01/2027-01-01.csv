@@ -632,3 +632,20 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2027-01-01T02:22:11+00:00,2027-01-01T02:20:34+00:00,FR*V75*EPX20*03*1,Occupé (en charge),occupied,14 Rue Sorbier 75020 Paris,20e Arrondissement,48.86732,2.3906963
 2027-01-01T02:22:11+00:00,2027-01-01T02:16:57+00:00,FR*V75*EPX14*07*2,Occupé (en charge),occupied,41 Rue Didot 75014 Paris,14e Arrondissement,48.831856,2.3202972
 2027-01-01T02:22:11+00:00,2027-01-01T02:21:38+00:00,FR*V75*EPX16*02*4,Occupé (en charge),occupied,20 Avenue Raphaël 75016 Paris,16e Arrondissement,48.85926,2.267881
+2027-01-01T02:27:04+00:00,2027-01-01T02:22:45+00:00,FR*V75*EPX15*13*4,Occupé (en charge),occupied,29 Rue Cotentin 75015 Paris,15e Arrondissement,48.838547,2.312675
+2027-01-01T02:27:04+00:00,2027-01-01T02:23:03+00:00,FR*V75*EPX11*55*3*1,Disponible,available,8 boulevard Richard Lenoir 75011 Paris,11e Arrondissement,48.85447,2.37017
+2027-01-01T02:27:04+00:00,2027-01-01T02:26:41+00:00,FR*V75*EPX16*18*4,En maintenance,out_of_service,157 Boulevard Murat 75016 Paris,16e Arrondissement,48.8379,2.2628
+2027-01-01T02:27:04+00:00,2027-01-01T02:09:02+00:00,FR*V75*E9002*03*3,Inconnu,unknown,52 Rue Étienne Marcel 75002 Paris,Paris centre,48.865788,2.342244
+2027-01-01T02:27:04+00:00,2027-01-01T02:24:08+00:00,FR*V75*EPX17*18*5,En maintenance,out_of_service,77 Avenue de Wagram 75017 Paris,17e Arrondissement,48.88003,2.2995074
+2027-01-01T02:27:04+00:00,2027-01-01T02:26:22+00:00,FR*V75*EPX08*16*3,Occupé (en charge),occupied,12 Avenue de Messine 75008 Paris,08e Arrondissement,48.87593,2.314194
+2027-01-01T02:27:04+00:00,2027-01-01T02:09:02+00:00,FR*V75*E9002*03*2,Inconnu,unknown,52 Rue Étienne Marcel 75002 Paris,Paris centre,48.865788,2.342244
+2027-01-01T02:27:04+00:00,2027-01-01T02:23:49+00:00,FR*V75*EPX15*36*4,Occupé (en charge),occupied,41 Boulevard Pasteur 75015 Paris,15e Arrondissement,48.842644,2.313266
+2027-01-01T02:27:04+00:00,2027-01-01T02:26:11+00:00,FR*V75*EPX04*07*4,Occupé (en charge),occupied,36 Rue du Temple 75004 Paris,Paris centre,48.85967,2.3542652
+2027-01-01T02:27:04+00:00,2027-01-01T02:24:02+00:00,FR*V75*EPX05*01*4,Disponible,available,21 Quai de la Tournelle 75005 Paris,05e Arrondissement,48.850033,2.354431
+2027-01-01T02:27:04+00:00,2027-01-01T02:26:21+00:00,FR*V75*EPX16*23*1,Occupé (en charge),occupied,18 Avenue Victor Hugo 75016 Paris,16e Arrondissement,48.87244,2.2915578
+2027-01-01T02:27:04+00:00,2027-01-01T02:23:53+00:00,FR*V75*EPX13*27*2,Occupé (en charge),occupied,189 Rue Tolbiac 75013 Paris,13e Arrondissement,48.82583,2.35127
+2027-01-01T02:27:04+00:00,2027-01-01T02:24:24+00:00,FR*V75*E9013*03*1,Occupé (en charge),occupied,21 Rue Berbier du Mets 75013 Paris,13e Arrondissement,48.8355,2.34965
+2027-01-01T02:27:04+00:00,2027-01-01T02:09:02+00:00,FR*V75*E9002*03*1,Inconnu,unknown,52 Rue Étienne Marcel 75002 Paris,Paris centre,48.865788,2.342244
+2027-01-01T02:27:04+00:00,2027-01-01T02:24:29+00:00,FR*V75*EPX15*16*3,Disponible,available,171 Rue de la Convention 75015 Paris,15e Arrondissement,48.838314,2.2943442
+2027-01-01T02:27:04+00:00,2027-01-01T02:26:26+00:00,FR*V75*EPX12*09*4,Disponible,available,20 Avenue Ledru Rollin 75012 Paris,12e Arrondissement,48.84652,2.3692153
+2027-01-01T02:27:04+00:00,2027-01-01T02:22:30+00:00,FR*V75*EPX08*08*4,Disponible,available,9 Boulevard des Batignolles 75008 Paris,08e Arrondissement,48.883015,2.325922
