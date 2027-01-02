@@ -176,3 +176,9 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2027-01-02T03:24:39+00:00,2027-01-02T03:22:52+00:00,FR*V75*E9011*04*2,Occupé (en charge),occupied,94 Rue Saint-Maur 75011 Paris,11e Arrondissement,48.865356,2.377939
 2027-01-02T03:24:39+00:00,2027-01-02T03:21:20+00:00,FR*V75*EPX06*06*1,En maintenance,out_of_service,2 Rue de Fleurus 75006 Paris,06e Arrondissement,48.847107,2.332121
 2027-01-02T03:24:39+00:00,2027-01-02T03:22:24+00:00,FR*V75*E9011*04*1,Disponible,available,94 Rue Saint-Maur 75011 Paris,11e Arrondissement,48.865356,2.377939
+2027-01-02T03:29:31+00:00,2027-01-02T03:27:45+00:00,FR*V75*EPX01*02*1,En maintenance,out_of_service,62 Jean-Jacques Rousseau 75001 Paris,Paris centre,48.86409,2.3437343
+2027-01-02T03:29:31+00:00,2027-01-02T03:26:33+00:00,FR*V75*EPX05*08*3,En maintenance,out_of_service,66 Rue Gay-Lussac 75005 Paris,05e Arrondissement,48.842007,2.3430684
+2027-01-02T03:29:31+00:00,2027-01-02T03:28:37+00:00,FR*V75*E9007*01*1,Disponible,available,47 Avenue Bosquet 75007 Paris,07e Arrondissement,48.85755,2.30437
+2027-01-02T03:29:31+00:00,2027-01-02T03:24:51+00:00,FR*V75*E9011*04*2,Disponible,available,94 Rue Saint-Maur 75011 Paris,11e Arrondissement,48.865356,2.377939
+2027-01-02T03:29:31+00:00,2027-01-02T03:27:09+00:00,FR*V75*EPX11*12*4,Disponible,available,125 Bis Avenue Parmentier 75011 Paris,11e Arrondissement,48.86908,2.371679
+2027-01-02T03:29:31+00:00,2027-01-02T03:27:38+00:00,FR*V75*EPX01*02*3,En maintenance,out_of_service,62 Jean-Jacques Rousseau 75001 Paris,Paris centre,48.86409,2.3437343
