@@ -169,3 +169,10 @@ collected_at_utc,operator_updated,id_pdc,status_raw,status,adresse_station,arron
 2027-01-02T03:19:47+00:00,2027-01-02T03:14:49+00:00,FR*V75*EPX09*04*4,Disponible,available,35 Rue Victor Massé 75009 Paris,09e Arrondissement,48.88109,2.336666
 2027-01-02T03:19:47+00:00,2027-01-02T03:16:02+00:00,FR*V75*EPX02*03*2,Disponible,available,43 Rue Vivienne 75002 Paris,Paris centre,48.870564,2.3408933
 2027-01-02T03:19:47+00:00,2027-01-02T03:18:57+00:00,FR*V75*EPX17*22*4,Disponible,available,28 Avenue de Niel 75017 Paris,17e Arrondissement,48.88103,2.2956283
+2027-01-02T03:24:39+00:00,2027-01-02T03:22:32+00:00,FR*V75*E9007*01*1,En maintenance,out_of_service,47 Avenue Bosquet 75007 Paris,07e Arrondissement,48.85755,2.30437
+2027-01-02T03:24:39+00:00,2027-01-02T03:19:58+00:00,FR*V75*EPX15*25*3,Disponible,available,2 Rue de Cronstadt 75015 Paris,15e Arrondissement,48.8349,2.3026
+2027-01-02T03:24:39+00:00,2027-01-02T03:20:56+00:00,FR*V75*EPX18*12*1,En maintenance,out_of_service,120 Rue Ordener 75018 Paris,18e Arrondissement,48.893276,2.3395
+2027-01-02T03:24:39+00:00,2027-01-02T03:20:23+00:00,FR*V75*EPX06*02*4,En maintenance,out_of_service,8 Rue Danton 75006 Paris,06e Arrondissement,48.85262,2.342107
+2027-01-02T03:24:39+00:00,2027-01-02T03:22:52+00:00,FR*V75*E9011*04*2,Occupé (en charge),occupied,94 Rue Saint-Maur 75011 Paris,11e Arrondissement,48.865356,2.377939
+2027-01-02T03:24:39+00:00,2027-01-02T03:21:20+00:00,FR*V75*EPX06*06*1,En maintenance,out_of_service,2 Rue de Fleurus 75006 Paris,06e Arrondissement,48.847107,2.332121
+2027-01-02T03:24:39+00:00,2027-01-02T03:22:24+00:00,FR*V75*E9011*04*1,Disponible,available,94 Rue Saint-Maur 75011 Paris,11e Arrondissement,48.865356,2.377939
